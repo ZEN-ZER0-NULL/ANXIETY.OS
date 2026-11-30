@@ -2,7 +2,7 @@
 
 > Diese Datei wird automatisch aus `src/content/` erzeugt (`npm run review`). Nicht von Hand bearbeiten.
 
-**Stand:** 0 von 329 Einträgen freigegeben · 329 Entwurf · 0 Änderung nötig
+**Stand:** 0 von 325 Einträgen freigegeben · 325 Entwurf · 0 Änderung nötig
 
 ## So funktioniert die Prüfung
 
@@ -218,10 +218,6 @@
 | `settings.motion` | Bewegung | ⬜ Entwurf |  |  |
 | `settings.motion.system` | Wie im Gerät eingestellt | ⬜ Entwurf |  |  |
 | `settings.motion.reduce` | Möglichst wenig Bewegung | ⬜ Entwurf |  |  |
-| `settings.theme` | Farben | ⬜ Entwurf |  |  |
-| `settings.theme.system` | Wie im Gerät eingestellt | ⬜ Entwurf |  |  |
-| `settings.theme.mocha` | Dunkel | ⬜ Entwurf |  |  |
-| `settings.theme.latte` | Hell | ⬜ Entwurf |  |  |
 | `settings.reset` | Zurücksetzen und nichts speichern | ⬜ Entwurf |  |  |
 | `settings.stored` | Gespeichert wird nur diese Darstellungsauswahl, keine Angaben zu dir oder deiner Angst. Mit „Zurücksetzen“ wird sie gelöscht. | ⬜ Entwurf |  |  |
 

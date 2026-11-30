@@ -43,7 +43,7 @@ Die Übungen beruhen auf Prinzipien der kognitiven Verhaltenstherapie, der am be
 | **Keine Überraschungen** | Keine Töne, keine plötzlichen Bewegungen. Wer im System oder in der App reduzierte Bewegung einstellt, sieht die Atemhilfe ohne Animation. |
 | **Auch ohne Netz** | Nach dem ersten Aufruf läuft die App offline und lässt sich wie eine App auf den Startbildschirm legen. |
 | **Kein Konto, kein Tracking** | Deine Eingaben sind beim Beenden weg. Gespeichert wird nur, wenn du die Darstellung anpasst. |
-| **Anpassbar** | Schriftgröße, Zeilenabstand, Bewegung und Farben (dunkel: Catppuccin Mocha, hell: Catppuccin Latte). |
+| **Anpassbar** | Schriftgröße, Zeilenabstand und Bewegung. Farben: ein ruhiges Dunkel (Catppuccin Mocha). |
 | **Direkt loslegen** | Unter „Oder einfach etwas tun“ starten Übungen ohne jede Frage. |
 | **In Ruhe üben** | Unter „Angst verstehen“ lassen sich alle Übungen ohne Einschätzung vorher und nachher ausprobieren. |
 
@@ -193,8 +193,8 @@ Repository forken, unter **Settings → Pages** als Quelle **GitHub Actions** w�
 | Code | [MIT](LICENSE): frei nutzbar, auch kommerziell, Copyright-Hinweis bleibt erhalten |
 | Inhalte (`src/content/`), Dokumentation, Grafiken | [CC BY 4.0](LICENSE-CONTENT): frei nutzbar mit Namensnennung; Änderungen müssen kenntlich gemacht werden |
 | Zitierte Studien und Leitlinien | bei den jeweiligen Rechteinhabern; im Projekt stehen nur bibliografische Angaben |
-| Szene (Insel, Stadt, Baum, Brücke, Himmel) | Grafiken des Projektinhabers (dunkle und helle Fassung), [CC BY 4.0](LICENSE-CONTENT); Originalebenen und Hinweise in [`docs/scene/`](docs/scene). Neue Fassungen einfach in `src/assets/scene/dark` bzw. `light` ersetzen. |
-| Farben | [Catppuccin](https://catppuccin.com) Mocha und Latte (MIT) |
+| Szene (Insel, Stadt, Kristallbaum) | Gemaltes Szenenbild des Projektinhabers, erstellt mit Google Flow. Ein Bild pro Station möglich: `src/assets/scene/stage0.webp` bis `stage4.webp` (Hochformat 1080 × 1935, WebP, unter 250 KB). Fehlt ein Stationsbild, gilt das der Station davor. |
+| Farben | [Catppuccin](https://catppuccin.com) Mocha (MIT) |
 | Schrift | Systemschriften des Geräts, keine eingebundenen Schriftdateien |
 
 > [!IMPORTANT]
