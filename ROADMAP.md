@@ -8,7 +8,7 @@ Was in ANXIETY.OS noch fehlt, was als Nächstes kommt und was noch entschieden w
 | 🟡 | Wichtig, gehört in die nächste Version |
 | ⚪ | Später oder optional |
 
-**Stand:** Das MVP ist als Entwurf nutzbar ([zur App](https://r-winter-mute-dev.github.io/ANXIETY.OS/)). Fachlich geprüft ist davon noch nichts.
+**Stand:** Das MVP ist als Entwurf nutzbar ([zur App](https://zen-zer0-null.github.io/ANXIETY.OS/)). Fachlich geprüft ist davon noch nichts.
 
 ---
 

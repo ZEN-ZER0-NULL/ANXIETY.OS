@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://r-winter-mute-dev.github.io/ANXIETY.OS/"><img src="https://img.shields.io/badge/Zur_App-öffnen-94e2d5?style=for-the-badge&labelColor=1a1a1a" alt="Zur App"></a>
+  <a href="https://zen-zer0-null.github.io/ANXIETY.OS/"><img src="https://img.shields.io/badge/Zur_App-öffnen-94e2d5?style=for-the-badge&labelColor=1a1a1a" alt="Zur App"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/r-winter-mute-dev/ANXIETY.OS/actions/workflows/pages.yml"><img src="https://github.com/r-winter-mute-dev/ANXIETY.OS/actions/workflows/pages.yml/badge.svg" alt="Veröffentlichung"></a>
-  <a href="https://github.com/r-winter-mute-dev/ANXIETY.OS/actions/workflows/ci.yml"><img src="https://github.com/r-winter-mute-dev/ANXIETY.OS/actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
+  <a href="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/pages.yml"><img src="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/pages.yml/badge.svg" alt="Veröffentlichung"></a>
+  <a href="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/ci.yml"><img src="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
   <img src="https://img.shields.io/badge/Status-Entwurf,_nicht_fachlich_geprüft-f9e2af?labelColor=2a2a2a" alt="Status: Entwurf, nicht fachlich geprüft">
   <img src="https://img.shields.io/badge/kostenlos-ohne_Anmeldung-94e2d5?labelColor=2a2a2a" alt="Kostenlos, ohne Anmeldung">
   <img src="https://img.shields.io/badge/funktioniert-offline-94e2d5?labelColor=2a2a2a" alt="Funktioniert offline">
@@ -94,7 +94,7 @@ Am meisten hilft gerade:
 - [ ] **Juristische Einschätzung**, ob die App unter die Medizinprodukte-Verordnung (MDR) fällt
 - [ ] **Hosting bei einem Anbieter in der EU** für die spätere Veröffentlichung
 
-Alle offenen Punkte, fehlenden Funktionen und nächsten Schritte stehen in der **[ROADMAP.md](ROADMAP.md)**. Hinweise gern als [Issue](https://github.com/r-winter-mute-dev/ANXIETY.OS/issues).
+Alle offenen Punkte, fehlenden Funktionen und nächsten Schritte stehen in der **[ROADMAP.md](ROADMAP.md)**. Hinweise gern als [Issue](https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/issues).
 
 ## Bewusste Entscheidungen
 
@@ -117,7 +117,7 @@ Einige Stellen weichen vom ursprünglichen Konzept ab. Die Fachperson soll sie g
 - **Kennzeichnung:** Jeder Text ist als Entwurf markiert, bis eine Fachperson ihn freigegeben hat. Fachliche Unsicherheiten stehen als Rückfrage in der Prüfliste.
 - **Psychologie:** Der Aufbau folgt dem kognitiven Modell der Panik (Clark, 1986) und den Gestaltungsregeln aus dem Konzept: wenig Information pro Bildschirm, keine Pflichtfelder, keine Zeitlimits. Dass die Übungen in dieser kurzen digitalen Form wirken, ist eine begründete Übertragung, kein Nachweis.
 
-Die Idee, die Ziele und die Entscheidungen kommen von einem Menschen. Texte und Code schreibt die KI, ein Mensch prüft sie und gibt sie frei. Auch so können Fehler drinstecken. Wenn dir etwas falsch vorkommt, [öffne ein Issue](https://github.com/r-winter-mute-dev/ANXIETY.OS/issues). Hinweise mit Quelle helfen am meisten.
+Die Idee, die Ziele und die Entscheidungen kommen von einem Menschen. Texte und Code schreibt die KI, ein Mensch prüft sie und gibt sie frei. Auch so können Fehler drinstecken. Wenn dir etwas falsch vorkommt, [öffne ein Issue](https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/issues). Hinweise mit Quelle helfen am meisten.
 
 ## Datenschutz
 
