@@ -2,7 +2,7 @@
 
 > Diese Datei wird automatisch aus `src/content/` erzeugt (`npm run review`). Nicht von Hand bearbeiten.
 
-**Stand:** 0 von 333 Einträgen freigegeben · 333 Entwurf · 0 Änderung nötig
+**Stand:** 0 von 341 Einträgen freigegeben · 341 Entwurf · 0 Änderung nötig
 
 ## So funktioniert die Prüfung
 
@@ -62,6 +62,14 @@
 | `companion.grounding` | Ein Ding reicht. | ⬜ Entwurf | Senkt den Anspruch an die Übung. Kein Lob, keine Bewertung. |  |
 | `companion.reframe` | Du musst den Gedanken nicht widerlegen. Nur kurz ansehen. | ⬜ Entwurf | Entlastet vom Anspruch, Gedanken „wegzudiskutieren“. Bitte fachlich prüfen, ob das zur Übung passt. |  |
 | `companion.quickEnd` | Ich bin wieder im Baum. Du findest mich hier. | ⬜ Entwurf | Der Begleiter kehrt am Ende in den Baum zurück: Der ruhige Ort bleibt, auch ohne Begleiter. Bewusst kein Lob und keine Belohnung (Gamification ohne Zusatznutzen, Six et al. 2021). |  |
+| `companion.anchor.offer` | Wenn du magst, nimm dir etwas für unterwegs mit. Es dauert einen Atemzug. | ⬜ Entwurf | Innerer Anker im kurzen Halt (Entscheidung Projektinhaber, 30.11.2026). Der Anker wird an eine eigene Handlung gekoppelt (länger aus- als einatmen), nicht an das Licht als Beschützer: vgl. Hinweisreiz-Entspannung (Montero-Marin et al. 2018) und Risiko Sicherheitsverhalten (Blakey & Abramowitz 2016). Siehe Konzept-Doc, Abschnitt „Bindung als innerer Anker“. Bitte fachlich prüfen. |  |
+| `companion.anchor.yes` | Ja, zeig mir wie | ⬜ Entwurf |  |  |
+| `companion.anchor.no` | Nicht jetzt | ⬜ Entwurf |  |  |
+| `companion.anchor.steps` | 1. Schließ kurz die Augen, oder schau auf einen ruhigen Punkt.<br>2. Stell dir das Licht vor, klein und ruhig.<br>3. Atme einmal aus, etwas länger als ein. Nicht tiefer als sonst. | ⬜ Entwurf | Alternative „auf einen Punkt schauen“, weil Augenschließen bei Unwirklichkeitsgefühl oder belastenden Bildern unangenehm sein kann. Atemregel wie in der Atemhilfe: nicht tiefer atmen. |  |
+| `companion.anchor.next` | Weiter | ⬜ Entwurf |  |  |
+| `companion.anchor.did` | Erledigt | ⬜ Entwurf |  |  |
+| `companion.anchor.handover` | Das Ausatmen hast du gemacht, nicht ich. Das Bild erinnert dich nur daran. Du kannst es überall so machen, auch ohne diese App. | ⬜ Entwurf | Übergabe an die eigene Fähigkeit: Das Licht schreibt sich die Wirkung bewusst nicht selbst zu. |  |
+| `companion.anchor.later` | Ist gut. Das Angebot bleibt hier. | ⬜ Entwurf |  |  |
 
 ## `dark.json`
 
