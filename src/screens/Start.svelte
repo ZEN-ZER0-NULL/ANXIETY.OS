@@ -5,11 +5,19 @@
   import type { Exercise } from '../lib/routes';
   import { t } from '../lib/content';
   import { update } from '../lib/update.svelte';
+  import { settings } from '../lib/settings.svelte';
 
   const quick: Exercise[] = ['grounding', 'distract', 'simple', 'breathing'];
 </script>
 
-<Screen title={t('start.title')} lead={t('start.lead')} showNav={false} hero>
+<!-- Im Gespräch begrüßt das Baumlicht zuerst; Knöpfe und Hilfe stehen trotzdem sofort bereit. -->
+<Screen
+  title={t('start.title')}
+  intro={settings.value.companion === 'on' ? t('companion.greeting') : undefined}
+  lead={t('start.lead')}
+  showNav={false}
+  hero
+>
   {#if update.available}
     <div class="card update" role="status">
       <p>{t('start.update')}</p>
