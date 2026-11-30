@@ -57,8 +57,8 @@
 
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
-| `companion.greeting` | Hallo. Schön, dass du hier bist. | ⬜ Entwurf | Begrüßung durch das Baumlicht beim Öffnen (Wunsch Projektinhaber, 30.11.2026). Bewusst ohne Tageszeit, ohne Namen und ohne „willkommen zurück“: Die App speichert nicht, ob jemand schon einmal da war. Zwei kurze Sprechblasen vor der Überschrift; die Knöpfe und der Hilfe-Link sind sofort da. |  |
-| `companion.start` | Du bestimmst das Tempo. | ⬜ Entwurf | Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016). |  |
+| `companion.greeting` | Hey … schön, dass du hier bist. Komm erst mal an. | ⬜ Entwurf | Begrüßung durch das Baumlicht beim Öffnen (Wunsch Projektinhaber, 30.11.2026). Bewusst ohne Tageszeit, ohne Namen und ohne „willkommen zurück“: Die App speichert nicht, ob jemand schon einmal da war. Zwei kurze Sprechblasen vor der Überschrift; die Knöpfe und der Hilfe-Link sind sofort da. Text vom Projektinhaber überarbeitet (30.11.2026). |  |
+| `companion.start` | Alles in deinem Tempo. | ⬜ Entwurf | Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016). Text vom Projektinhaber überarbeitet (30.11.2026). |  |
 | `companion.sort` | Beides ist möglich. Du kannst mit dem ersten anfangen. | ⬜ Entwurf | Zeigt einen Einstieg, ohne den zweiten Vorschlag abzuwerten. Keine Aussage darüber, welcher Vorschlag besser hilft. |  |
 | `companion.grounding` | Ein Ding reicht. | ⬜ Entwurf | Senkt den Anspruch an die Übung. Kein Lob, keine Bewertung. |  |
 | `companion.reframe` | Du musst den Gedanken nicht widerlegen. Nur kurz ansehen. | ⬜ Entwurf | Entlastet vom Anspruch, Gedanken „wegzudiskutieren“. Bitte fachlich prüfen, ob das zur Übung passt. |  |
@@ -273,10 +273,10 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `start.title` | Hier darfst du sein. | ⬜ Entwurf |  |  |
-| `start.lead` | Du musst nichts lösen und nichts beweisen. Wenn du magst, nehme ich dich mit an einen ruhigen Ort. Dort sortieren wir zusammen, was gerade da ist. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. |  |
+| `start.lead` | Ich würde dir gerne etwas zeigen … Wenn du magst, nehme ich dich mit an einen ruhigen Ort. Auf dem Weg dorthin, über die gläsernen Brücken, kannst du erzählen, was dich gerade beschäftigt und wie dein Körper gerade zu dir spricht. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. Text vom Projektinhaber überarbeitet (30.11.2026). |  |
 | `start.question` | Was ist gerade da? | ⬜ Entwurf |  |  |
 | `start.question.hint` | Wähl, was am ehesten passt. Es gibt kein Falsch. | ⬜ Entwurf |  |  |
-| `start.quick.title` | Oder möchtest du einfach etwas tun? | ⬜ Entwurf |  |  |
+| `start.quick.title` | Wir können auch kurz innehalten, und ich helfe dir mit Übungen, die Geist und Körper beruhigen. | ⬜ Entwurf | Text vom Projektinhaber überarbeitet (30.11.2026). |  |
 | `start.learn` | Angst verstehen | ⬜ Entwurf |  |  |
 | `start.learn.sub` | Für ruhigere Momente | ⬜ Entwurf |  |  |
 | `start.settings` | Darstellung anpassen | ⬜ Entwurf |  |  |
@@ -285,7 +285,7 @@
 | `start.update.button` | Jetzt aktualisieren | ⬜ Entwurf |  |  |
 | `start.journey` | Ja, ich komm mit | ⬜ Entwurf |  |  |
 | `start.journey.sub` | Eine kurze Reise, etwa eine Minute | ⬜ Entwurf |  |  |
-| `start.direct` | Lieber gleich zur Frage, was gerade da ist | ⬜ Entwurf |  |  |
+| `start.direct` | Lieber gleich zur Frage, was mich gerade beunruhigt | ⬜ Entwurf | Text vom Projektinhaber überarbeitet (30.11.2026). |  |
 
 ## `symptoms.json`
 

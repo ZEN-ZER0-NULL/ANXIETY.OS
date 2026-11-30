@@ -5,7 +5,7 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 ## [Unveröffentlicht]
 
 ### Neu
-- **Begrüßung:** Beim Öffnen sagt das Baumlicht zuerst „Hallo.“ und „Schön, dass du hier bist.“, dann folgt „Hier darfst du sein.“. Ohne Tageszeit und ohne „willkommen zurück“, weil die App nicht speichert, ob jemand schon da war. Knöpfe und Hilfe-Link sind sofort bedienbar.
+- **Begrüßung:** Beim Öffnen sagt das Baumlicht zuerst „Hey …“ und „schön, dass du hier bist. Komm erst mal an.“, dann folgt „Hier darfst du sein.“. Einleitung, Zusatzsatz und die Knöpfe auf dem Start im Wortlaut des Projektinhabers. Ohne Tageszeit und ohne „willkommen zurück“, weil die App nicht speichert, ob jemand schon da war. Knöpfe und Hilfe-Link sind sofort bedienbar.
 
 ### Geändert
 - **Texte als Gespräch:** 88 Textbausteine umgeschrieben, bevor die fachliche Prüfung beginnt. Ein Gedanke pro Sprechblase (Zeilenumbruch im Inhalt), Antwortknöpfe in eigenen Worten („Ja, ich komm mit“, „Ich zähle rückwärts“, „Okay, weiter“). Inhalt und fachliche Aussagen unverändert; Erklärungen zu Körpersignalen nur in Sätze geteilt, nicht umformuliert. Notrufnummern und Warnhinweise wortgleich.

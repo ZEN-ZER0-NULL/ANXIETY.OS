@@ -9,14 +9,14 @@
     }
   },
   "start.lead": {
-    "text": "Du musst nichts lösen und nichts beweisen.\nWenn du magst, nehme ich dich mit an einen ruhigen Ort.\nDort sortieren wir zusammen, was gerade da ist.",
+    "text": "Ich würde dir gerne etwas zeigen … Wenn du magst, nehme ich dich mit an einen ruhigen Ort.\nAuf dem Weg dorthin, über die gläsernen Brücken, kannst du erzählen, was dich gerade beschäftigt und wie dein Körper gerade zu dir spricht.",
     "review": {
       "status": "draft",
       "reviewer": null,
       "date": null,
       "comment": null
     },
-    "note": "Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden."
+    "note": "Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. Text vom Projektinhaber überarbeitet (30.11.2026)."
   },
   "start.question": {
     "text": "Was ist gerade da?",
@@ -37,13 +37,14 @@
     }
   },
   "start.quick.title": {
-    "text": "Oder möchtest du einfach etwas tun?",
+    "text": "Wir können auch kurz innehalten, und ich helfe dir mit Übungen, die Geist und Körper beruhigen.",
     "review": {
       "status": "draft",
       "reviewer": null,
       "date": null,
       "comment": null
-    }
+    },
+    "note": "Text vom Projektinhaber überarbeitet (30.11.2026)."
   },
   "start.learn": {
     "text": "Angst verstehen",
@@ -118,12 +119,13 @@
     }
   },
   "start.direct": {
-    "text": "Lieber gleich zur Frage, was gerade da ist",
+    "text": "Lieber gleich zur Frage, was mich gerade beunruhigt",
     "review": {
       "status": "draft",
       "reviewer": null,
       "date": null,
       "comment": null
-    }
+    },
+    "note": "Text vom Projektinhaber überarbeitet (30.11.2026)."
   }
 }
