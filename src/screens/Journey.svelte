@@ -57,7 +57,7 @@
 </script>
 
 {#key key}
-  <Screen title={t('journey.title')} hero onback={back} {echo}>
+  <Screen title={t('journey.title')} hideTitle hero onback={back} {echo}>
     <div class="station" data-chapter={ch}>
       {#if view.k === 'story'}
         {#each lines(t(`journey.${ch}.text`)) as l, k}<p class="line bubble" style="--i:{k + 1}">{l}</p>{/each}
