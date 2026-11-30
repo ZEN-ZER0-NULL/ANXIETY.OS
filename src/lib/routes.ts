@@ -45,17 +45,28 @@ export const EXERCISE_SCREENS = new Set<Screen>(['journey', 'reframe', 'symptoms
 
 /**
  * Die Szene im Hintergrund: Je weiter man kommt, desto näher rückt der ruhige Ort.
- * 0 Insel in der Ferne · 1 Brücke · 2 Stadt · 3 Platz mit Kristallbaum · 4 Baum leuchtet (Halt).
+ * 0 Insel in der Ferne · 1 Brücke · 2 Stadt · 3 Platz mit Kristallbaum · 4 Baum leuchtet (Verweilen, Halt).
  */
 export type Stage = 0 | 1 | 2 | 3 | 4;
-export const JOURNEY_STATIONS = 4;
+
+/**
+ * Die Reise als kleine Geschichte: Das Baumlicht führt Kapitel für Kapitel über die Insel.
+ * Jedes Kapitel hat eine Station der Szene; Übungen unterwegs sind freiwillig.
+ */
+export const JOURNEY_CHAPTERS = ['insel', 'bruecke', 'stadt', 'baum', 'bleiben'] as const;
+export type Chapter = (typeof JOURNEY_CHAPTERS)[number];
+export const JOURNEY_STATIONS = JOURNEY_CHAPTERS.length;
+/** Kapitel mit einer freiwilligen Übung unterwegs (Texte: journey.<kapitel>.offer/try/steps/after). */
+export const JOURNEY_PRACTICE: ReadonlySet<Chapter> = new Set(['insel', 'bruecke', 'stadt', 'baum']);
+/** Kapitel mit „Erzähl mir mehr“ (journey.<kapitel>.more). */
+export const JOURNEY_MORE: ReadonlySet<Chapter> = new Set(['insel', 'bruecke', 'stadt', 'baum']);
 
 export function stageFor(screen: Screen, journeyStep = 0): Stage {
   switch (screen) {
     case 'start':
       return 0;
     case 'journey':
-      return Math.max(0, Math.min(3, journeyStep)) as Stage;
+      return Math.max(0, Math.min(4, journeyStep)) as Stage;
     case 'quickEnd':
       return 4;
     case 'learn':
