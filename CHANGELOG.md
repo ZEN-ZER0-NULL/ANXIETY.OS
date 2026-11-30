@@ -4,6 +4,9 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 
 ## [Unveröffentlicht]
 
+### Neu
+- **Begleiter „Baumlicht“:** ein kleines Licht ohne Gesicht, das sich vom Kristallbaum löst. Auf Start, Sortieren, Im Raum ankommen und Gedanken prüfen zeigt es höchstens einen kurzen Satz, in der Atemhilfe liegt es in der Mitte des Kreises und wächst mit, im kurzen Halt kehrt es in den Baum zurück. Kein Lob, keine Punkte. Auf Hilfe- und Dunkel-Bildschirm erscheint es nie. Standardmäßig an, abschaltbar unter „Darstellung › Begleiter“; bei reduzierter Bewegung steht es still. Vor dem Ausrollen ist ein kleiner Nutzertest geplant.
+
 ### Geändert
 - **Neues Szenenbild:** ein gemaltes Bild (schwebende Insel auf einer Wolke, kleine Stadt, Kristallbaum) ersetzt die sechs SVG-Ebenen. Pro Station kann später ein eigenes Bild folgen (`src/assets/scene/stageN.webp`); bis dahin gilt das erste überall. Die Szene rückt weiter mit jeder Station näher, das Licht im Baum atmet, Lichter steigen auf. Bei reduzierter Bewegung steht alles still.
 - **Nur noch ein dunkles Farbschema.** Das helle Schema (Catppuccin Latte) und die Auswahl „Farben“ in der Darstellung sind entfernt. Eine früher gespeicherte Farbwahl wird ignoriert.

@@ -2,7 +2,7 @@
 
 > Diese Datei wird automatisch aus `src/content/` erzeugt (`npm run review`). Nicht von Hand bearbeiten.
 
-**Stand:** 0 von 325 Einträgen freigegeben · 325 Entwurf · 0 Änderung nötig
+**Stand:** 0 von 333 Einträgen freigegeben · 333 Entwurf · 0 Änderung nötig
 
 ## So funktioniert die Prüfung
 
@@ -52,6 +52,16 @@
 | `choose.ex.simple` | Ein einfacher Schritt | ⬜ Entwurf |  |  |
 | `choose.ex.symptoms` | Körpersignale verstehen | ⬜ Entwurf |  |  |
 | `choose.ex.distract` | Ablenken | ⬜ Entwurf |  |  |
+
+## `companion.json`
+
+| ID | Text | Status | Hinweis | Quellen |
+|---|---|---|---|---|
+| `companion.start` | Du bestimmst das Tempo. | ⬜ Entwurf | Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016). |  |
+| `companion.sort` | Beides ist möglich. Du kannst mit dem ersten anfangen. | ⬜ Entwurf | Zeigt einen Einstieg, ohne den zweiten Vorschlag abzuwerten. Keine Aussage darüber, welcher Vorschlag besser hilft. |  |
+| `companion.grounding` | Ein Ding reicht. | ⬜ Entwurf | Senkt den Anspruch an die Übung. Kein Lob, keine Bewertung. |  |
+| `companion.reframe` | Du musst den Gedanken nicht widerlegen. Nur kurz ansehen. | ⬜ Entwurf | Entlastet vom Anspruch, Gedanken „wegzudiskutieren“. Bitte fachlich prüfen, ob das zur Übung passt. |  |
+| `companion.quickEnd` | Ich bin wieder im Baum. Du findest mich hier. | ⬜ Entwurf | Der Begleiter kehrt am Ende in den Baum zurück: Der ruhige Ort bleibt, auch ohne Begleiter. Bewusst kein Lob und keine Belohnung (Gamification ohne Zusatznutzen, Six et al. 2021). |  |
 
 ## `dark.json`
 
@@ -207,7 +217,7 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `settings.title` | Darstellung | ⬜ Entwurf |  |  |
-| `settings.lead` | Passe Schrift, Abstände, Bewegung und Farben an. Diese Auswahl wird nur auf diesem Gerät gespeichert, damit sie beim nächsten Öffnen gleich da ist. | ⬜ Entwurf |  |  |
+| `settings.lead` | Passe Schrift, Abstände, Bewegung und den Begleiter an. Diese Auswahl wird nur auf diesem Gerät gespeichert, damit sie beim nächsten Öffnen gleich da ist. | ⬜ Entwurf |  |  |
 | `settings.font` | Schriftgröße | ⬜ Entwurf |  |  |
 | `settings.font.m` | Normal | ⬜ Entwurf |  |  |
 | `settings.font.l` | Groß | ⬜ Entwurf |  |  |
@@ -218,6 +228,9 @@
 | `settings.motion` | Bewegung | ⬜ Entwurf |  |  |
 | `settings.motion.system` | Wie im Gerät eingestellt | ⬜ Entwurf |  |  |
 | `settings.motion.reduce` | Möglichst wenig Bewegung | ⬜ Entwurf |  |  |
+| `settings.companion` | Begleiter | ⬜ Entwurf | Das Baumlicht: ein kleines Licht ohne Gesicht, das auf einigen Bildschirmen einen kurzen Satz zeigt. Konzept: Begleiter-Konzept vom 30.11.2026. Standard: an (Entscheidung Projektinhaber, 30.11.2026). |  |
+| `settings.companion.on` | An | ⬜ Entwurf |  |  |
+| `settings.companion.off` | Aus | ⬜ Entwurf |  |  |
 | `settings.reset` | Zurücksetzen und nichts speichern | ⬜ Entwurf |  |  |
 | `settings.stored` | Gespeichert wird nur diese Darstellungsauswahl, keine Angaben zu dir oder deiner Angst. Mit „Zurücksetzen“ wird sie gelöscht. | ⬜ Entwurf |  |  |
 

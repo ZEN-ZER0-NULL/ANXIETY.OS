@@ -7,6 +7,7 @@
     { key: 'font', values: ['m', 'l', 'xl'] },
     { key: 'spacing', values: ['normal', 'wide'] },
     { key: 'motion', values: ['system', 'reduce'] },
+    { key: 'companion', values: ['on', 'off'] },
   ];
 </script>
 

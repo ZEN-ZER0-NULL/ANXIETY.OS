@@ -4,6 +4,7 @@
   import { nav } from '../lib/nav.svelte';
   import { HIDE_HELP_LINK } from '../lib/routes';
   import { t } from '../lib/content';
+  import Companion from './Companion.svelte';
 
   let {
     title,
@@ -52,6 +53,7 @@
   {#if hero}<div class="hero-space"></div>{/if}
   <h1 tabindex="-1" bind:this={heading}>{title}</h1>
   {#if lead}<p class="lead">{lead}</p>{/if}
+  <Companion />
   {#if children}<div class="body">{@render children()}</div>{/if}
   {#if actions}<div class="actions">{@render actions()}</div>{/if}
 </section>

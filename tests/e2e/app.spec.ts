@@ -376,3 +376,20 @@ test('Szene ist reine Dekoration und für Screenreader verborgen', async ({ page
   await page.goto('./');
   await expect(page.locator('.scene')).toHaveAttribute('aria-hidden', 'true');
 });
+
+test('Begleiter: Satz auf dem Start, nie auf der Hilfe-Seite, abschaltbar', async ({ page }) => {
+  await page.goto('./');
+  const companion = page.getByTestId('companion');
+  await expect(companion).toHaveText('Du bestimmst das Tempo.');
+  // Das Licht selbst ist Dekoration
+  await expect(companion.locator('.light')).toHaveAttribute('aria-hidden', 'true');
+  await axe(page);
+  await help(page).click();
+  await expect(page.getByTestId('companion')).toHaveCount(0);
+  await page.goto('./');
+  await btn(page, 'Darstellung anpassen').click();
+  await page.getByLabel('Aus', { exact: true }).check();
+  await expect(page.locator('html')).toHaveAttribute('data-companion', 'off');
+  await page.reload();
+  await expect(page.getByTestId('companion')).toHaveCount(0);
+});
