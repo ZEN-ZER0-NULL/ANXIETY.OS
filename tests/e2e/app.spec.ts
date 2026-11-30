@@ -350,7 +350,9 @@ test('Reise: kleine Geschichte in fünf Kapiteln, die Szene rückt näher, endet
   const scene = page.locator('.scene');
   await expect(scene).toHaveAttribute('data-stage', '0');
   await btn(page, /komm mit/i).click();
+  // Überschrift nur für Screenreader, sichtbar beginnt gleich die Geschichte
   await expect(heading(page)).toHaveText('Ein ruhiger Ort');
+  await expect(heading(page)).toHaveClass(/sr-only/);
   await expect(page.getByText(/schwebt eine Insel/)).toBeVisible();
   await axe(page);
   // Mehr von der Geschichte auf Wunsch
