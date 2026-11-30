@@ -9,7 +9,7 @@
     }
   },
   "quickend.text": {
-    "text": "Du hast etwas für dich getan. Die Angst muss dafür nicht ganz weg sein – manchmal ist das Gehen wichtiger als das Ankommen.",
+    "text": "Du hast etwas für dich getan.\nDie Angst muss dafür nicht ganz weg sein.\nManchmal ist das Gehen wichtiger als das Ankommen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -19,7 +19,7 @@
     "note": "Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. Der Satz zum Gehen stammt aus diesem Text."
   },
   "quickend.again": {
-    "text": "Zurück zum Anfang",
+    "text": "Ich fang nochmal von vorn an",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -37,7 +37,7 @@
     }
   },
   "quickend.worse.text": {
-    "text": "Das kann passieren. Wenn du dir Sorgen machst oder es nicht nachlässt, hol dir Unterstützung.",
+    "text": "Das kann passieren.\nWenn du dir Sorgen machst oder es nicht nachlässt, hol dir Unterstützung.",
     "review": {
       "status": "draft",
       "reviewer": null,

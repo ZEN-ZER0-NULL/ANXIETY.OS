@@ -2,11 +2,11 @@
   import Screen from '../components/Screen.svelte';
   import { nav } from '../lib/nav.svelte';
   import { startExercise } from '../lib/start-exercise';
-  import { block, t } from '../lib/content';
+  import { block, lines, t } from '../lib/content';
 </script>
 
 <Screen title={t('dark.title')}>
-  <p class="text">{t('dark.text')}</p>
+  {#each lines(t('dark.text')) as l}<p class="text bubble">{l}</p>{/each}
   <a class="call" href="tel:{block('dark.call').tel}">{t('dark.call')}</a>
   <p class="muted">{t('dark.danger')}</p>
   <a class="call quiet-call" href="tel:{block('dark.call112').tel}">{t('dark.call112')}</a>

@@ -9,7 +9,7 @@
     }
   },
   "reframe.intro": {
-    "text": "Gedanken sind keine Tatsachen. Wir schauen uns deinen Gedanken kurz genauer an.",
+    "text": "Gedanken sind keine Tatsachen.\nLass uns deinen Gedanken kurz genauer anschauen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -50,7 +50,7 @@
     ]
   },
   "reframe.thought.own": {
-    "text": "Ein anderer Gedanke",
+    "text": "Bei mir ist es ein anderer Gedanke",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -105,8 +105,8 @@
     "text": [
       "Was genau befürchte ich, dass passiert?",
       "Was spricht dafür?",
-      "Was spricht dagegen? Zum Beispiel: Hatte ich diesen Gedanken schon einmal? Was ist damals tatsächlich passiert?",
-      "Welche anderen Erklärungen sind möglich? Zum Beispiel: Könnte das, was ich spüre, auch zu einer starken Angstreaktion passen?"
+      "Was spricht dagegen?\nZum Beispiel: Hatte ich diesen Gedanken schon einmal? Was ist damals tatsächlich passiert?",
+      "Welche anderen Erklärungen sind möglich?\nZum Beispiel: Könnte das, was ich spüre, auch zu einer starken Angstreaktion passen?"
     ],
     "review": {
       "status": "draft",
@@ -117,7 +117,7 @@
     "note": "Strukturierte Fragen aus Konzept 5.4. Frage 4 darf Körpersymptome nicht pauschal als harmlos darstellen – bitte Formulierung prüfen."
   },
   "reframe.questions.hint": {
-    "text": "Du musst nichts aufschreiben. Nachdenken reicht.",
+    "text": "Du musst nichts aufschreiben.\nNachdenken reicht.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -149,7 +149,7 @@
     "note": "Ausgewogene statt positive Umformulierung (Konzept 5.4). Option 1 wörtlich aus dem Konzept."
   },
   "reframe.alt.own": {
-    "text": "Eigene Formulierung",
+    "text": "Ich sag es lieber mit eigenen Worten",
     "review": {
       "status": "draft",
       "reviewer": null,
