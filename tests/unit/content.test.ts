@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { loadContent, validate, reviewStats, ROOT } from '../../scripts/content-lib.mjs';
 // @ts-expect-error – reines JS-Modul ohne Typen
 import { renderReport } from '../../scripts/review-report.mjs';
+import { JOURNEY_CHAPTERS, JOURNEY_MORE, JOURNEY_PRACTICE } from '../../src/lib/routes';
 
 const data = loadContent();
 
@@ -82,6 +83,21 @@ describe('Inhalte', () => {
       expect(st[`settings.${k}`]).toBeTruthy();
       for (const v of vs) expect(st[`settings.${k}.${v}`], `${k}.${v}`).toBeTruthy();
     }
+  });
+
+  it('Reise: jedes Kapitel hat Text, Übungen und „mehr“ sind vollständig', () => {
+    const j = data.byFile['journey.json'];
+    for (const ch of JOURNEY_CHAPTERS) {
+      expect(typeof j[`journey.${ch}.text`]?.text, ch).toBe('string');
+      if (JOURNEY_MORE.has(ch)) expect(typeof j[`journey.${ch}.more`]?.text, ch).toBe('string');
+      if (JOURNEY_PRACTICE.has(ch)) {
+        for (const k of ['offer', 'try', 'after']) expect(typeof j[`journey.${ch}.${k}`]?.text, `${ch}.${k}`).toBe('string');
+        expect(Array.isArray(j[`journey.${ch}.steps`]?.text), ch).toBe(true);
+      }
+    }
+    // Bewusst ohne Leere, Abgrund und Verlust in der Geschichte
+    const story = JOURNEY_CHAPTERS.flatMap((ch) => [j[`journey.${ch}.text`].text, j[`journey.${ch}.more`]?.text ?? '']).join(' ');
+    expect(story).not.toMatch(/Nichts|Abgr|verloren(e|en) Hoffnung|zerbrochene Träume/);
   });
 
   it('Ohrensausen ist als schwache Datenlage markiert', () => {

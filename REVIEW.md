@@ -2,7 +2,7 @@
 
 > Diese Datei wird automatisch aus `src/content/` erzeugt (`npm run review`). Nicht von Hand bearbeiten.
 
-**Stand:** 0 von 342 Einträgen freigegeben · 342 Entwurf · 0 Änderung nötig
+**Stand:** 0 von 370 Einträgen freigegeben · 370 Entwurf · 0 Änderung nötig
 
 ## So funktioniert die Prüfung
 
@@ -156,11 +156,39 @@
 
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
-| `journey.stations` | 1. Weit draußen schwebt eine Insel. Du musst nichts tun. Schau einfach hin.<br>2. Eine Brücke aus Glas führt hinüber. Du gehst langsam, Schritt für Schritt. Manchmal ist das Gehen wichtiger als das Ankommen.<br>3. In der Mitte liegt eine stille Stadt. Hier sammelt sich, was schwer ist. Du darfst es kurz absetzen.<br>4. Auf dem Platz steht ein Baum aus Kristall. Er leuchtet leise. Hier darfst du sein, so lange, bis du bereit bist, weiterzugehen. | ⬜ Entwurf | Geführte Vorstellung (Imagery) nach einem Text des Projektinhabers, bewusst ohne Bilder von Leere, Nichts oder Schrecken. Evidenz für Imagery speziell in akuter Panik ist schwach; bei Unwirklichkeitsgefühl (Derealisation) kann Vorstellung ungünstig sein. Deshalb jederzeit überspringbar. Bitte fachlich prüfen. |  |
-| `journey.hints` | 1. Wenn du magst, lass den Atem ein wenig langsamer ausströmen. Er muss nicht tiefer werden.<br>2. Du bestimmst das Tempo. Nichts hier läuft dir weg.<br>3. Spür kurz, wo dein Körper gerade aufliegt: Boden, Stuhl, Bett.<br>4.  | ⬜ Entwurf | Hinweis 1 entspricht der Atemregel der Atemhilfe (nicht tiefer atmen). Hinweis 3 verankert im Hier und Jetzt, als Gegengewicht zur Vorstellung. |  |
 | `journey.title` | Ein ruhiger Ort | ⬜ Entwurf |  |  |
+| `journey.insel.text` | Ich möchte dir einen Ort schenken. Weit draußen, in einer stillen Weite, schwebt eine Insel. Um sie herum schimmert ein sanftes violettes Licht. Du musst nichts tun. Schau einfach hin. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. Geführte Vorstellung (Imagery): Evidenz speziell für akute Panik ist schwach; bei Unwirklichkeitsgefühl (Derealisation) kann Vorstellung ungünstig sein. Deshalb jederzeit überspringbar, und in der Stadt holt eine Übung die Aufmerksamkeit in den echten Raum. Bewusst ohne Bilder von Leere oder „Nichts“, ohne Abgrund und ohne Verlust. Bitte fachlich prüfen. |  |
+| `journey.insel.more` | Ihre steilen Hänge sind aus schwarzem Stein und Marmor. Feine Nebelschleier ziehen an den Klippen entlang. Es ist, als wäre dieser Ort schon immer dort gewesen, verborgen zwischen den Welten. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. |  |
+| `journey.insel.offer` | Bevor wir losgehen: Magst du einmal langsam ausatmen? | ⬜ Entwurf |  |  |
+| `journey.insel.try` | Ja, kurz atmen | ⬜ Entwurf |  |  |
+| `journey.insel.steps` | 1. Lass den Atem ein wenig langsamer ausströmen als sonst. Er muss nicht tiefer werden. | ⬜ Entwurf | Langes Ausatmen ohne tiefer einzuatmen, um Hyperventilation nicht zu verstärken (wie bisheriger Hinweis zu Station 1). |  |
+| `journey.insel.after` | Dann komm. Ich zeig dir den Weg. | ⬜ Entwurf |  |  |
+| `journey.bruecke.text` | Hier entlang. Eine Brücke aus Glas spannt sich hinüber, weit ins violette Licht. An ihrem Geländer stehen dicke Bücher voller Geschichten. Wir gehen langsam, Schritt für Schritt. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. Bewusst ohne „Abgrund“, um keine Höhenangst anzusprechen. |  |
+| `journey.bruecke.more` | Jedes Buch erzählt eine Geschichte. Manche handeln von Liebe und Geborgenheit, andere vom Weitergehen. Zusammen sind sie ein stilles Archiv von allem, was einmal wichtig war. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. |  |
+| `journey.bruecke.offer` | Hier liegt noch ein leeres Buch. Wenn du magst, schreib hinein, was dich gerade beschäftigt oder was dein Körper dir gerade sagt. | ⬜ Entwurf | Idee des Projektinhabers: auf dem Weg über die Brücken erzählen, was einen beschäftigt. Freies Schreiben, nichts wird gespeichert oder ausgewertet. |  |
+| `journey.bruecke.try` | Ich schreib etwas hinein | ⬜ Entwurf |  |  |
+| `journey.bruecke.steps` | 1. Schreib so viel oder so wenig, wie du magst. Ich lese nicht mit. | ⬜ Entwurf |  |  |
+| `journey.bruecke.field` | Was dich gerade beschäftigt | ⬜ Entwurf |  |  |
+| `journey.bruecke.after` | Jetzt steht es im Buch. Du musst es gerade nicht festhalten. | ⬜ Entwurf |  |  |
+| `journey.stadt.text` | In der Mitte der Insel liegt eine Stadt im Zwielicht. Zwischen dunklen Fassaden leuchten warme Lichter aus den Fenstern. Kleine Lichter säumen die Wege und zeigen uns, wo es langgeht. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. |  |
+| `journey.stadt.more` | Hier sammeln sich Erinnerungen und Geschichten. Ein leises Pulsieren geht durch die Straßen. Selbst die Schatten wirken hier ein wenig weicher. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. Zerbrochene Träume und verlorene Hoffnungen aus dem Originaltext bewusst weggelassen (Grübeln in akuter Angst). |  |
+| `journey.stadt.offer` | Bevor wir weitergehen: Schau dich einmal dort um, wo du wirklich bist. Die Insel wartet so lange. | ⬜ Entwurf | Idee des Projektinhabers (5 Dinge sehen). Holt die Aufmerksamkeit mitten in der Vorstellung in den echten Raum; Teil von 5-4-3-2-1 (verbreitete Übung, nicht speziell für Panikattacken geprüft). |  |
+| `journey.stadt.try` | Ja, ich schau mich um | ⬜ Entwurf |  |  |
+| `journey.stadt.steps` | 1. Finde 5 Dinge, die du gerade um dich herum siehst. Nenne sie leise oder in Gedanken.<br>2. Und jetzt 3 Geräusche, die du hören kannst. | ⬜ Entwurf |  |  |
+| `journey.stadt.after` | Die Lichter der Stadt sind noch da. Komm, der Platz ist gleich dort vorn. | ⬜ Entwurf |  |  |
+| `journey.baum.text` | Im Herzen der Stadt öffnet sich ein großer Platz. Dort steht ein Baum aus dunklem Kristall. Durch die feinen Risse in seinem Stamm dringt ein sanftes Licht. Hier wohne ich. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. |  |
+| `journey.baum.more` | Wenn der Wind durch die kristallenen Zweige streicht, klingt ein leises Flüstern. Worte, die nie jemand gehört hat, haben hier einen Platz gefunden. Dieser Ort erzählt davon, dass nicht alles, was zerbricht, für immer verloren ist. Aus den Bruchstücken kann etwas Neues entstehen, auf seine eigene Weise schön. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. |  |
+| `journey.baum.offer` | Setz dich ruhig zu mir. Magst du kurz spüren, wo dein Körper gerade aufliegt? | ⬜ Entwurf |  |  |
+| `journey.baum.try` | Ja, ich spür hin | ⬜ Entwurf |  |  |
+| `journey.baum.steps` | 1. Spür, wo dein Körper gerade aufliegt: Boden, Stuhl, Bett.<br>2. Wenn du sitzt oder stehst: Drück die Füße leicht in den Boden. | ⬜ Entwurf |  |  |
+| `journey.baum.after` | Das Licht im Baum leuchtet leise weiter. | ⬜ Entwurf |  |  |
+| `journey.bleiben.text` | Hier, zwischen der Stille und den Lichtern, darfst du verweilen. So lange, wie du möchtest. Wenn du magst, erzähl mir, was gerade da ist. Dann schauen wir zusammen, was dir guttut. | ⬜ Entwurf | Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. |  |
 | `journey.next` | Ich geh weiter | ⬜ Entwurf |  |  |
-| `journey.arrive` | Ich bin da | ⬜ Entwurf |  |  |
+| `journey.more` | Erzähl mir mehr | ⬜ Entwurf |  |  |
+| `journey.practice.done` | Hab ich gemacht | ⬜ Entwurf |  |  |
+| `journey.practice.next` | Okay, weiter | ⬜ Entwurf |  |  |
+| `journey.end.ask` | Ja, ich erzähl dir, was da ist | ⬜ Entwurf |  |  |
+| `journey.end.done` | Ich bin fertig für jetzt | ⬜ Entwurf |  |  |
 | `journey.skip` | Lieber direkt zur Frage | ⬜ Entwurf |  |  |
 
 ## `learn.json`
