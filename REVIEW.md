@@ -2,7 +2,7 @@
 
 > Diese Datei wird automatisch aus `src/content/` erzeugt (`npm run review`). Nicht von Hand bearbeiten.
 
-**Stand:** 0 von 341 Einträgen freigegeben · 341 Entwurf · 0 Änderung nötig
+**Stand:** 0 von 342 Einträgen freigegeben · 342 Entwurf · 0 Änderung nötig
 
 ## So funktioniert die Prüfung
 
@@ -57,6 +57,7 @@
 
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
+| `companion.greeting` | Hallo. Schön, dass du hier bist. | ⬜ Entwurf | Begrüßung durch das Baumlicht beim Öffnen (Wunsch Projektinhaber, 30.11.2026). Bewusst ohne Tageszeit, ohne Namen und ohne „willkommen zurück“: Die App speichert nicht, ob jemand schon einmal da war. Zwei kurze Sprechblasen vor der Überschrift; die Knöpfe und der Hilfe-Link sind sofort da. |  |
 | `companion.start` | Du bestimmst das Tempo. | ⬜ Entwurf | Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016). |  |
 | `companion.sort` | Beides ist möglich. Du kannst mit dem ersten anfangen. | ⬜ Entwurf | Zeigt einen Einstieg, ohne den zweiten Vorschlag abzuwerten. Keine Aussage darüber, welcher Vorschlag besser hilft. |  |
 | `companion.grounding` | Ein Ding reicht. | ⬜ Entwurf | Senkt den Anspruch an die Übung. Kein Lob, keine Bewertung. |  |
