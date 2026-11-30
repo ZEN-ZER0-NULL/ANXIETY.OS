@@ -5,7 +5,7 @@
 // - das Licht spricht Überschrift und Einleitung als Sprechblasen, die Knöpfe sind die Antworten;
 // - höchstens ein zusätzlicher kurzer Satz pro Bildschirm, und nur dort, wo er eine Entscheidung leichter macht;
 // - kein Lob, keine Punkte, keine Fragen nach dem Befinden;
-// - auf Hilfe- und Dunkel-Bildschirm tritt er ganz zurück (nichts lenkt von Notruf und TelefonSeelsorge ab);
+// - auf Hilfe- und Dunkel-Bildschirm rahmt er nur: keine Verzögerung, kein Zusatzsatz, Nummern sofort sichtbar;
 // - abschaltbar (Einstellung „Begleiter“), bei reduzierter Bewegung steht er still.
 import type { Screen } from './routes';
 
@@ -26,24 +26,24 @@ const CUES: Partial<Record<Screen, CompanionCue>> = {
   quickEnd: { mode: 'home', text: 'companion.quickEnd' },
 };
 
-/** Bildschirme, auf denen der Begleiter nie erscheint – auch nicht in einer Übung. */
-export const COMPANION_NEVER: ReadonlySet<Screen> = new Set(['emergency', 'dark']);
+/**
+ * Hilfe und Dunkel: Das Licht rahmt das Gespräch, verzögert aber nichts. Sprechblasen erscheinen
+ * sofort ohne Animation, kein Zusatzsatz, Notrufnummern bleiben ohne Klickpfad sichtbar.
+ */
+export const COMPANION_URGENT: ReadonlySet<Screen> = new Set(['emergency', 'dark']);
 
 /**
- * Nachschlage-Seiten: Hier spricht der Begleiter nicht, sie bleiben ruhige Lese- und Einstellungsseiten.
- * Überall sonst ist der Bildschirm ein Gespräch: Das Licht sagt Überschrift und Einleitung als
- * Sprechblasen, die Knöpfe sind die Antworten zum Antippen. Keine freie Eingabe, keine KI, alles vorgegeben.
+ * Der ganze Weg durch die App ist ein Gespräch mit dem Baumlicht (Entscheidung Projektinhaber,
+ * 30.11.2026): Das Licht sagt Überschrift und Einleitung als Sprechblasen, die Knöpfe sind die
+ * Antworten zum Antippen. Keine freie Eingabe, keine KI, alles vorgegeben. Aus: klassischer Aufbau.
  */
-export const COMPANION_QUIET: ReadonlySet<Screen> = new Set(['learn', 'symptomsLearn', 'about', 'settings']);
-
-/** Wird dieser Bildschirm als Gespräch mit dem Baumlicht gezeigt? */
-export function talks(screen: Screen, enabled: boolean): boolean {
-  return enabled && !COMPANION_NEVER.has(screen) && !COMPANION_QUIET.has(screen);
+export function talks(_screen: Screen, enabled: boolean): boolean {
+  return enabled;
 }
 
 /** Was der Begleiter auf einem Bildschirm zeigt; null = er schweigt (Licht bleibt im Baum). */
 export function companionFor(screen: Screen, enabled: boolean): CompanionCue | null {
-  if (!enabled || COMPANION_NEVER.has(screen)) return null;
+  if (!enabled || COMPANION_URGENT.has(screen)) return null;
   return CUES[screen] ?? null;
 }
 
