@@ -1,34 +1,4 @@
 {
-  "journey.stations": {
-    "text": [
-      "Weit draußen schwebt eine Insel.\nDu musst nichts tun.\nSchau einfach hin.",
-      "Eine Brücke aus Glas führt hinüber.\nDu gehst langsam, Schritt für Schritt.\nManchmal ist das Gehen wichtiger als das Ankommen.",
-      "In der Mitte liegt eine stille Stadt.\nHier sammelt sich, was schwer ist.\nDu darfst es kurz absetzen.",
-      "Auf dem Platz steht ein Baum aus Kristall.\nEr leuchtet leise.\nHier darfst du sein, so lange, bis du bereit bist, weiterzugehen."
-    ],
-    "review": {
-      "status": "draft",
-      "reviewer": null,
-      "date": null,
-      "comment": null
-    },
-    "note": "Geführte Vorstellung (Imagery) nach einem Text des Projektinhabers, bewusst ohne Bilder von Leere, Nichts oder Schrecken. Evidenz für Imagery speziell in akuter Panik ist schwach; bei Unwirklichkeitsgefühl (Derealisation) kann Vorstellung ungünstig sein. Deshalb jederzeit überspringbar. Bitte fachlich prüfen."
-  },
-  "journey.hints": {
-    "text": [
-      "Wenn du magst, lass den Atem ein wenig langsamer ausströmen.\nEr muss nicht tiefer werden.",
-      "Du bestimmst das Tempo.\nNichts hier läuft dir weg.",
-      "Spür kurz, wo dein Körper gerade aufliegt: Boden, Stuhl, Bett.",
-      ""
-    ],
-    "review": {
-      "status": "draft",
-      "reviewer": null,
-      "date": null,
-      "comment": null
-    },
-    "note": "Hinweis 1 entspricht der Atemregel der Atemhilfe (nicht tiefer atmen). Hinweis 3 verankert im Hier und Jetzt, als Gegengewicht zur Vorstellung."
-  },
   "journey.title": {
     "text": "Ein ruhiger Ort",
     "review": {
@@ -37,6 +7,262 @@
       "date": null,
       "comment": null
     }
+  },
+  "journey.insel.text": {
+    "text": "Ich möchte dir einen Ort schenken.\nWeit draußen, in einer stillen Weite, schwebt eine Insel.\nUm sie herum schimmert ein sanftes violettes Licht.\nDu musst nichts tun. Schau einfach hin.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. Geführte Vorstellung (Imagery): Evidenz speziell für akute Panik ist schwach; bei Unwirklichkeitsgefühl (Derealisation) kann Vorstellung ungünstig sein. Deshalb jederzeit überspringbar, und in der Stadt holt eine Übung die Aufmerksamkeit in den echten Raum. Bewusst ohne Bilder von Leere oder „Nichts“, ohne Abgrund und ohne Verlust. Bitte fachlich prüfen."
+  },
+  "journey.insel.more": {
+    "text": "Ihre steilen Hänge sind aus schwarzem Stein und Marmor.\nFeine Nebelschleier ziehen an den Klippen entlang.\nEs ist, als wäre dieser Ort schon immer dort gewesen, verborgen zwischen den Welten.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen."
+  },
+  "journey.insel.offer": {
+    "text": "Bevor wir losgehen:\nMagst du einmal langsam ausatmen?",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.insel.try": {
+    "text": "Ja, kurz atmen",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.insel.steps": {
+    "text": [
+      "Lass den Atem ein wenig langsamer ausströmen als sonst.\nEr muss nicht tiefer werden."
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Langes Ausatmen ohne tiefer einzuatmen, um Hyperventilation nicht zu verstärken (wie bisheriger Hinweis zu Station 1)."
+  },
+  "journey.insel.after": {
+    "text": "Dann komm.\nIch zeig dir den Weg.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.bruecke.text": {
+    "text": "Hier entlang.\nEine Brücke aus Glas spannt sich hinüber, weit ins violette Licht.\nAn ihrem Geländer stehen dicke Bücher voller Geschichten.\nWir gehen langsam, Schritt für Schritt.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. Bewusst ohne „Abgrund“, um keine Höhenangst anzusprechen."
+  },
+  "journey.bruecke.more": {
+    "text": "Jedes Buch erzählt eine Geschichte.\nManche handeln von Liebe und Geborgenheit, andere vom Weitergehen.\nZusammen sind sie ein stilles Archiv von allem, was einmal wichtig war.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen."
+  },
+  "journey.bruecke.offer": {
+    "text": "Hier liegt noch ein leeres Buch.\nWenn du magst, schreib hinein, was dich gerade beschäftigt oder was dein Körper dir gerade sagt.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Idee des Projektinhabers: auf dem Weg über die Brücken erzählen, was einen beschäftigt. Freies Schreiben, nichts wird gespeichert oder ausgewertet."
+  },
+  "journey.bruecke.try": {
+    "text": "Ich schreib etwas hinein",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.bruecke.steps": {
+    "text": [
+      "Schreib so viel oder so wenig, wie du magst.\nIch lese nicht mit."
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.bruecke.field": {
+    "text": "Was dich gerade beschäftigt",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.bruecke.after": {
+    "text": "Jetzt steht es im Buch.\nDu musst es gerade nicht festhalten.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.stadt.text": {
+    "text": "In der Mitte der Insel liegt eine Stadt im Zwielicht.\nZwischen dunklen Fassaden leuchten warme Lichter aus den Fenstern.\nKleine Lichter säumen die Wege und zeigen uns, wo es langgeht.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen."
+  },
+  "journey.stadt.more": {
+    "text": "Hier sammeln sich Erinnerungen und Geschichten.\nEin leises Pulsieren geht durch die Straßen.\nSelbst die Schatten wirken hier ein wenig weicher.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen. Zerbrochene Träume und verlorene Hoffnungen aus dem Originaltext bewusst weggelassen (Grübeln in akuter Angst)."
+  },
+  "journey.stadt.offer": {
+    "text": "Bevor wir weitergehen:\nSchau dich einmal dort um, wo du wirklich bist.\nDie Insel wartet so lange.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Idee des Projektinhabers (5 Dinge sehen). Holt die Aufmerksamkeit mitten in der Vorstellung in den echten Raum; Teil von 5-4-3-2-1 (verbreitete Übung, nicht speziell für Panikattacken geprüft)."
+  },
+  "journey.stadt.try": {
+    "text": "Ja, ich schau mich um",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.stadt.steps": {
+    "text": [
+      "Finde 5 Dinge, die du gerade um dich herum siehst.\nNenne sie leise oder in Gedanken.",
+      "Und jetzt 3 Geräusche, die du hören kannst."
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.stadt.after": {
+    "text": "Die Lichter der Stadt sind noch da.\nKomm, der Platz ist gleich dort vorn.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.baum.text": {
+    "text": "Im Herzen der Stadt öffnet sich ein großer Platz.\nDort steht ein Baum aus dunklem Kristall.\nDurch die feinen Risse in seinem Stamm dringt ein sanftes Licht.\nHier wohne ich.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen."
+  },
+  "journey.baum.more": {
+    "text": "Wenn der Wind durch die kristallenen Zweige streicht, klingt ein leises Flüstern.\nWorte, die nie jemand gehört hat, haben hier einen Platz gefunden.\nDieser Ort erzählt davon, dass nicht alles, was zerbricht, für immer verloren ist.\nAus den Bruchstücken kann etwas Neues entstehen, auf seine eigene Weise schön.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen."
+  },
+  "journey.baum.offer": {
+    "text": "Setz dich ruhig zu mir.\nMagst du kurz spüren, wo dein Körper gerade aufliegt?",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.baum.try": {
+    "text": "Ja, ich spür hin",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.baum.steps": {
+    "text": [
+      "Spür, wo dein Körper gerade aufliegt: Boden, Stuhl, Bett.",
+      "Wenn du sitzt oder stehst: Drück die Füße leicht in den Boden."
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.baum.after": {
+    "text": "Das Licht im Baum leuchtet leise weiter.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.bleiben.text": {
+    "text": "Hier, zwischen der Stille und den Lichtern, darfst du verweilen.\nSo lange, wie du möchtest.\nWenn du magst, erzähl mir, was gerade da ist.\nDann schauen wir zusammen, was dir guttut.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Nach dem Text „Die Reise selbst“ des Projektinhabers (30.11.2026), gekürzt auf kurze Sprechblasen."
   },
   "journey.next": {
     "text": "Ich geh weiter",
@@ -47,8 +273,44 @@
       "comment": null
     }
   },
-  "journey.arrive": {
-    "text": "Ich bin da",
+  "journey.more": {
+    "text": "Erzähl mir mehr",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.practice.done": {
+    "text": "Hab ich gemacht",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.practice.next": {
+    "text": "Okay, weiter",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.end.ask": {
+    "text": "Ja, ich erzähl dir, was da ist",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "journey.end.done": {
+    "text": "Ich bin fertig für jetzt",
     "review": {
       "status": "draft",
       "reviewer": null,

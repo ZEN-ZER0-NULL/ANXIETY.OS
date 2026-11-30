@@ -345,7 +345,7 @@ test('Szenenbild ist eingebunden und geladen', async ({ page }) => {
   expect(await img.evaluate((el: HTMLImageElement) => el.decode().then(() => el.naturalWidth))).toBeGreaterThan(0);
 });
 
-test('Reise: vier Stationen, die Szene rückt näher, endet bei der Frage', async ({ page }) => {
+test('Reise: kleine Geschichte in fünf Kapiteln, die Szene rückt näher, endet bei der Frage', async ({ page }) => {
   await page.goto('./');
   const scene = page.locator('.scene');
   await expect(scene).toHaveAttribute('data-stage', '0');
@@ -353,20 +353,56 @@ test('Reise: vier Stationen, die Szene rückt näher, endet bei der Frage', asyn
   await expect(heading(page)).toHaveText('Ein ruhiger Ort');
   await expect(page.getByText(/schwebt eine Insel/)).toBeVisible();
   await axe(page);
-  for (const stage of ['1', '2', '3']) {
+  // Mehr von der Geschichte auf Wunsch
+  await btn(page, 'Erzähl mir mehr').click();
+  await expect(page.getByText(/schwarzem Stein und Marmor/)).toBeVisible();
+  await expect(btn(page, 'Erzähl mir mehr')).toHaveCount(0);
+  for (const stage of ['1', '2', '3', '4']) {
     await btn(page, 'Ich geh weiter').click();
     await expect(scene).toHaveAttribute('data-stage', stage);
   }
-  await expect(page.getByText(/Baum aus Kristall/)).toBeVisible();
+  await expect(page.getByText(/darfst du verweilen/)).toBeVisible();
+  await expect(btn(page, 'Ich geh weiter')).toHaveCount(0);
   await btn(page, /Zurück/).click();
-  await expect(scene).toHaveAttribute('data-stage', '2');
+  await expect(scene).toHaveAttribute('data-stage', '3');
+  await expect(page.getByText('Hier wohne ich.')).toBeVisible();
   await btn(page, 'Ich geh weiter').click();
-  await btn(page, 'Ich bin da').click();
+  await btn(page, 'Ja, ich erzähl dir, was da ist').click();
   await expect(heading(page)).toHaveText('Was ist gerade da?');
   await btn(page, 'Ich weiß es nicht genau').click();
   await btn(page, 'Ein einfacher Schritt').click();
   await finishSteps(page);
   await expect(scene).toHaveAttribute('data-stage', '4');
+});
+
+test('Reise: Übungen unterwegs sind freiwillig, das Buch wird nicht gespeichert', async ({ page }) => {
+  await page.goto('./');
+  await btn(page, /komm mit/i).click();
+  await btn(page, 'Ich geh weiter').click();
+  // Brücke: ins leere Buch schreiben
+  await btn(page, 'Ich schreib etwas hinein').click();
+  await expect(page.getByTestId('companion')).toContainText('Ich schreib etwas hinein');
+  const book = page.getByRole('textbox', { name: /Was dich gerade beschäftigt/ });
+  await book.fill('Morgen das Gespräch');
+  await axe(page);
+  await btn(page, 'Hab ich gemacht').click();
+  await expect(page.getByText('Jetzt steht es im Buch.')).toBeVisible();
+  expect(JSON.stringify(await page.evaluate(() => ({ ...localStorage, ...sessionStorage })))).not.toContain('Morgen');
+  await btn(page, 'Ich geh weiter').click();
+  // Stadt: 5 Dinge sehen, im echten Raum
+  await expect(page.getByText(/wo du wirklich bist/)).toBeVisible();
+  await btn(page, 'Ja, ich schau mich um').click();
+  await expect(page.getByText(/5 Dinge, die du gerade um dich herum siehst/)).toBeVisible();
+  await btn(page, 'Okay, weiter').click();
+  await expect(page.getByText(/3 Geräusche/)).toBeVisible();
+  await btn(page, 'Hab ich gemacht').click();
+  await expect(page.locator('.scene')).toHaveAttribute('data-stage', '2');
+  await btn(page, 'Ich geh weiter').click();
+  await expect(page.locator('.scene')).toHaveAttribute('data-stage', '3');
+  // Ende: auch ohne Frage zum kurzen Halt
+  await btn(page, 'Ich geh weiter').click();
+  await btn(page, 'Ich bin fertig für jetzt').click();
+  await expect(heading(page)).toHaveText('Kurzer Halt');
 });
 
 test('Reise lässt sich jederzeit überspringen', async ({ page }) => {
