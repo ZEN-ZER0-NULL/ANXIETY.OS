@@ -10,13 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     # Offizielles Playwright-Image: Browser und Systempakete sind schon drin.
     # Kein apt-get mehr nötig, das bei Paketspiegel-Ausfällen die CI blockiert hat.
-    # Version muss zu @playwright/test in package-lock.json passen.
+    # Version muss zu @playwright/test in package-lock.json passen (beide bei Updates zusammen anheben).
     container:
-      image: mcr.microsoft.com/playwright:v1.63.0-noble
+      image: mcr.microsoft.com/playwright:v1.65.1-noble
       options: --user 1001
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
