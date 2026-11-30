@@ -2,7 +2,7 @@
   // Innerer Anker im kurzen Halt, als kleines Gespräch mit dem Baumlicht.
   // Der Anker hängt an einer eigenen Handlung (länger ausatmen), nicht am Licht als Beschützer.
   // Freiwillig, jederzeit abbrechbar, nichts wird gespeichert.
-  import { list, t } from '../lib/content';
+  import { lines, list, t } from '../lib/content';
 
   const steps = list('companion.anchor.steps');
   /** -2 Angebot · -1 abgelehnt · 0..n-1 Schritt · n Übergabe */
@@ -21,7 +21,11 @@
 
 <div class="anchor" role="log" aria-live="polite" data-testid="anchor">
   {#each log as m}
-    <p class={m.who === 'light' ? 'bubble' : 'me'}>{m.text}</p>
+    {#if m.who === 'light'}
+      {#each lines(m.text) as l}<p class="bubble">{l}</p>{/each}
+    {:else}
+      <p class="me">{m.text}</p>
+    {/if}
   {/each}
   {#if at === -2}
     <div class="replies">

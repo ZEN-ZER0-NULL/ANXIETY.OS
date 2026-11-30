@@ -13,7 +13,7 @@ async function axe(page: Page) {
 }
 
 async function ask(page: Page) {
-  await btn(page, 'Gleich zur Frage: Was ist gerade da?').click();
+  await btn(page, 'Lieber gleich zur Frage, was gerade da ist').click();
   await expect(heading(page)).toHaveText('Was ist gerade da?');
 }
 
@@ -35,7 +35,7 @@ test('Entwurfs-Banner ist sichtbar und nicht schließbar', async ({ page }) => {
 test('Start: ankommen, keine Notfallfrage, keine Skala', async ({ page }) => {
   await page.goto('./');
   await expect(heading(page)).toHaveText(START);
-  await expect(btn(page, /Komm mit/)).toBeVisible();
+  await expect(btn(page, /komm mit/i)).toBeVisible();
   await expect(page.getByText(/Trifft etwas davon/)).toHaveCount(0);
   await expect(page.locator('a[href^="tel:"]')).toHaveCount(0);
   await axe(page);
@@ -55,7 +55,7 @@ test('Sortieren: anerkennen, zwei Schritte, Übung, kurzer Halt', async ({ page 
   await expect(heading(page)).toHaveText('Kurzer Halt');
   await expect(page.getByText(/Gehen wichtiger als das Ankommen/)).toBeVisible();
   await axe(page);
-  await btn(page, 'Zurück zum Anfang').click();
+  await btn(page, 'Ich fang nochmal von vorn an').click();
   await expect(heading(page)).toHaveText(START);
 });
 
@@ -132,7 +132,7 @@ test('Suizidgedanken: ruhige Seite mit direktem Anruf', async ({ page }) => {
   await expect(page.locator('a[href="tel:08001110111"]')).toBeVisible();
   await expect(page.locator('a[href="tel:112"]')).toBeVisible();
   await axe(page);
-  await btn(page, 'Lieber schreiben oder andere Wege').click();
+  await btn(page, 'Ich würde lieber schreiben oder etwas anderes nutzen').click();
   await expect(heading(page)).toHaveText('Hilfe');
 });
 
@@ -159,9 +159,9 @@ test('Grounding und Atemhilfe sind abbrechbar', async ({ page }) => {
 
   await btn(page, 'Sanfte Atemhilfe').click();
   await axe(page);
-  await btn(page, 'Starten').click();
+  await btn(page, "Ich probier's").click();
   await expect(page.getByText('Ein', { exact: true })).toBeVisible();
-  await btn(page, 'Beenden').last().click();
+  await btn(page, 'Ich hör auf').click();
   await expect(page.getByText('Atme jetzt einfach normal weiter.')).toBeVisible();
 });
 
@@ -237,14 +237,14 @@ test('Körpersignale: Auswahl, Erklärung, Nachfrage, nächstes Signal', async (
   await expect(page.getByText('Signal 1 von 2')).toBeVisible();
   await expect(page.getByText(/Mundwinkel hängt.*sofort 112/)).toBeVisible();
   await expect(page.getByText(/Schlaganfall/)).toHaveCount(0);
-  await btn(page, 'Genauer erklärt').click();
+  await btn(page, 'Erklär mir mehr').click();
   await expect(page.getByText(/Blut, Spritzen oder Verletzungen/)).toBeVisible();
   await axe(page);
   await btn(page, 'Weiter').click();
   await expect(heading(page)).toHaveText('Und deine Angst – wie ist sie jetzt?');
   await btn(page, 'Stärker').click();
   await expect(heading(page)).toHaveText('Das kann passieren');
-  await btn(page, 'Weiter mit dem nächsten Signal').click();
+  await btn(page, 'Ich mach mit dem nächsten Signal weiter').click();
   await expect(heading(page)).toHaveText('Übelkeit, Bauchgrummeln');
   await btn(page, 'Weiter').click();
   await btn(page, 'Etwas weniger').click();
@@ -277,8 +277,8 @@ test('Körpersignale: Wechsel zum Grounding behält den kurzen Halt', async ({ p
   await btn(page, 'Erklär es mir').click();
   await btn(page, 'Weiter').click();
   await btn(page, 'Etwas weniger').click();
-  await btn(page, /Noch eine Übung/).click();
-  await btn(page, 'Ein Gegenstand').click();
+  await btn(page, /noch eine Übung/).click();
+  await btn(page, 'Ich nehme mir einen Gegenstand').click();
   await finishSteps(page);
   await expect(heading(page)).toHaveText('Kurzer Halt');
 });
@@ -299,7 +299,7 @@ test('Ablenken: Rückwärts zählen', async ({ page }) => {
   await btn(page, 'Ablenken').click();
   await expect(heading(page)).toHaveText('Ablenken');
   await axe(page);
-  await btn(page, 'Rückwärts zählen').click();
+  await btn(page, 'Ich zähle rückwärts').click();
   await expect(page.getByText(/100, 97, 94/)).toBeVisible();
   await finishSteps(page);
   await expect(heading(page)).toHaveText('Kurzer Halt');
@@ -349,19 +349,19 @@ test('Reise: vier Stationen, die Szene rückt näher, endet bei der Frage', asyn
   await page.goto('./');
   const scene = page.locator('.scene');
   await expect(scene).toHaveAttribute('data-stage', '0');
-  await btn(page, /Komm mit/).click();
+  await btn(page, /komm mit/i).click();
   await expect(heading(page)).toHaveText('Ein ruhiger Ort');
   await expect(page.getByText(/schwebt eine Insel/)).toBeVisible();
   await axe(page);
   for (const stage of ['1', '2', '3']) {
-    await btn(page, 'Weitergehen').click();
+    await btn(page, 'Ich geh weiter').click();
     await expect(scene).toHaveAttribute('data-stage', stage);
   }
   await expect(page.getByText(/Baum aus Kristall/)).toBeVisible();
   await btn(page, /Zurück/).click();
   await expect(scene).toHaveAttribute('data-stage', '2');
-  await btn(page, 'Weitergehen').click();
-  await btn(page, 'Hier ankommen').click();
+  await btn(page, 'Ich geh weiter').click();
+  await btn(page, 'Ich bin da').click();
   await expect(heading(page)).toHaveText('Was ist gerade da?');
   await btn(page, 'Ich weiß es nicht genau').click();
   await btn(page, 'Ein einfacher Schritt').click();
@@ -371,8 +371,8 @@ test('Reise: vier Stationen, die Szene rückt näher, endet bei der Frage', asyn
 
 test('Reise lässt sich jederzeit überspringen', async ({ page }) => {
   await page.goto('./');
-  await btn(page, /Komm mit/).click();
-  await btn(page, 'Direkt zur Frage').click();
+  await btn(page, /komm mit/i).click();
+  await btn(page, 'Lieber direkt zur Frage').click();
   await expect(heading(page)).toHaveText('Was ist gerade da?');
 });
 
@@ -421,7 +421,7 @@ test('Innerer Anker im kurzen Halt: freiwillig, drei Schritte, Übergabe an die 
   await expect(anchor).toContainText('Schließ kurz die Augen');
   await btn(page, 'Weiter').click();
   await btn(page, 'Weiter').click();
-  await btn(page, 'Erledigt').click();
+  await btn(page, 'Hab ich gemacht').click();
   await expect(anchor).toContainText('Das Ausatmen hast du gemacht, nicht ich.');
   await axe(page);
   // Ablehnen ist genauso leicht

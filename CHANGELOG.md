@@ -4,6 +4,9 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 
 ## [Unveröffentlicht]
 
+### Geändert
+- **Texte als Gespräch:** 88 Textbausteine umgeschrieben, bevor die fachliche Prüfung beginnt. Ein Gedanke pro Sprechblase (Zeilenumbruch im Inhalt), Antwortknöpfe in eigenen Worten („Ja, ich komm mit“, „Ich zähle rückwärts“, „Okay, weiter“). Inhalt und fachliche Aussagen unverändert; Erklärungen zu Körpersignalen nur in Sätze geteilt, nicht umformuliert. Notrufnummern und Warnhinweise wortgleich.
+
 ### Neu
 - **Der ganze Weg als Gespräch:** Mit eingeschaltetem Begleiter spricht das Baumlicht auf jedem Bildschirm, auch in Übungsschritten, auf Angst verstehen, Über, Darstellung, Hilfe und Dunkel. Auf Hilfe und Dunkel rahmt es nur: keine Einblendung, keine Verzögerung, kein Zusatzsatz, Notrufnummern sofort sichtbar.
 - **Innerer Anker im kurzen Halt:** ein freiwilliges kleines Gespräch („nimm dir etwas für unterwegs mit“) mit drei Schritten: Augen schließen oder auf einen Punkt schauen, das Licht vorstellen, einmal länger aus- als einatmen. Am Ende gibt das Licht die Wirkung an die Person zurück („Das Ausatmen hast du gemacht, nicht ich“). Ablehnen ist ein Tipp.

@@ -18,7 +18,7 @@
     }
   },
   "symptoms.select.hint": {
-    "text": "Wähle alles, was passt. Wir gehen es dann einzeln durch.",
+    "text": "Wähle alles, was passt.\nWir gehen es dann einzeln durch.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -36,7 +36,7 @@
     }
   },
   "symptoms.intro": {
-    "text": "Was du spürst, ist echt. Du bildest es dir nicht ein. Dein Körper ist gerade im Alarmmodus, und jedes dieser Signale hat eine Erklärung.",
+    "text": "Was du spürst, ist echt.\nDu bildest es dir nicht ein.\nDein Körper ist gerade im Alarmmodus, und jedes dieser Signale hat eine Erklärung.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -50,7 +50,7 @@
     ]
   },
   "symptoms.more": {
-    "text": "Genauer erklärt",
+    "text": "Erklär mir mehr",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -59,7 +59,7 @@
     }
   },
   "symptoms.less": {
-    "text": "Weniger anzeigen",
+    "text": "Das reicht mir",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -150,7 +150,7 @@
     }
   },
   "symptoms.ask.more.text": {
-    "text": "Wenn man genau auf den Körper achtet, wird die Angst manchmal erst einmal stärker. Du kannst weitermachen, deine Aufmerksamkeit nach außen lenken oder dir Hilfe holen.",
+    "text": "Wenn man genau auf den Körper achtet, wird die Angst manchmal erst einmal stärker.\nDu kannst weitermachen, deine Aufmerksamkeit nach außen lenken oder dir Hilfe holen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -160,7 +160,7 @@
     "note": "Bei 'stärker' wird kein Weiterbohren erzwungen; Ausweg über Grounding (Aufmerksamkeit nach außen) oder Hilfe."
   },
   "symptoms.ask.more.continue": {
-    "text": "Weiter mit dem nächsten Signal",
+    "text": "Ich mach mit dem nächsten Signal weiter",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -169,7 +169,7 @@
     }
   },
   "symptoms.ask.more.finish": {
-    "text": "Weiter",
+    "text": "Okay, weiter",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -178,7 +178,7 @@
     }
   },
   "symptoms.ask.more.ground": {
-    "text": "Aufmerksamkeit nach außen lenken",
+    "text": "Ich lenk meine Aufmerksamkeit nach außen",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -196,7 +196,7 @@
     }
   },
   "symptoms.done.text": {
-    "text": "Sie sind echt, und sie haben eine Erklärung. Sie können eine Weile bleiben, auch wenn du sie verstehst.",
+    "text": "Sie sind echt, und sie haben eine Erklärung.\nSie können eine Weile bleiben, auch wenn du sie verstehst.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -205,7 +205,7 @@
     }
   },
   "symptoms.done.next": {
-    "text": "Weiter",
+    "text": "Okay, weiter",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -214,7 +214,7 @@
     }
   },
   "symptoms.done.ground": {
-    "text": "Noch eine Übung: Im Raum ankommen",
+    "text": "Ich mach noch eine Übung: Im Raum ankommen",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -352,7 +352,7 @@
     }
   },
   "symptoms.brust.short": {
-    "text": "Brustschmerz gehört zu den häufigsten Beschwerden bei Panikattacken. Schnelles Atmen kann selbst Druck und Schmerz in der Brust auslösen.",
+    "text": "Brustschmerz gehört zu den häufigsten Beschwerden bei Panikattacken.\nSchnelles Atmen kann selbst Druck und Schmerz in der Brust auslösen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -419,7 +419,7 @@
     }
   },
   "symptoms.atem.short": {
-    "text": "Bei Angst atmen viele schneller oder tiefer, als der Körper gerade braucht – oft ohne es zu merken. Das Gefühl, nicht genug Luft zu bekommen, kann dabei trotzdem sehr stark sein. Du musst nicht extra tief einatmen.",
+    "text": "Bei Angst atmen viele schneller oder tiefer, als der Körper gerade braucht – oft ohne es zu merken.\nDas Gefühl, nicht genug Luft zu bekommen, kann dabei trotzdem sehr stark sein.\nDu musst nicht extra tief einatmen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -486,7 +486,7 @@
     }
   },
   "symptoms.schwindel.short": {
-    "text": "Schnelles Atmen senkt den CO₂-Gehalt im Blut. Dann ziehen sich Blutgefäße im Gehirn leicht zusammen – das fühlt sich an wie Schwindel oder Leere im Kopf. Bei Panik steigt der Blutdruck eher an; tatsächlich ohnmächtig werden Menschen dabei selten.",
+    "text": "Schnelles Atmen senkt den CO₂-Gehalt im Blut.\nDann ziehen sich Blutgefäße im Gehirn leicht zusammen – das fühlt sich an wie Schwindel oder Leere im Kopf.\nBei Panik steigt der Blutdruck eher an; tatsächlich ohnmächtig werden Menschen dabei selten.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -552,7 +552,7 @@
     }
   },
   "symptoms.kribbeln.short": {
-    "text": "Wenn durch schnelles Atmen CO₂ im Blut fehlt, werden Nerven reizbarer. Das zeigt sich oft als Kribbeln oder Taubheit in Händen, Füßen oder um den Mund.",
+    "text": "Wenn durch schnelles Atmen CO₂ im Blut fehlt, werden Nerven reizbarer.\nDas zeigt sich oft als Kribbeln oder Taubheit in Händen, Füßen oder um den Mund.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -615,7 +615,7 @@
     }
   },
   "symptoms.herz.short": {
-    "text": "Bei Angst schüttet dein Körper Adrenalin aus. Es lässt dein Herz schneller und kräftiger schlagen, damit die Muskeln mehr Blut bekommen – dein Körper macht sich bereit zum Weglaufen.",
+    "text": "Bei Angst schüttet dein Körper Adrenalin aus.\nEs lässt dein Herz schneller und kräftiger schlagen, damit die Muskeln mehr Blut bekommen – dein Körper macht sich bereit zum Weglaufen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -682,7 +682,7 @@
     }
   },
   "symptoms.zittern.short": {
-    "text": "Jeder Mensch hat ein feines, unsichtbares Muskelzittern. Adrenalin verstärkt es direkt in den Muskeln – deshalb zittern Hände und Knie bei Angst. Das ist ein Zeichen für Alarm, nicht für Schwäche.",
+    "text": "Jeder Mensch hat ein feines, unsichtbares Muskelzittern.\nAdrenalin verstärkt es direkt in den Muskeln – deshalb zittern Hände und Knie bei Angst.\nDas ist ein Zeichen für Alarm, nicht für Schwäche.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -740,7 +740,7 @@
     }
   },
   "symptoms.schwitzen.short": {
-    "text": "Bei Stress aktiviert dein Nervensystem die Schweißdrüsen, vor allem an Händen, Füßen, Gesicht und Achseln. Gleichzeitig wird die Haut schlechter durchblutet – deshalb können die Hände kalt sein, während du schwitzt.",
+    "text": "Bei Stress aktiviert dein Nervensystem die Schweißdrüsen, vor allem an Händen, Füßen, Gesicht und Achseln.\nGleichzeitig wird die Haut schlechter durchblutet – deshalb können die Hände kalt sein, während du schwitzt.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -799,7 +799,7 @@
     }
   },
   "symptoms.bauch.short": {
-    "text": "Gehirn und Darm sind eng verbunden, und Angst wirkt sich direkt auf den Bauch aus. Übelkeit bei einer Panikattacke erreicht meist innerhalb von Minuten ihren Höhepunkt.",
+    "text": "Gehirn und Darm sind eng verbunden, und Angst wirkt sich direkt auf den Bauch aus.\nÜbelkeit bei einer Panikattacke erreicht meist innerhalb von Minuten ihren Höhepunkt.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -860,7 +860,7 @@
     }
   },
   "symptoms.unwirklich.short": {
-    "text": "Wenn alles unwirklich oder fern wirkt, nennen Fachleute das Derealisation oder Depersonalisation. Das ist bei Panikattacken häufig. Du merkst, dass sich nur dein Gefühl verändert hat, nicht die Welt.",
+    "text": "Wenn alles unwirklich oder fern wirkt, nennen Fachleute das Derealisation oder Depersonalisation.\nDas ist bei Panikattacken häufig.\nDu merkst, dass sich nur dein Gefühl verändert hat, nicht die Welt.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -983,7 +983,7 @@
     }
   },
   "symptoms.ohren.short": {
-    "text": "Ohrensausen oder Rauschen kann bei Angst auftreten, besonders wenn man schnell atmet. Wenn die Angst nachlässt, wird es oft leiser.",
+    "text": "Ohrensausen oder Rauschen kann bei Angst auftreten, besonders wenn man schnell atmet.\nWenn die Angst nachlässt, wird es oft leiser.",
     "review": {
       "status": "draft",
       "reviewer": null,

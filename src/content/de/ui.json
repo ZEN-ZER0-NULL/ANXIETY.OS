@@ -45,7 +45,7 @@
     }
   },
   "nav.next": {
-    "text": "Weiter",
+    "text": "Okay, weiter",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -54,7 +54,7 @@
     }
   },
   "nav.skip": {
-    "text": "Überspringen",
+    "text": "Lieber überspringen",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -63,7 +63,7 @@
     }
   },
   "nav.done": {
-    "text": "Fertig",
+    "text": "Okay, fertig",
     "review": {
       "status": "draft",
       "reviewer": null,

@@ -9,7 +9,7 @@
     }
   },
   "grounding.intro": {
-    "text": "Lenk deine Aufmerksamkeit nach außen. Du musst nichts erzwingen.",
+    "text": "Lenk deine Aufmerksamkeit nach außen.\nDu musst nichts erzwingen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -18,7 +18,7 @@
     }
   },
   "grounding.choose": {
-    "text": "Was möchtest du ausprobieren?",
+    "text": "Womit möchtest du anfangen?",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -27,7 +27,7 @@
     }
   },
   "grounding.room.label": {
-    "text": "Umgebung",
+    "text": "Ich schau mich um",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -37,9 +37,9 @@
   },
   "grounding.room.steps": {
     "text": [
-      "Schau dich langsam um. Such dir einen Gegenstand aus.",
+      "Schau dich langsam um.\nSuch dir einen Gegenstand aus.",
       "Beschreib ihn leise oder in Gedanken: Farbe, Form, Material.",
-      "Such dir einen zweiten Gegenstand. Was ist anders an ihm?",
+      "Such dir einen zweiten Gegenstand.\nWas ist anders an ihm?",
       "Finde drei Dinge in einer bestimmten Farbe, zum Beispiel Blau."
     ],
     "review": {
@@ -50,7 +50,7 @@
     }
   },
   "grounding.contact.label": {
-    "text": "Kontaktpunkte",
+    "text": "Ich spüre, worauf ich sitze oder stehe",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -60,9 +60,9 @@
   },
   "grounding.contact.steps": {
     "text": [
-      "Spür deine Füße auf dem Boden. Drück sie leicht hinein.",
+      "Spür deine Füße auf dem Boden.\nDrück sie leicht hinein.",
       "Spür, wo dein Körper aufliegt: Stuhl, Sofa, Wand.",
-      "Leg die Hände auf deine Oberschenkel oder einen Tisch. Wie fühlt sich die Oberfläche an?",
+      "Leg die Hände auf deine Oberschenkel oder einen Tisch.\nWie fühlt sich die Oberfläche an?",
       "Bemerk die Temperatur der Luft auf deiner Haut."
     ],
     "review": {
@@ -74,7 +74,7 @@
     "note": "Prüfen: Kontaktpunkte lenken teils auf den Körper. Für Personen mit starkem Körperfokus evtl. ungeeignet – ggf. nicht als Standard anbieten."
   },
   "grounding.sound.label": {
-    "text": "Geräusche",
+    "text": "Ich hör hin",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -130,7 +130,7 @@
     }
   },
   "grounding.done": {
-    "text": "Du hast die Übung abgeschlossen.",
+    "text": "Damit ist die Übung zu Ende.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -139,7 +139,7 @@
     }
   },
   "grounding.orient.label": {
-    "text": "Wo bin ich?",
+    "text": "Ich frag mich: Wo bin ich?",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -149,8 +149,8 @@
   },
   "grounding.orient.steps": {
     "text": [
-      "Sag dir leise, wo du gerade bist. Zum Beispiel: Ich sitze in meiner Küche.",
-      "Welcher Tag ist heute? Welche Tageszeit ungefähr?",
+      "Sag dir leise, wo du gerade bist.\nZum Beispiel: Ich sitze in meiner Küche.",
+      "Welcher Tag ist heute?\nWelche Tageszeit ungefähr?",
       "Nenne drei Dinge, die dir zeigen, wo du bist: ein Möbelstück, ein Fenster, eine Tür.",
       "Sag dir: Ich bin hier, und es ist jetzt."
     ],
@@ -163,7 +163,7 @@
     "note": "Konzept 5.3: Orientierung anhand konkreter Umgebungsmerkmale. Passt besonders bei Unwirklichkeitsgefühl (Derealisation); bitte prüfen."
   },
   "grounding.object.label": {
-    "text": "Ein Gegenstand",
+    "text": "Ich nehme mir einen Gegenstand",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -174,9 +174,9 @@
   "grounding.object.steps": {
     "text": [
       "Nimm einen Gegenstand in die Hand oder schau dir einen genau an.",
-      "Welche Farbe hat er? Gibt es mehrere Farbtöne?",
+      "Welche Farbe hat er?\nGibt es mehrere Farbtöne?",
       "Wie fühlt er sich an: glatt, rau, warm, kalt?",
-      "Wie schwer ist er? Hat er einen Geruch?",
+      "Wie schwer ist er?\nHat er einen Geruch?",
       "Beschreib ihn so, als müsstest du ihn jemandem erklären, der ihn nie gesehen hat."
     ],
     "review": {

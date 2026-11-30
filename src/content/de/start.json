@@ -9,7 +9,7 @@
     }
   },
   "start.lead": {
-    "text": "Du musst nichts lösen und nichts beweisen. Wenn du magst, nehme ich dich mit an einen ruhigen Ort. Dort sortieren wir zusammen, was gerade da ist.",
+    "text": "Du musst nichts lösen und nichts beweisen.\nWenn du magst, nehme ich dich mit an einen ruhigen Ort.\nDort sortieren wir zusammen, was gerade da ist.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -28,7 +28,7 @@
     }
   },
   "start.question.hint": {
-    "text": "Wähl, was am ehesten passt. Es gibt kein Falsch.",
+    "text": "Wähl, was am ehesten passt.\nEs gibt kein Falsch.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -37,7 +37,7 @@
     }
   },
   "start.quick.title": {
-    "text": "Oder einfach etwas tun",
+    "text": "Oder möchtest du einfach etwas tun?",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -100,7 +100,7 @@
     }
   },
   "start.journey": {
-    "text": "Komm mit",
+    "text": "Ja, ich komm mit",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -118,7 +118,7 @@
     }
   },
   "start.direct": {
-    "text": "Gleich zur Frage: Was ist gerade da?",
+    "text": "Lieber gleich zur Frage, was gerade da ist",
     "review": {
       "status": "draft",
       "reviewer": null,

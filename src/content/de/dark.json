@@ -9,7 +9,7 @@
     }
   },
   "dark.text": {
-    "text": "Solche Gedanken können in sehr schweren Momenten kommen. Damit musst du nicht allein bleiben. Bei der TelefonSeelsorge hört dir jetzt jemand zu – anonym, kostenlos, rund um die Uhr.",
+    "text": "Solche Gedanken können in sehr schweren Momenten kommen.\nDamit musst du nicht allein bleiben.\nBei der TelefonSeelsorge hört dir jetzt jemand zu: anonym, kostenlos, rund um die Uhr.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -51,7 +51,7 @@
     "tel": "112"
   },
   "dark.write": {
-    "text": "Lieber schreiben oder andere Wege",
+    "text": "Ich würde lieber schreiben oder etwas anderes nutzen",
     "review": {
       "status": "draft",
       "reviewer": null,
