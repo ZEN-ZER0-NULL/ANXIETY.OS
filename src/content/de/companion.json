@@ -1,13 +1,23 @@
 {
-  "companion.start": {
-    "text": "Du bestimmst das Tempo.",
+  "companion.greeting": {
+    "text": "Hey …\nschön, dass du hier bist. Komm erst mal an.",
     "review": {
       "status": "draft",
       "reviewer": null,
       "date": null,
       "comment": null
     },
-    "note": "Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016)."
+    "note": "Begrüßung durch das Baumlicht beim Öffnen (Wunsch Projektinhaber, 30.11.2026). Bewusst ohne Tageszeit, ohne Namen und ohne „willkommen zurück“: Die App speichert nicht, ob jemand schon einmal da war. Zwei kurze Sprechblasen vor der Überschrift; die Knöpfe und der Hilfe-Link sind sofort da. Text vom Projektinhaber überarbeitet (30.11.2026)."
+  },
+  "companion.start": {
+    "text": "Alles in deinem Tempo.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016). Text vom Projektinhaber überarbeitet (30.11.2026)."
   },
   "companion.sort": {
     "text": "Beides ist möglich.\nDu kannst mit dem ersten anfangen.",
