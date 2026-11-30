@@ -4,6 +4,8 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 
 ## [Unveröffentlicht]
 
+## [0.3.0] – 2026-11-30
+
 ### Umbau: ein ruhiger Ort
 - **Die Reise:** „Komm mit“ führt in vier Stationen zu einem ruhigen Ort (Insel, Brücke aus Glas, stille Stadt, Kristallbaum) und endet bei „Was ist gerade da?“. Inspiriert von einem Text des Projektinhabers, ohne Bilder von Leere und Schrecken.
 - **Eigene Grafiken für die Szene:** Insel, Stadt, Kristallbaum, Licht in den Rissen, Brücke mit Büchern und Himmel als einzelne Ebenen des Projektinhabers, je in einer dunklen und einer hellen Fassung. Die Dateien werden zur Build-Zeit eingebunden (`src/assets/scene/`) und laufen offline mit. Das Licht im Baum atmet langsam, Nebelbänder ziehen kaum merklich.
@@ -29,6 +31,9 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 - Brustschmerz: klarer, wann eine ärztliche Einordnung gilt (Beschwerden wie sonst) und wann trotzdem die 112 (stärker oder anders).
 - Übungsnamen überall einheitlich.
 - **Lizenz:** Code unter MIT (`LICENSE`), Inhalte, Dokumentation und Grafiken unter CC BY 4.0 (`LICENSE-CONTENT`). Bis 0.2.0 galt CC0 1.0; für diese Fassungen bleibt es dabei.
+
+### Technik
+- Abhängigkeiten aktualisiert: GitHub Actions, Playwright 1.65, Svelte 5.59, Vite 8.3, Vitest 5.1. TypeScript bleibt bei 6, bis svelte-check Version 7 unterstützt.
 
 ## [0.2.0] – 2026-11-04
 
