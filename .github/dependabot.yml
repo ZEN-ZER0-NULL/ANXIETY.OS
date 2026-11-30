@@ -9,6 +9,13 @@ updates:
       dev:
         dependency-type: development
     open-pull-requests-limit: 5
+    ignore:
+      # svelte-check unterstützt TypeScript 7 noch nicht (Peer-Abhängigkeit ^5 || ^6).
+      - dependency-name: typescript
+        update-types: [version-update:semver-major]
+      # Typen passend zur Node-Version in CI (22) halten, nicht zur neuesten.
+      - dependency-name: "@types/node"
+        update-types: [version-update:semver-major]
   - package-ecosystem: github-actions
     directory: /
     schedule:
