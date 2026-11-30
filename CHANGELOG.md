@@ -4,6 +4,10 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 
 ## [Unveröffentlicht]
 
+### Neu
+- **Der ganze Weg als Gespräch:** Mit eingeschaltetem Begleiter spricht das Baumlicht auf jedem Bildschirm, auch in Übungsschritten, auf Angst verstehen, Über, Darstellung, Hilfe und Dunkel. Auf Hilfe und Dunkel rahmt es nur: keine Einblendung, keine Verzögerung, kein Zusatzsatz, Notrufnummern sofort sichtbar.
+- **Innerer Anker im kurzen Halt:** ein freiwilliges kleines Gespräch („nimm dir etwas für unterwegs mit“) mit drei Schritten: Augen schließen oder auf einen Punkt schauen, das Licht vorstellen, einmal länger aus- als einatmen. Am Ende gibt das Licht die Wirkung an die Person zurück („Das Ausatmen hast du gemacht, nicht ich“). Ablehnen ist ein Tipp.
+
 ### Geändert
 - **Baumlicht als Gespräch:** Mit eingeschaltetem Begleiter wird jeder geführte Bildschirm zu einem kurzen Gespräch. Das Licht ist größer, spricht Überschrift und Einleitung als Sprechblasen links, die Knöpfe stehen als Antworten zum Antippen rechts. Nach „Was ist gerade da?“ erscheint die eigene Antwort als Sprechblase, das Licht erkennt an und fragt nach dem nächsten Schritt. Keine freie Eingabe, keine KI, alle Sätze vorgegeben. Hilfe, Dunkel, Angst verstehen, Über und Darstellung bleiben ruhige Seiten ohne Gespräch. Mit „Begleiter: Aus“ gilt der bisherige Aufbau.
 

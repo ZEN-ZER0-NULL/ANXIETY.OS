@@ -48,5 +48,84 @@
       "comment": null
     },
     "note": "Der Begleiter kehrt am Ende in den Baum zurück: Der ruhige Ort bleibt, auch ohne Begleiter. Bewusst kein Lob und keine Belohnung (Gamification ohne Zusatznutzen, Six et al. 2021)."
+  },
+  "companion.anchor.offer": {
+    "text": "Wenn du magst, nimm dir etwas für unterwegs mit. Es dauert einen Atemzug.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Innerer Anker im kurzen Halt (Entscheidung Projektinhaber, 30.11.2026). Der Anker wird an eine eigene Handlung gekoppelt (länger aus- als einatmen), nicht an das Licht als Beschützer: vgl. Hinweisreiz-Entspannung (Montero-Marin et al. 2018) und Risiko Sicherheitsverhalten (Blakey & Abramowitz 2016). Siehe Konzept-Doc, Abschnitt „Bindung als innerer Anker“. Bitte fachlich prüfen."
+  },
+  "companion.anchor.yes": {
+    "text": "Ja, zeig mir wie",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "companion.anchor.no": {
+    "text": "Nicht jetzt",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "companion.anchor.steps": {
+    "text": [
+      "Schließ kurz die Augen, oder schau auf einen ruhigen Punkt.",
+      "Stell dir das Licht vor, klein und ruhig.",
+      "Atme einmal aus, etwas länger als ein. Nicht tiefer als sonst."
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Alternative „auf einen Punkt schauen“, weil Augenschließen bei Unwirklichkeitsgefühl oder belastenden Bildern unangenehm sein kann. Atemregel wie in der Atemhilfe: nicht tiefer atmen."
+  },
+  "companion.anchor.next": {
+    "text": "Weiter",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "companion.anchor.did": {
+    "text": "Erledigt",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "companion.anchor.handover": {
+    "text": "Das Ausatmen hast du gemacht, nicht ich. Das Bild erinnert dich nur daran. Du kannst es überall so machen, auch ohne diese App.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Übergabe an die eigene Fähigkeit: Das Licht schreibt sich die Wirkung bewusst nicht selbst zu."
+  },
+  "companion.anchor.later": {
+    "text": "Ist gut. Das Angebot bleibt hier.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
   }
 }

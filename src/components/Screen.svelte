@@ -5,7 +5,7 @@
   import { HIDE_HELP_LINK } from '../lib/routes';
   import { t } from '../lib/content';
   import { settings } from '../lib/settings.svelte';
-  import { companionFor, talks } from '../lib/companion';
+  import { COMPANION_URGENT, companionFor, talks } from '../lib/companion';
   import TreeLight from './TreeLight.svelte';
 
   let {
@@ -41,6 +41,8 @@
   const enabled = $derived(settings.value.companion === 'on');
   const talking = $derived(talk && talks(nav.screen, enabled));
   const cue = $derived(talking ? companionFor(nav.screen, enabled) : null);
+  // Hilfe und Dunkel: nichts darf warten, alles steht sofort da.
+  const urgent = $derived(COMPANION_URGENT.has(nav.screen));
 
   let heading = $state<HTMLHeadingElement>();
   // Fokus auf die Überschrift, damit Screenreader den neuen Bildschirm ansagen.
@@ -50,7 +52,7 @@
   });
 </script>
 
-<section class="screen" class:talking>
+<section class="screen" class:talking class:urgent>
   <div class="topnav">
     {#if showNav}
       <button class="quiet" onclick={() => (onback ? onback() : nav.back())}>‹ {t('nav.back')}</button>
@@ -152,6 +154,12 @@
     font-size: var(--fs-xl);
     line-height: 1.3;
     margin: 0;
+  }
+  /* Hilfe und Dunkel: keine Verzögerung, keine Einblendung */
+  .urgent :global(.bubble),
+  .urgent .speaker,
+  .urgent :global(.body .option) {
+    animation: none;
   }
   /* Die eigene Antwort von eben, rechts wie im Gespräch */
   .echo {
