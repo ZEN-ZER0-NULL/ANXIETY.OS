@@ -386,6 +386,10 @@ test('Begleiter: Gespräch auf dem ganzen Weg, Hilfe ohne Verzögerung, abschalt
   const talk = page.getByTestId('companion');
   // Überschrift bleibt eine echte h1, nur in der Sprechblase des Lichts
   await expect(talk.getByRole('heading', { level: 1 })).toHaveText(START);
+  // Begrüßung vor der Überschrift, Hilfe sofort erreichbar
+  await expect(talk).toContainText('Hallo.');
+  await expect(talk).toContainText('Schön, dass du hier bist.');
+  await expect(help(page)).toBeVisible();
   await expect(talk).toContainText('Du bestimmst das Tempo.');
   await expect(talk.locator('.light')).toHaveAttribute('aria-hidden', 'true');
   await axe(page);
@@ -404,6 +408,7 @@ test('Begleiter: Gespräch auf dem ganzen Weg, Hilfe ohne Verzögerung, abschalt
   await page.reload();
   await expect(page.getByTestId('companion')).toHaveCount(0);
   await expect(heading(page)).toHaveText(START);
+  await expect(page.getByText('Schön, dass du hier bist.')).toHaveCount(0);
   // Ohne Begleiter: klassischer Aufbau, die Antwort ist die Überschrift
   await ask(page);
   await btn(page, 'Mein Körper macht mir Angst').click();

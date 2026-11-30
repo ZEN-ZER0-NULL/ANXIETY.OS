@@ -1,4 +1,14 @@
 {
+  "companion.greeting": {
+    "text": "Hallo.\nSchön, dass du hier bist.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Begrüßung durch das Baumlicht beim Öffnen (Wunsch Projektinhaber, 30.11.2026). Bewusst ohne Tageszeit, ohne Namen und ohne „willkommen zurück“: Die App speichert nicht, ob jemand schon einmal da war. Zwei kurze Sprechblasen vor der Überschrift; die Knöpfe und der Hilfe-Link sind sofort da."
+  },
   "companion.start": {
     "text": "Du bestimmst das Tempo.",
     "review": {
