@@ -381,7 +381,7 @@ test('Szene ist reine Dekoration und für Screenreader verborgen', async ({ page
   await expect(page.locator('.scene')).toHaveAttribute('aria-hidden', 'true');
 });
 
-test('Begleiter: Gespräch auf dem Start, nie auf der Hilfe-Seite, abschaltbar', async ({ page }) => {
+test('Begleiter: Gespräch auf dem ganzen Weg, Hilfe ohne Verzögerung, abschaltbar', async ({ page }) => {
   await page.goto('./');
   const talk = page.getByTestId('companion');
   // Überschrift bleibt eine echte h1, nur in der Sprechblase des Lichts
@@ -390,10 +390,15 @@ test('Begleiter: Gespräch auf dem Start, nie auf der Hilfe-Seite, abschaltbar',
   await expect(talk.locator('.light')).toHaveAttribute('aria-hidden', 'true');
   await axe(page);
   await help(page).click();
-  await expect(page.getByTestId('companion')).toHaveCount(0);
+  // Hilfe: das Licht rahmt, aber nichts wird eingeblendet oder verzögert, 112 steht sofort da
+  await expect(page.getByTestId('companion')).toHaveCount(1);
+  await expect(page.locator('a[href="tel:112"]')).toBeVisible();
+  const anim = await page.locator('.talk .bubble').first().evaluate((el) => getComputedStyle(el).animationName);
+  expect(anim).toBe('none');
+  await axe(page);
   await page.goto('./');
   await btn(page, 'Darstellung anpassen').click();
-  await expect(page.getByTestId('companion')).toHaveCount(0);
+  await expect(page.getByTestId('companion')).toHaveCount(1);
   await page.getByLabel('Aus', { exact: true }).check();
   await expect(page.locator('html')).toHaveAttribute('data-companion', 'off');
   await page.reload();
@@ -403,4 +408,26 @@ test('Begleiter: Gespräch auf dem Start, nie auf der Hilfe-Seite, abschaltbar',
   await ask(page);
   await btn(page, 'Mein Körper macht mir Angst').click();
   await expect(heading(page)).toHaveText('Mein Körper macht mir Angst');
+});
+
+test('Innerer Anker im kurzen Halt: freiwillig, drei Schritte, Übergabe an die eigene Handlung', async ({ page }) => {
+  await page.goto('./');
+  await btn(page, 'Ein einfacher Schritt').click();
+  await finishSteps(page);
+  await expect(heading(page)).toHaveText('Kurzer Halt');
+  const anchor = page.getByTestId('anchor');
+  await expect(anchor).toContainText('nimm dir etwas für unterwegs mit');
+  await btn(page, 'Ja, zeig mir wie').click();
+  await expect(anchor).toContainText('Schließ kurz die Augen');
+  await btn(page, 'Weiter').click();
+  await btn(page, 'Weiter').click();
+  await btn(page, 'Erledigt').click();
+  await expect(anchor).toContainText('Das Ausatmen hast du gemacht, nicht ich.');
+  await axe(page);
+  // Ablehnen ist genauso leicht
+  await page.goto('./');
+  await btn(page, 'Ein einfacher Schritt').click();
+  await finishSteps(page);
+  await btn(page, 'Nicht jetzt').click();
+  await expect(anchor).toContainText('Ist gut.');
 });

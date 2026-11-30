@@ -28,7 +28,7 @@
     <div class="progress" role="img" aria-label={t('a11y.step', { n: i + 1, total: steps.length })}>
       {#each steps as _, k}<span class:on={k <= i}></span>{/each}
     </div>
-    <p class="instruction">{steps[i]}</p>
+    <p class="instruction bubble">{steps[i]}</p>
     {#snippet actions()}
       <button class="primary" onclick={() => (last ? onfinish() : i++)}>
         {last ? t('nav.done') : t('nav.next')}
