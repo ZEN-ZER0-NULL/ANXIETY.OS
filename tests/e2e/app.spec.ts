@@ -2,6 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 const START = 'Hier darfst du sein.';
+const NEXT = 'Was möchtest du als Nächstes ausprobieren?';
 const heading = (page: Page) => page.getByRole('heading', { level: 1 });
 const btn = (page: Page, name: string | RegExp) => page.getByRole('button', { name });
 const help = (page: Page) => page.getByRole('button', { name: 'Hilfe', exact: true });
@@ -44,7 +45,9 @@ test('Sortieren: anerkennen, zwei Schritte, Übung, kurzer Halt', async ({ page 
   await page.goto('./');
   await ask(page);
   await btn(page, 'Alles ist durcheinander').click();
-  await expect(heading(page)).toHaveText('Alles ist durcheinander');
+  // Im Gespräch: eigene Antwort rechts, das Licht fragt nach dem nächsten Schritt
+  await expect(heading(page)).toHaveText(NEXT);
+  await expect(page.locator('.echo')).toHaveText('Alles ist durcheinander');
   await expect(page.getByText(/fangen wir ganz klein an/)).toBeVisible();
   await axe(page);
   await btn(page, 'Ein einfacher Schritt').click();
@@ -166,7 +169,8 @@ test('Browser-Zurück funktioniert', async ({ page }) => {
   await page.goto('./');
   await ask(page);
   await btn(page, 'Mein Körper macht mir Angst').click();
-  await expect(heading(page)).toHaveText('Mein Körper macht mir Angst');
+  await expect(heading(page)).toHaveText(NEXT);
+  await expect(page.locator('.echo')).toHaveText('Mein Körper macht mir Angst');
   await page.goBack();
   await expect(heading(page)).toHaveText('Was ist gerade da?');
   await page.goBack();
@@ -377,19 +381,26 @@ test('Szene ist reine Dekoration und für Screenreader verborgen', async ({ page
   await expect(page.locator('.scene')).toHaveAttribute('aria-hidden', 'true');
 });
 
-test('Begleiter: Satz auf dem Start, nie auf der Hilfe-Seite, abschaltbar', async ({ page }) => {
+test('Begleiter: Gespräch auf dem Start, nie auf der Hilfe-Seite, abschaltbar', async ({ page }) => {
   await page.goto('./');
-  const companion = page.getByTestId('companion');
-  await expect(companion).toHaveText('Du bestimmst das Tempo.');
-  // Das Licht selbst ist Dekoration
-  await expect(companion.locator('.light')).toHaveAttribute('aria-hidden', 'true');
+  const talk = page.getByTestId('companion');
+  // Überschrift bleibt eine echte h1, nur in der Sprechblase des Lichts
+  await expect(talk.getByRole('heading', { level: 1 })).toHaveText(START);
+  await expect(talk).toContainText('Du bestimmst das Tempo.');
+  await expect(talk.locator('.light')).toHaveAttribute('aria-hidden', 'true');
   await axe(page);
   await help(page).click();
   await expect(page.getByTestId('companion')).toHaveCount(0);
   await page.goto('./');
   await btn(page, 'Darstellung anpassen').click();
+  await expect(page.getByTestId('companion')).toHaveCount(0);
   await page.getByLabel('Aus', { exact: true }).check();
   await expect(page.locator('html')).toHaveAttribute('data-companion', 'off');
   await page.reload();
   await expect(page.getByTestId('companion')).toHaveCount(0);
+  await expect(heading(page)).toHaveText(START);
+  // Ohne Begleiter: klassischer Aufbau, die Antwort ist die Überschrift
+  await ask(page);
+  await btn(page, 'Mein Körper macht mir Angst').click();
+  await expect(heading(page)).toHaveText('Mein Körper macht mir Angst');
 });
