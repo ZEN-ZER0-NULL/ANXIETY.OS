@@ -77,7 +77,7 @@ describe('Inhalte', () => {
 
   it('Einstellungen: jede Option hat einen Text', () => {
     const st = data.byFile['settings.json'];
-    const opts = { font: ['m', 'l', 'xl'], spacing: ['normal', 'wide'], motion: ['system', 'reduce'], theme: ['system', 'mocha', 'latte'] };
+    const opts = { font: ['m', 'l', 'xl'], spacing: ['normal', 'wide'], motion: ['system', 'reduce'] };
     for (const [k, vs] of Object.entries(opts)) {
       expect(st[`settings.${k}`]).toBeTruthy();
       for (const v of vs) expect(st[`settings.${k}.${v}`], `${k}.${v}`).toBeTruthy();

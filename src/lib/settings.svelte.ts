@@ -3,23 +3,20 @@
 export type FontSize = 'm' | 'l' | 'xl';
 export type Spacing = 'normal' | 'wide';
 export type Motion = 'system' | 'reduce';
-export type Theme = 'system' | 'mocha' | 'latte';
 
 export interface Display {
   font: FontSize;
   spacing: Spacing;
   motion: Motion;
-  theme: Theme;
 }
 
 export const KEY = 'anxietyos.display';
-export const DEFAULTS: Display = { font: 'm', spacing: 'normal', motion: 'system', theme: 'system' };
+export const DEFAULTS: Display = { font: 'm', spacing: 'normal', motion: 'system' };
 
 const ALLOWED: { [K in keyof Display]: readonly Display[K][] } = {
   font: ['m', 'l', 'xl'],
   spacing: ['normal', 'wide'],
   motion: ['system', 'reduce'],
-  theme: ['system', 'mocha', 'latte'],
 };
 
 /** Nur bekannte Schlüssel und Werte übernehmen; alles andere verwerfen. */
@@ -77,12 +74,6 @@ class Settings {
     el.dataset.font = this.value.font;
     el.dataset.spacing = this.value.spacing;
     el.dataset.motion = this.value.motion;
-    el.dataset.theme = this.value.theme;
-    // Browserleiste passend zum Farbschema
-    const light =
-      this.value.theme === 'latte' ||
-      (this.value.theme === 'system' && typeof matchMedia === 'function' && matchMedia('(prefers-color-scheme: light)').matches);
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#eff1f5' : '#181825');
   }
 
   get reducedMotion() {

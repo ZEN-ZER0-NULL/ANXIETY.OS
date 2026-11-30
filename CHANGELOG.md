@@ -4,6 +4,10 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 
 ## [Unveröffentlicht]
 
+### Geändert
+- **Neues Szenenbild:** ein gemaltes Bild (schwebende Insel auf einer Wolke, kleine Stadt, Kristallbaum) ersetzt die sechs SVG-Ebenen. Pro Station kann später ein eigenes Bild folgen (`src/assets/scene/stageN.webp`); bis dahin gilt das erste überall. Die Szene rückt weiter mit jeder Station näher, das Licht im Baum atmet, Lichter steigen auf. Bei reduzierter Bewegung steht alles still.
+- **Nur noch ein dunkles Farbschema.** Das helle Schema (Catppuccin Latte) und die Auswahl „Farben“ in der Darstellung sind entfernt. Eine früher gespeicherte Farbwahl wird ignoriert.
+
 ## [0.3.0] – 2026-11-30
 
 ### Umbau: ein ruhiger Ort

@@ -30,7 +30,7 @@ Die sinnvolle Reihenfolge:
 
 ### Fachlich
 
-- [ ] 🔴 **Review aller 291 Einträge** (Textbausteine und Quellen, siehe [REVIEW.md](REVIEW.md)) durch eine Fachperson aus Psychotherapie oder Psychiatrie
+- [ ] 🔴 **Review aller 325 Einträge** (Textbausteine und Quellen, siehe [REVIEW.md](REVIEW.md)) durch eine Fachperson aus Psychotherapie oder Psychiatrie
 - [ ] 🔴 **Krisenpfad bei Suizidgedanken prüfen lassen.** Die App zeigt 112, TelefonSeelsorge, die Krisendienste Bayern und Berlin sowie eine Suche für andere Regionen. Reicht das, oder braucht es einen eigenen, ruhigeren Bildschirm? Berlin: Widerspruch bei der überregionalen Nummer (030 390 63 10 laut Anbieter, 030 390 63 00 laut berlin.de) klären.
 - [ ] 🔴 **Körpersignale in der Akutphase fachlich bewerten:** Hilft die Erklärung während einer Attacke, oder wirkt sie wie Rückversicherung? Wortlaut der Warnzeichen prüfen (bewusst ohne Krankheitsnamen). Für diesen Einsatz gibt es keine Studien.
 - [ ] 🔴 **Umbau zum ruhigen Ort fachlich bewerten:** Ist es vertretbar, ohne Notfallfrage und ohne Angst-Skala zu starten? Warnzeichen stehen jetzt auf der Hilfe-Seite und bei den Körpersignalen, Suizidgedanken sind eine eigene Auswahl auf der Startseite. Wortlaut der Suizid-Seite nach Safe-Messaging-Kriterien prüfen.
@@ -115,7 +115,7 @@ Viele Menschen entwickeln nach einem Herzereignis eine Angststörung. Psychother
 ### Anpassbarkeit
 
 - [x] 🟡 **Einstellungen** wie bei 0 to Hero: Schriftgröße, Zeilenabstand, Bewegung an oder aus
-- [x] ⚪ **Helles Farbschema** (Catppuccin Latte) für Tageslicht
+- [x] ⚪ ~~**Helles Farbschema** (Catppuccin Latte) für Tageslicht~~ – wieder entfernt: nur noch ein dunkles Farbschema
 - [ ] ⚪ **Optionale Vibration** als Taktgeber für die Atemhilfe, für alle, die nicht auf den Bildschirm schauen wollen
 - [ ] ⚪ **Optionales Vorlesen** der Anweisungen. Das Konzept verlangt „keine überraschenden akustischen Reize“, also nur auf ausdrücklichen Wunsch.
 

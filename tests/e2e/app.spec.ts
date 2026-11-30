@@ -313,30 +313,32 @@ test('Darstellung: wird nur bei Änderung gespeichert, Zurücksetzen löscht', a
   await page.goto('./');
   await btn(page, 'Darstellung anpassen').click();
   expect(await page.evaluate(() => localStorage.length)).toBe(0);
+  await expect(page.getByLabel('Hell')).toHaveCount(0);
   await page.getByLabel('Sehr groß').check();
-  await page.getByLabel('Hell').check();
-  await expect(page.locator('html')).toHaveAttribute('data-theme', 'latte');
   await expect(page.locator('html')).toHaveAttribute('data-font', 'xl');
   expect(await page.evaluate(() => Object.keys(localStorage))).toEqual(['anxietyos.display']);
   await axe(page);
   await page.reload();
-  await expect(page.locator('html')).toHaveAttribute('data-theme', 'latte');
+  await expect(page.locator('html')).toHaveAttribute('data-font', 'xl');
   await btn(page, 'Darstellung anpassen').click();
   await btn(page, /Zurücksetzen/).click();
   expect(await page.evaluate(() => localStorage.length)).toBe(0);
 });
 
-test('Helles Farbschema ist barrierefrei (Start, Sortieren, Hilfe)', async ({ page }) => {
+test('Nur dunkles Farbschema, auch wenn das Gerät hell eingestellt ist', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('./');
+  const bg = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--bg').trim());
+  expect(bg).toBe('#181825');
   await axe(page);
-  await ask(page);
-  await axe(page);
-  await btn(page, 'Ein Gefühl ist gerade zu groß').click();
-  await axe(page);
-  await help(page).click();
-  await page.getByText('Hilfe in deiner Region').click();
-  await axe(page);
+});
+
+test('Szenenbild ist eingebunden und geladen', async ({ page }) => {
+  await page.goto('./');
+  const img = page.locator('.scene img.on');
+  await expect(img).toHaveCount(1);
+  await expect(img).toHaveAttribute('src', /stage0.*\.webp$/);
+  expect(await img.evaluate((el: HTMLImageElement) => el.decode().then(() => el.naturalWidth))).toBeGreaterThan(0);
 });
 
 test('Reise: vier Stationen, die Szene rückt näher, endet bei der Frage', async ({ page }) => {

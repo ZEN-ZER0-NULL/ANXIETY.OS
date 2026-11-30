@@ -1,34 +1,28 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
-import { LAYERS, parseLayer, scene } from '../../src/lib/scene-layers';
+import { existsSync, statSync } from 'node:fs';
+import { distinctImages, imageFor, STAGES } from '../../src/lib/scene-images';
 
-describe('Szenen-Ebenen', () => {
-  it('präfixt IDs und Verweise, damit helle und dunkle Ebenen sich nicht stören', () => {
-    const p = parseLayer(
-      '<svg viewBox="0 0 1 1"><defs><linearGradient id="rock"/></defs><g id="x"><path fill="url(#rock)"/></g></svg>',
-      'd',
-    );
-    expect(p.defs).toContain('id="d-rock"');
-    expect(p.body).toContain('url(#d-rock)');
-    expect(p.body).toContain('id="d-x"');
-    expect(p.body).not.toContain('<defs>');
+const k = (n: number) => `../assets/scene/stage${n}.webp`;
+
+describe('Szenenbilder', () => {
+  it('stage0 liegt vor und bleibt offline-tauglich klein', () => {
+    expect(existsSync('src/assets/scene/stage0.webp')).toBe(true);
+    expect(statSync('src/assets/scene/stage0.webp').size).toBeLessThan(250_000);
   });
 
-  it('beide Themen haben alle sechs Ebenen, ohne Skripte oder externe Verweise', () => {
-    for (const theme of ['dark', 'light'] as const) {
-      for (const l of LAYERS) {
-        const body = scene[theme].layers[l];
-        expect(body.length, `${theme}/${l}`).toBeGreaterThan(50);
-        expect(body).not.toMatch(/<script|href=|<image|<text/i);
-      }
-    }
+  it('ohne eigenes Bild gilt stage0 für alle Stationen', () => {
+    const only0 = { [k(0)]: 'a.webp' };
+    for (const s of STAGES) expect(imageFor(s, only0)).toBe('a.webp');
+    expect(distinctImages(only0)).toEqual(['a.webp']);
   });
 
-  it('alle Ebenen haben dieselbe Leinwand 1200 × 1800', () => {
-    for (const theme of ['dark', 'light'])
-      for (const l of LAYERS) {
-        const raw = readFileSync(`src/assets/scene/${theme}/${l}.svg`, 'utf8');
-        expect(raw, `${theme}/${l}`).toContain('viewBox="0 0 1200 1800"');
-      }
+  it('ein Stationsbild gilt ab seiner Station, bis das nächste kommt', () => {
+    const some = { [k(0)]: 'a', [k(2)]: 'c' };
+    expect(STAGES.map((s) => imageFor(s, some))).toEqual(['a', 'a', 'c', 'c', 'c']);
+    expect(distinctImages(some)).toEqual(['a', 'c']);
+  });
+
+  it('ohne stage0 schlägt es laut fehl', () => {
+    expect(() => imageFor(0, {})).toThrow(/stage0/);
   });
 });

@@ -107,42 +107,6 @@
       "comment": null
     }
   },
-  "settings.theme": {
-    "text": "Farben",
-    "review": {
-      "status": "draft",
-      "reviewer": null,
-      "date": null,
-      "comment": null
-    }
-  },
-  "settings.theme.system": {
-    "text": "Wie im Gerät eingestellt",
-    "review": {
-      "status": "draft",
-      "reviewer": null,
-      "date": null,
-      "comment": null
-    }
-  },
-  "settings.theme.mocha": {
-    "text": "Dunkel",
-    "review": {
-      "status": "draft",
-      "reviewer": null,
-      "date": null,
-      "comment": null
-    }
-  },
-  "settings.theme.latte": {
-    "text": "Hell",
-    "review": {
-      "status": "draft",
-      "reviewer": null,
-      "date": null,
-      "comment": null
-    }
-  },
   "settings.reset": {
     "text": "Zurücksetzen und nichts speichern",
     "review": {
