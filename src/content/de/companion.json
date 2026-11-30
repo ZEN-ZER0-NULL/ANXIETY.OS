@@ -1,0 +1,52 @@
+{
+  "companion.start": {
+    "text": "Du bestimmst das Tempo.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016)."
+  },
+  "companion.sort": {
+    "text": "Beides ist möglich. Du kannst mit dem ersten anfangen.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Zeigt einen Einstieg, ohne den zweiten Vorschlag abzuwerten. Keine Aussage darüber, welcher Vorschlag besser hilft."
+  },
+  "companion.grounding": {
+    "text": "Ein Ding reicht.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Senkt den Anspruch an die Übung. Kein Lob, keine Bewertung."
+  },
+  "companion.reframe": {
+    "text": "Du musst den Gedanken nicht widerlegen. Nur kurz ansehen.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Entlastet vom Anspruch, Gedanken „wegzudiskutieren“. Bitte fachlich prüfen, ob das zur Übung passt."
+  },
+  "companion.quickEnd": {
+    "text": "Ich bin wieder im Baum. Du findest mich hier.",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Der Begleiter kehrt am Ende in den Baum zurück: Der ruhige Ort bleibt, auch ohne Begleiter. Bewusst kein Lob und keine Belohnung (Gamification ohne Zusatznutzen, Six et al. 2021)."
+  }
+}

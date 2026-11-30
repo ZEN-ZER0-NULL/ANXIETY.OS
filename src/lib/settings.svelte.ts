@@ -3,20 +3,24 @@
 export type FontSize = 'm' | 'l' | 'xl';
 export type Spacing = 'normal' | 'wide';
 export type Motion = 'system' | 'reduce';
+/** Der Begleiter (das Baumlicht): ein Licht ohne Gesicht, das kurze Sätze zeigt. */
+export type Companion = 'on' | 'off';
 
 export interface Display {
   font: FontSize;
   spacing: Spacing;
   motion: Motion;
+  companion: Companion;
 }
 
 export const KEY = 'anxietyos.display';
-export const DEFAULTS: Display = { font: 'm', spacing: 'normal', motion: 'system' };
+export const DEFAULTS: Display = { font: 'm', spacing: 'normal', motion: 'system', companion: 'on' };
 
 const ALLOWED: { [K in keyof Display]: readonly Display[K][] } = {
   font: ['m', 'l', 'xl'],
   spacing: ['normal', 'wide'],
   motion: ['system', 'reduce'],
+  companion: ['on', 'off'],
 };
 
 /** Nur bekannte Schlüssel und Werte übernehmen; alles andere verwerfen. */
@@ -74,6 +78,7 @@ class Settings {
     el.dataset.font = this.value.font;
     el.dataset.spacing = this.value.spacing;
     el.dataset.motion = this.value.motion;
+    el.dataset.companion = this.value.companion;
   }
 
   get reducedMotion() {
