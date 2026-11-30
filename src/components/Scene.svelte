@@ -1,67 +1,45 @@
 <script lang="ts">
-  // Ein ruhiger Ort: Himmel, schwebende Insel, stille Stadt, Brücke mit Büchern, Baum aus Kristall.
-  // Grafiken: Ebenen-Paket des Projektinhabers in einer dunklen und einer hellen Fassung
-  // (Originale in docs/scene/, eingebunden über src/lib/scene-layers.ts).
+  // Ein ruhiger Ort: gemaltes Szenenbild (Google Flow), ein Bild pro Station möglich
+  // (src/lib/scene-images.ts). Solange nur stage0 existiert, gilt es für alle Stationen.
   // Nur Dekoration (aria-hidden). Alle Bewegungen langsam, weich, ohne Blinken;
   // bei reduzierter Bewegung steht die Szene still (globale Regel in app.css).
   import type { Stage } from '../lib/routes';
-  import { scene, type Theme } from '../lib/scene-layers';
+  import { ASPECT, distinctImages, imageFor } from '../lib/scene-images';
 
   let { stage = 0, hero = false }: { stage?: Stage; hero?: boolean } = $props();
 
-  // Feste Pseudo-Zufallswerte: kleine Lichter, die vom Baum aufsteigen („schwebende Verse“).
+  const images = distinctImages();
+  const current = $derived(imageFor(stage));
+
+  // Feste Pseudo-Zufallswerte: kleine Lichter, die vom Baum aufsteigen.
   function rand(seed: number) {
     const x = Math.sin(seed * 9301 + 49297) * 233280;
     return x - Math.floor(x);
   }
-  const motes = Array.from({ length: 12 }, (_, i) => ({
-    x: 500 + rand(i + 501) * 200,
-    y: 300 + rand(i + 601) * 160,
-    r: 3 + rand(i + 901) * 3,
+  const motes = Array.from({ length: 10 }, (_, i) => ({
+    x: 56 + rand(i + 501) * 8,
+    y: 28 + rand(i + 601) * 4,
+    r: 1.2 + rand(i + 901) * 1.6,
     d: 14 + rand(i + 701) * 10,
     delay: -rand(i + 801) * 24,
   }));
-  const themes: Theme[] = ['dark', 'light'];
 </script>
 
 <div class="scene" class:hero data-stage={stage} aria-hidden="true">
-  <svg viewBox="0 0 1200 1800" preserveAspectRatio="xMidYMid slice">
-    <defs>
-      {@html scene.dark.defs}
-      {@html scene.light.defs}
-      <radialGradient id="sc-glow" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="#cba6f7" stop-opacity="0.5" />
-        <stop offset="45%" stop-color="#b4befe" stop-opacity="0.16" />
-        <stop offset="100%" stop-color="#b4befe" stop-opacity="0" />
-      </radialGradient>
-      <filter id="sc-softGlow" x="-60%" y="-60%" width="220%" height="220%">
-        <feGaussianBlur stdDeviation="14" result="blur" />
-        <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-      </filter>
-    </defs>
-
-    {#each themes as th}
-      {@const L = scene[th].layers}
-      <g class="set {th}">
-        <g class="sky">{@html L['06_himmel']}</g>
-        <g class="world">
-          <g class="float">
-            <circle class="glow" cx="600" cy="380" r="330" fill="url(#sc-glow)" />
-            <g class="island">{@html L['01_insel']}</g>
-            <g class="city">{@html L['02_stadt']}</g>
-            <g class="bridge">{@html L['05_bruecke_buecher']}</g>
-            <g class="tree">{@html L['03_baum']}</g>
-            <g class="treelight"><g class="pulse" filter="url(#sc-softGlow)">{@html L['04_baumlicht']}</g></g>
-            <g class="motes">
-              {#each motes as m}
-                <circle cx={m.x} cy={m.y} r={m.r} style="animation-duration:{m.d}s;animation-delay:{m.delay}s" />
-              {/each}
-            </g>
-          </g>
-        </g>
-      </g>
-    {/each}
-  </svg>
+  <div class="world" style="--aspect:{ASPECT}">
+    <div class="float">
+      {#each images as src}
+        <img {src} alt="" class:on={src === current} decoding="async" />
+      {/each}
+      <div class="glow"></div>
+      {#each motes as m}
+        <span
+          class="mote"
+          style="left:{m.x}%;top:{m.y}%;width:{m.r * 2}px;height:{m.r * 2}px;animation-duration:{m.d}s;animation-delay:{m.delay}s"
+        ></span>
+      {/each}
+    </div>
+  </div>
 </div>
 
 <style>
@@ -70,6 +48,7 @@
     inset: 0;
     z-index: 0;
     pointer-events: none;
+    overflow: hidden;
     opacity: 0.2;
     transition: opacity 1.6s ease;
     -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 85%);
@@ -77,104 +56,37 @@
   }
   .scene.hero {
     opacity: 1;
-    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 36%, transparent 58%);
-    mask-image: linear-gradient(to bottom, #000 0%, #000 36%, transparent 58%);
-  }
-  svg {
-    width: 100%;
-    height: 100%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 40%, transparent 62%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 40%, transparent 62%);
   }
 
-  /* Hell oder dunkel: passende Fassung der Grafiken */
-  .set.light {
-    display: none;
-  }
-  :global(:root[data-theme='latte']) .set.dark {
-    display: none;
-  }
-  :global(:root[data-theme='latte']) .set.light {
-    display: inline;
-  }
-  @media (prefers-color-scheme: light) {
-    :global(:root[data-theme='system']) .set.dark {
-      display: none;
-    }
-    :global(:root[data-theme='system']) .set.light {
-      display: inline;
-    }
-  }
-
-  /* Der Ort rückt Station für Station näher – langsam, ohne Ruck */
+  /* Bildfläche im Seitenverhältnis des Bildes, deckt den Bildschirm (wie object-fit: cover,
+     oben ausgerichtet). So bleiben Glühen und Lichter auf dem Baum, egal wie breit das Gerät ist. */
   .world {
-    transform-origin: 600px 700px;
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: max(100vw, 100vh * var(--aspect));
+    aspect-ratio: var(--aspect);
+    transform-origin: 60% 30%;
     transition: transform 2.6s cubic-bezier(0.33, 0, 0.2, 1);
-    transform: translateY(-250px) scale(0.45);
+    transform: translateX(-50%) scale(1);
   }
+  /* Der Ort rückt Station für Station näher – langsam, ohne Ruck */
   [data-stage='1'] .world {
-    transform: translateY(0) scale(0.62);
+    transform: translateX(-50%) scale(1.08);
   }
   [data-stage='2'] .world {
-    transform: translateY(40px) scale(0.8);
+    transform: translateX(-50%) scale(1.16);
   }
   [data-stage='3'] .world,
   [data-stage='4'] .world {
-    transform: translateY(100px) scale(0.95);
+    transform: translateX(-50%) scale(1.2);
   }
 
-  /* Brücke: unterwegs deutlich, am Baum zurückgenommen */
-  .bridge {
-    opacity: 0.45;
-    transition: opacity 2s ease;
-  }
-  [data-stage='1'] .bridge,
-  [data-stage='2'] .bridge {
-    opacity: 1;
-  }
-  [data-stage='3'] .bridge,
-  [data-stage='4'] .bridge {
-    opacity: 0.25;
-  }
-
-  /* Je näher, desto wärmer das Leuchten */
-  .glow {
-    opacity: 0.3;
-    transition: opacity 2.4s ease;
-  }
-  [data-stage='2'] .glow {
-    opacity: 0.55;
-  }
-  [data-stage='3'] .glow {
-    opacity: 0.8;
-  }
-  [data-stage='4'] .glow {
-    opacity: 1;
-  }
-  .treelight {
-    opacity: 0.4;
-    transition: opacity 2.4s ease;
-  }
-  [data-stage='3'] .treelight {
-    opacity: 0.75;
-  }
-  [data-stage='4'] .treelight {
-    opacity: 1;
-  }
-  /* Das Licht atmet (Vorschlag aus animation.css, langsamer: 10 s statt 4,8 s) */
-  .pulse {
-    animation: breathe 10s ease-in-out infinite;
-  }
-  @keyframes breathe {
-    0%,
-    100% {
-      opacity: 0.58;
-    }
-    50% {
-      opacity: 1;
-    }
-  }
-
-  /* Ruhige Daueranimationen */
   .float {
+    position: absolute;
+    inset: 0;
     animation: bob 16s ease-in-out infinite alternate;
   }
   @keyframes bob {
@@ -182,49 +94,63 @@
       transform: translateY(0);
     }
     to {
-      transform: translateY(-18px);
+      transform: translateY(-12px);
     }
   }
-  .sky {
-    animation: drift 18s ease-in-out infinite;
+
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 2.4s ease;
   }
-  @keyframes drift {
+  img.on {
+    opacity: 1;
+  }
+
+  /* Das Licht im Kristallbaum atmet; je näher, desto wärmer */
+  .glow {
+    position: absolute;
+    left: 60%;
+    top: 31%;
+    width: 46%;
+    aspect-ratio: 1;
+    translate: -50% -50%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(203, 166, 247, 0.45) 0%, rgba(180, 190, 254, 0.14) 45%, transparent 70%);
+    mix-blend-mode: screen;
+    opacity: calc(var(--peak, 0.45) * 0.75);
+    transition: opacity 2.4s ease;
+    animation: breathe 10s ease-in-out infinite;
+  }
+  [data-stage='2'] .glow {
+    --peak: 0.6;
+  }
+  [data-stage='3'] .glow {
+    --peak: 0.8;
+  }
+  [data-stage='4'] .glow {
+    --peak: 1;
+  }
+  @keyframes breathe {
     0%,
     100% {
-      transform: translateY(0);
+      opacity: calc(var(--peak, 0.45) * 0.5);
     }
     50% {
-      transform: translateY(-5px);
+      opacity: var(--peak, 0.45);
     }
   }
-  /* Sterne zeitversetzt schimmern lassen */
-  .sky :global(g > path),
-  .sky :global(g > circle) {
-    animation: shimmer 9s ease-in-out infinite;
-  }
-  .sky :global(g > :nth-child(3n + 1)) {
-    animation-delay: -3s;
-  }
-  .sky :global(g > :nth-child(3n + 2)) {
-    animation-delay: -6s;
-    animation-duration: 12s;
-  }
-  @keyframes shimmer {
-    0%,
-    100% {
-      opacity: 0.55;
-    }
-    50% {
-      opacity: 1;
-    }
-  }
-  .motes circle {
-    fill: #f5c2e7;
+
+  .mote {
+    position: absolute;
+    border-radius: 50%;
+    background: #f5c2e7;
+    box-shadow: 0 0 6px 1px rgba(245, 194, 231, 0.5);
     opacity: 0;
     animation: rise linear infinite;
-  }
-  .light .motes circle {
-    fill: #b49be8;
   }
   @keyframes rise {
     0% {
@@ -238,7 +164,7 @@
       opacity: 0.4;
     }
     100% {
-      transform: translateY(-200px);
+      transform: translateY(-90px);
       opacity: 0;
     }
   }

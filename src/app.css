@@ -44,48 +44,6 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Catppuccin Latte (hell): per Einstellung oder Systemvorgabe */
-:root[data-theme='latte'] {
-  --bg: #eff1f5; /* base */
-  --surface: #e6e9ef; /* mantle */
-  --surface-2: #dce0e8; /* crust */
-  --line: #ccd0da; /* surface0 */
-  --line-strong: #7c7f93; /* overlay2 */
-  --text: #4c4f69; /* text */
-  --muted: #5c5f77; /* subtext1 (subtext0 erreicht 4,5:1 nicht) */
-  --accent: #6f2dbd; /* mauve, abgedunkelt für WCAG-AA-Kontrast */
-  --accent-soft: rgba(111, 45, 189, 0.12);
-  --on-accent: #ffffff;
-  --glow-1: rgba(136, 57, 239, 0.08);
-  --glow-2: rgba(30, 102, 245, 0.04);
-  --danger: #d20f39; /* red */
-  --on-danger: #ffffff;
-  --draft: #7c4a03; /* yellow, stark abgedunkelt für Text */
-  --draft-bg: rgba(223, 142, 29, 0.12);
-  color-scheme: light;
-}
-@media (prefers-color-scheme: light) {
-  :root[data-theme='system'] {
-  --bg: #eff1f5; /* base */
-  --surface: #e6e9ef; /* mantle */
-  --surface-2: #dce0e8; /* crust */
-  --line: #ccd0da; /* surface0 */
-  --line-strong: #7c7f93; /* overlay2 */
-  --text: #4c4f69; /* text */
-  --muted: #5c5f77; /* subtext1 (subtext0 erreicht 4,5:1 nicht) */
-  --accent: #6f2dbd; /* mauve, abgedunkelt für WCAG-AA-Kontrast */
-  --accent-soft: rgba(111, 45, 189, 0.12);
-  --on-accent: #ffffff;
-  --glow-1: rgba(136, 57, 239, 0.08);
-  --glow-2: rgba(30, 102, 245, 0.04);
-  --danger: #d20f39; /* red */
-  --on-danger: #ffffff;
-  --draft: #7c4a03; /* yellow, stark abgedunkelt für Text */
-  --draft-bg: rgba(223, 142, 29, 0.12);
-  color-scheme: light;
-  }
-}
-
 /* Anzeige-Einstellungen (src/lib/settings.svelte.ts) */
 :root[data-font='l'] {
   font-size: 118.75%;
