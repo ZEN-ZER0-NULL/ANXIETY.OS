@@ -18,4 +18,9 @@ describe('Anzeige-Einstellungen', () => {
     expect(isDefault({ ...DEFAULTS })).toBe(true);
     expect(isDefault({ ...DEFAULTS, spacing: 'wide' })).toBe(false);
   });
+  it('Begleiter ist standardmäßig an und lässt sich ausschalten', () => {
+    expect(DEFAULTS.companion).toBe('on');
+    expect(sanitize({ companion: 'off' }).companion).toBe('off');
+    expect(sanitize({ companion: 'laut' }).companion).toBe('on');
+  });
 });

@@ -9,7 +9,7 @@
     }
   },
   "settings.lead": {
-    "text": "Passe Schrift, Abstände, Bewegung und Farben an. Diese Auswahl wird nur auf diesem Gerät gespeichert, damit sie beim nächsten Öffnen gleich da ist.",
+    "text": "Passe Schrift, Abstände, Bewegung und den Begleiter an. Diese Auswahl wird nur auf diesem Gerät gespeichert, damit sie beim nächsten Öffnen gleich da ist.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -100,6 +100,34 @@
   },
   "settings.motion.reduce": {
     "text": "Möglichst wenig Bewegung",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "settings.companion": {
+    "text": "Begleiter",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    },
+    "note": "Das Baumlicht: ein kleines Licht ohne Gesicht, das auf einigen Bildschirmen einen kurzen Satz zeigt. Konzept: Begleiter-Konzept vom 30.11.2026. Standard: an (Entscheidung Projektinhaber, 30.11.2026)."
+  },
+  "settings.companion.on": {
+    "text": "An",
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "date": null,
+      "comment": null
+    }
+  },
+  "settings.companion.off": {
+    "text": "Aus",
     "review": {
       "status": "draft",
       "reviewer": null,
