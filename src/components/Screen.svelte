@@ -4,7 +4,9 @@
   import { nav } from '../lib/nav.svelte';
   import { HIDE_HELP_LINK } from '../lib/routes';
   import { t } from '../lib/content';
-  import Companion from './Companion.svelte';
+  import { settings } from '../lib/settings.svelte';
+  import { companionFor, talks } from '../lib/companion';
+  import TreeLight from './TreeLight.svelte';
 
   let {
     title,
@@ -12,6 +14,9 @@
     onback,
     showNav = true,
     hero = false,
+    talk = true,
+    echo,
+    intro,
     children,
     actions,
   }: {
@@ -22,11 +27,22 @@
     showNav?: boolean;
     /** Platz oben für die Szene (Start, Reise). */
     hero?: boolean;
+    /** false: dieser Bildschirm zeigt das Licht selbst (z. B. im Atemkreis) und spricht nicht. */
+    talk?: boolean;
+    /** Nur im Gespräch: die eigene Antwort von eben, als Sprechblase rechts. */
+    echo?: string;
+    /** Nur im Gespräch: ein Satz des Lichts vor der Überschrift (z. B. das Anerkennen). */
+    intro?: string;
     children?: Snippet;
     actions?: Snippet;
   } = $props();
 
-  let heading: HTMLHeadingElement;
+  // Gespräch mit dem Baumlicht (Einstellung „Begleiter“). Aus: klassische Überschrift und Einleitung.
+  const enabled = $derived(settings.value.companion === 'on');
+  const talking = $derived(talk && talks(nav.screen, enabled));
+  const cue = $derived(talking ? companionFor(nav.screen, enabled) : null);
+
+  let heading = $state<HTMLHeadingElement>();
   // Fokus auf die Überschrift, damit Screenreader den neuen Bildschirm ansagen.
   onMount(() => {
     heading?.focus({ preventScroll: true });
@@ -34,7 +50,7 @@
   });
 </script>
 
-<section class="screen">
+<section class="screen" class:talking>
   <div class="topnav">
     {#if showNav}
       <button class="quiet" onclick={() => (onback ? onback() : nav.back())}>‹ {t('nav.back')}</button>
@@ -51,9 +67,19 @@
     </div>
   </div>
   {#if hero}<div class="hero-space"></div>{/if}
-  <h1 tabindex="-1" bind:this={heading}>{title}</h1>
-  {#if lead}<p class="lead">{lead}</p>{/if}
-  <Companion />
+  {#if talking}
+    <div class="talk" data-testid="companion">
+      {#if echo}<p class="echo">{echo}</p>{/if}
+      <div class="speaker" class:home={cue?.mode === 'home'}><TreeLight size="3.25rem" /></div>
+      {#if intro}<p class="bubble" style="--i:0">{intro}</p>{/if}
+      <div class="bubble" style="--i:{intro ? 1 : 0}"><h1 tabindex="-1" bind:this={heading}>{title}</h1></div>
+      {#if lead}<p class="bubble" style="--i:{intro ? 2 : 1}">{lead}</p>{/if}
+      {#if cue}<p class="bubble say" style="--i:{intro ? 3 : 2}">{t(cue.text)}</p>{/if}
+    </div>
+  {:else}
+    <h1 tabindex="-1" bind:this={heading}>{title}</h1>
+    {#if lead}<p class="lead">{lead}</p>{/if}
+  {/if}
   {#if children}<div class="body">{@render children()}</div>{/if}
   {#if actions}<div class="actions">{@render actions()}</div>{/if}
 </section>
@@ -96,5 +122,98 @@
     gap: var(--s3);
     margin-top: auto;
     padding-top: var(--s4);
+  }
+
+  /* ---------- Gespräch mit dem Baumlicht ---------- */
+  .talk {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--s2);
+  }
+  .speaker {
+    margin: 0 0 var(--s1) var(--s3);
+    animation: detach 1.2s ease-out both;
+  }
+  /* Sprechblasen des Lichts: links, Ecke oben links zum Licht hin */
+  .talking :global(.bubble) {
+    position: relative;
+    max-width: min(100%, 30rem);
+    margin: 0;
+    padding: var(--s3) var(--s4);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px var(--radius) var(--radius) var(--radius);
+    line-height: 1.5;
+    animation: say 0.7s ease-out both;
+    animation-delay: calc(0.5s + var(--i, 0) * 0.7s);
+  }
+  .talk h1 {
+    font-size: var(--fs-xl);
+    line-height: 1.3;
+    margin: 0;
+  }
+  /* Die eigene Antwort von eben, rechts wie im Gespräch */
+  .echo {
+    align-self: flex-end;
+    max-width: 88%;
+    margin: 0;
+    padding: var(--s3) var(--s4);
+    background: var(--accent-soft);
+    border-radius: var(--radius) var(--radius) 4px var(--radius);
+  }
+  .bubble.say {
+    color: var(--muted);
+  }
+  /* Antworten: rechts, wie die eigene Seite eines Gesprächs */
+  .talking :global(.body .option),
+  .talking :global(.actions .primary),
+  .talking :global(.actions .secondary) {
+    align-self: flex-end;
+    width: auto;
+    max-width: 88%;
+    min-width: 55%;
+    border-radius: var(--radius) var(--radius) 4px var(--radius);
+  }
+  .talking :global(.body .options),
+  .talking :global(.actions) {
+    align-items: stretch;
+  }
+  .talking :global(.body .options > .option) {
+    animation-delay: calc(1.6s + var(--o, 0) * 0.1s);
+  }
+  @keyframes say {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes detach {
+    from {
+      opacity: 0;
+      transform: translateY(-14px) scale(0.8);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  /* Kurzer Halt: Das Licht steigt zurück Richtung Baum und wird leiser. */
+  .speaker.home {
+    animation: home 2.4s ease-in-out 2.4s both;
+  }
+  @keyframes home {
+    from {
+      transform: none;
+      opacity: 1;
+    }
+    to {
+      transform: translateY(-16px);
+      opacity: 0.5;
+    }
   }
 </style>
