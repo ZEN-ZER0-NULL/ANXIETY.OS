@@ -17,6 +17,7 @@
     talk = true,
     echo,
     intro,
+    hideTitle = false,
     children,
     actions,
   }: {
@@ -33,6 +34,8 @@
     echo?: string;
     /** Nur im Gespräch: ein Satz des Lichts vor der Überschrift (z. B. das Anerkennen). */
     intro?: string;
+    /** Überschrift nur für Screenreader (z. B. in der Reise, damit die Geschichte nicht unterbrochen wird). */
+    hideTitle?: boolean;
     children?: Snippet;
     actions?: Snippet;
   } = $props();
@@ -76,7 +79,11 @@
       {#if echo}<p class="echo">{echo}</p>{/if}
       <div class="speaker" class:home={cue?.mode === 'home'}><TreeLight size="3.25rem" /></div>
       {#each introLines as l, k}<p class="bubble" style="--i:{k}">{l}</p>{/each}
-      <div class="bubble" style="--i:{introLines.length}"><h1 tabindex="-1" bind:this={heading}>{title}</h1></div>
+      {#if hideTitle}
+        <h1 class="sr-only" tabindex="-1" bind:this={heading}>{title}</h1>
+      {:else}
+        <div class="bubble" style="--i:{introLines.length}"><h1 tabindex="-1" bind:this={heading}>{title}</h1></div>
+      {/if}
       {#each leadLines as l, k}<p class="bubble" style="--i:{introLines.length + 1 + k}">{l}</p>{/each}
       {#if cue}
         {#each lines(t(cue.text)) as l, k}
@@ -86,7 +93,7 @@
     </div>
   {:else}
     {#if echo}<p class="muted small">{echo}</p>{/if}
-    <h1 tabindex="-1" bind:this={heading}>{title}</h1>
+    <h1 class:sr-only={hideTitle} tabindex="-1" bind:this={heading}>{title}</h1>
     {#each leadLines as l}<p class="lead">{l}</p>{/each}
   {/if}
   {#if children}<div class="body">{@render children()}</div>{/if}
