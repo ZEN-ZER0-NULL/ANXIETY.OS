@@ -3,7 +3,7 @@
   import { onMount } from 'svelte';
   import { nav } from '../lib/nav.svelte';
   import { HIDE_HELP_LINK } from '../lib/routes';
-  import { t } from '../lib/content';
+  import { lines, t } from '../lib/content';
   import { settings } from '../lib/settings.svelte';
   import { COMPANION_URGENT, companionFor, talks } from '../lib/companion';
   import TreeLight from './TreeLight.svelte';
@@ -43,6 +43,8 @@
   const cue = $derived(talking ? companionFor(nav.screen, enabled) : null);
   // Hilfe und Dunkel: nichts darf warten, alles steht sofort da.
   const urgent = $derived(COMPANION_URGENT.has(nav.screen));
+  const leadLines = $derived(lead ? lines(lead) : []);
+  const introLines = $derived(intro ? lines(intro) : []);
 
   let heading = $state<HTMLHeadingElement>();
   // Fokus auf die Überschrift, damit Screenreader den neuen Bildschirm ansagen.
@@ -73,14 +75,19 @@
     <div class="talk" data-testid="companion">
       {#if echo}<p class="echo">{echo}</p>{/if}
       <div class="speaker" class:home={cue?.mode === 'home'}><TreeLight size="3.25rem" /></div>
-      {#if intro}<p class="bubble" style="--i:0">{intro}</p>{/if}
-      <div class="bubble" style="--i:{intro ? 1 : 0}"><h1 tabindex="-1" bind:this={heading}>{title}</h1></div>
-      {#if lead}<p class="bubble" style="--i:{intro ? 2 : 1}">{lead}</p>{/if}
-      {#if cue}<p class="bubble say" style="--i:{intro ? 3 : 2}">{t(cue.text)}</p>{/if}
+      {#each introLines as l, k}<p class="bubble" style="--i:{k}">{l}</p>{/each}
+      <div class="bubble" style="--i:{introLines.length}"><h1 tabindex="-1" bind:this={heading}>{title}</h1></div>
+      {#each leadLines as l, k}<p class="bubble" style="--i:{introLines.length + 1 + k}">{l}</p>{/each}
+      {#if cue}
+        {#each lines(t(cue.text)) as l, k}
+          <p class="bubble say" style="--i:{introLines.length + leadLines.length + 1 + k}">{l}</p>
+        {/each}
+      {/if}
     </div>
   {:else}
+    {#if echo}<p class="muted small">{echo}</p>{/if}
     <h1 tabindex="-1" bind:this={heading}>{title}</h1>
-    {#if lead}<p class="lead">{lead}</p>{/if}
+    {#each leadLines as l}<p class="lead">{l}</p>{/each}
   {/if}
   {#if children}<div class="body">{@render children()}</div>{/if}
   {#if actions}<div class="actions">{@render actions()}</div>{/if}
@@ -148,7 +155,7 @@
     border-radius: 4px var(--radius) var(--radius) var(--radius);
     line-height: 1.5;
     animation: say 0.7s ease-out both;
-    animation-delay: calc(0.5s + var(--i, 0) * 0.7s);
+    animation-delay: calc(0.4s + var(--i, 0) * 0.55s);
   }
   .talk h1 {
     font-size: var(--fs-xl);

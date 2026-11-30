@@ -9,7 +9,7 @@
     }
   },
   "breathing.intro": {
-    "text": "Ein freiwilliges Angebot. Du musst nichts davon tun.",
+    "text": "Das ist ein freiwilliges Angebot.\nDu musst nichts davon tun.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -36,7 +36,7 @@
     "note": "Gestaltungsprinzipien aus Konzept 5.5: keine erzwungenen tiefen Atemzüge, keine Atempausen."
   },
   "breathing.start": {
-    "text": "Starten",
+    "text": "Ich probier's",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -45,7 +45,7 @@
     }
   },
   "breathing.stop": {
-    "text": "Beenden",
+    "text": "Ich hör auf",
     "review": {
       "status": "draft",
       "reviewer": null,

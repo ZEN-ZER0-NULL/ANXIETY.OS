@@ -45,6 +45,11 @@ export function t(id: string, vars?: Record<string, string | number>): string {
   return vars ? x.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? `{${k}}`)) : x;
 }
 
+/** Ein Text als Folge von Sprechblasen: ein Gedanke pro Zeile (Zeilenumbruch im Inhalt). */
+export function lines(text: string): string[] {
+  return text.split('\n').filter((l) => l.trim() !== '');
+}
+
 /** Liste von Texten. */
 export function list(id: string): string[] {
   const x = block(id).text;

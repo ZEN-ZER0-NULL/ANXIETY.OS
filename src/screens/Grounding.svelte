@@ -25,7 +25,8 @@
   </Screen>
 {:else}
   <Steps
-    title={t(`grounding.${chosen}.label`)}
+    title={t('grounding.title')}
+    echo={t(`grounding.${chosen}.label`)}
     steps={list(`grounding.${chosen}.steps`)}
     badge={chosen === '54321' ? t('grounding.54321.badge') : undefined}
     onfinish={finishExercise}

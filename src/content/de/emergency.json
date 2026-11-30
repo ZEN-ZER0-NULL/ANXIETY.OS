@@ -9,7 +9,7 @@
     }
   },
   "emergency.lead": {
-    "text": "Hier findest du Menschen und Dienste, die helfen. Du musst nichts davon nutzen – aber du darfst.",
+    "text": "Hier findest du Menschen und Dienste, die helfen.\nDu musst nichts davon nutzen, aber du darfst.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -272,7 +272,7 @@
     }
   },
   "emergency.wait.text": {
-    "text": "Wenn du Hilfe gerufen hast oder dich etwas beruhigen möchtest, kannst du eine kurze Übung machen.",
+    "text": "Wenn du Hilfe gerufen hast oder dich etwas beruhigen möchtest:\nDu kannst eine kurze Übung machen.",
     "review": {
       "status": "draft",
       "reviewer": null,
