@@ -6,7 +6,7 @@
   import { nav } from '../lib/nav.svelte';
   import { orderSymptoms } from '../lib/routes';
   import { finishExercise, switchExercise } from '../lib/start-exercise';
-  import { block, t, list } from '../lib/content';
+  import { block, t, list, lines } from '../lib/content';
 
   const ORDER = list('symptoms.order');
 
@@ -56,7 +56,7 @@
     {@const i = step.i}
     <Screen title={t(`symptoms.${key}.label`)} onback={back}>
       <p class="muted small">{t('symptoms.progress', { n: i + 1, total: queue.length })}</p>
-      {#if i === 0}<p class="muted">{t('symptoms.intro')}</p>{/if}
+      {#if i === 0}{#each lines(t('symptoms.intro')) as l, k}<p class="bubble" style="--i:{k + 1}">{l}</p>{/each}{/if}
 
       {#if isRedflag(key)}
         <div class="card redflag" role="note">
@@ -65,7 +65,7 @@
         </div>
       {/if}
 
-      <p class="explain">{t(`symptoms.${key}.short`)}</p>
+      {#each lines(t(`symptoms.${key}.short`)) as l, k}<p class="explain bubble" style="--i:{k + 4}">{l}</p>{/each}
 
       <button class="quiet more" aria-expanded={expanded} onclick={() => (expanded = !expanded)}>
         {expanded ? t('symptoms.less') : t('symptoms.more')}
@@ -95,7 +95,7 @@
   {:else if step.k === 'more'}
     {@const i = step.i}
     <Screen title={t('symptoms.ask.more.title')} onback={back}>
-      <p>{t('symptoms.ask.more.text')}</p>
+      {#each lines(t('symptoms.ask.more.text')) as l, k}<p class="bubble" style="--i:{k + 1}">{l}</p>{/each}
       {#snippet actions()}
         <button class="primary" onclick={() => next(i)}>
           {i + 1 < queue.length ? t('symptoms.ask.more.continue') : t('symptoms.ask.more.finish')}
@@ -106,7 +106,7 @@
     </Screen>
   {:else}
     <Screen title={t('symptoms.done.title')} onback={back}>
-      <p class="explain">{t('symptoms.done.text')}</p>
+      {#each lines(t('symptoms.done.text')) as l, k}<p class="explain bubble" style="--i:{k + 1}">{l}</p>{/each}
       {#snippet actions()}
         <button class="primary" onclick={finishExercise}>{t('symptoms.done.next')}</button>
         <button class="secondary" onclick={() => switchExercise('grounding')}>{t('symptoms.done.ground')}</button>

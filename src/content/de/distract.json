@@ -9,7 +9,7 @@
     }
   },
   "distract.intro": {
-    "text": "Ablenkung kann helfen, eine starke Welle der Angst zu überstehen. Wähle etwas, das dich beschäftigt, aber nicht überfordert. Die Angst darf dabei da sein.",
+    "text": "Ablenkung kann helfen, eine starke Welle der Angst zu überstehen.\nWähle etwas, das dich beschäftigt, aber nicht überfordert.\nDie Angst darf dabei da sein.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -33,7 +33,7 @@
     }
   },
   "distract.count.label": {
-    "text": "Rückwärts zählen",
+    "text": "Ich zähle rückwärts",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -43,9 +43,9 @@
   },
   "distract.count.steps": {
     "text": [
-      "Zähl leise oder in Gedanken von 100 rückwärts, in Dreierschritten: 100, 97, 94 …",
-      "Ist das gerade zu schwer? Dann zähl einfach von 50 rückwärts, Zahl für Zahl.",
-      "Verzählt? Das macht nichts. Fang bei irgendeiner Zahl neu an.",
+      "Zähl leise oder in Gedanken von 100 rückwärts.\nIn Dreierschritten: 100, 97, 94 …",
+      "Ist das gerade zu schwer?\nDann zähl einfach von 50 rückwärts, Zahl für Zahl.",
+      "Verzählt? Das macht nichts.\nFang bei irgendeiner Zahl neu an.",
       "Mach so lange weiter, wie es dir guttut."
     ],
     "review": {
@@ -60,7 +60,7 @@
     ]
   },
   "distract.abc.label": {
-    "text": "ABC-Spiel",
+    "text": "Ich spiele das ABC-Spiel",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -71,9 +71,9 @@
   "distract.abc.steps": {
     "text": [
       "Such dir ein Thema aus: Tiere, Städte, Vornamen oder Essen.",
-      "Finde zu jedem Buchstaben etwas. A wie Affe, B wie Bär …",
-      "Fällt dir bei einem Buchstaben nichts ein, nimm einfach den nächsten.",
-      "Wie weit kommst du? Danach kannst du ein neues Thema nehmen."
+      "Finde zu jedem Buchstaben etwas.\nA wie Affe, B wie Bär …",
+      "Fällt dir bei einem Buchstaben nichts ein?\nDann nimm einfach den nächsten.",
+      "Wie weit kommst du?\nDanach kannst du ein neues Thema nehmen."
     ],
     "review": {
       "status": "draft",
@@ -84,7 +84,7 @@
     "note": "Verbreitete Ablenkungsübung in der Praxis [Trainingswissen]; keine spezifische Studie gefunden."
   },
   "distract.way.label": {
-    "text": "Ein vertrauter Weg",
+    "text": "Ich gehe einen vertrauten Weg",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -94,11 +94,11 @@
   },
   "distract.way.steps": {
     "text": [
-      "Denk an einen Weg, den du gut kennst: zum Bäcker, zur Arbeit oder durch deine Wohnung.",
-      "Geh ihn in Gedanken langsam ab. Was siehst du als Erstes?",
-      "Was kommt danach? Türen, Kurven, Ampeln, Geschäfte, eins nach dem anderen.",
+      "Denk an einen Weg, den du gut kennst.\nZum Bäcker, zur Arbeit oder durch deine Wohnung.",
+      "Geh ihn in Gedanken langsam ab.\nWas siehst du als Erstes?",
+      "Was kommt danach?\nTüren, Kurven, Ampeln, Geschäfte, eins nach dem anderen.",
       "Was hörst oder riechst du unterwegs?",
-      "Wo endet der Weg? Bleib dort einen Moment."
+      "Wo endet der Weg?\nBleib dort einen Moment."
     ],
     "review": {
       "status": "draft",
@@ -109,7 +109,7 @@
     "note": "Vorstellungsbasierte Ablenkung [Trainingswissen]; Fachquelle fehlt. Kann bei Menschen, deren Angst an Wege oder Orte gebunden ist (Agoraphobie), ungeeignet sein: bitte prüfen."
   },
   "distract.colors.label": {
-    "text": "Farben suchen",
+    "text": "Ich suche Farben",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -123,7 +123,7 @@
       "Jetzt etwas Gelbes oder Oranges.",
       "Etwas Grünes.",
       "Etwas Blaues.",
-      "Zum Schluss etwas Lila oder Rosa. Hast du alle Farben gefunden?"
+      "Zum Schluss etwas Lila oder Rosa.\nHast du alle Farben gefunden?"
     ],
     "review": {
       "status": "draft",

@@ -21,7 +21,8 @@
   </Screen>
 {:else}
   <Steps
-    title={t(`distract.${chosen}.label`)}
+    title={t('distract.title')}
+    echo={t(`distract.${chosen}.label`)}
     steps={list(`distract.${chosen}.steps`)}
     onfinish={finishExercise}
     onexitstart={() => (chosen = null)}

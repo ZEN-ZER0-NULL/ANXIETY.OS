@@ -10,7 +10,7 @@
     "note": "Begleiter (Baumlicht) auf dem Startbildschirm. Der Einleitungstext sagt schon „Wenn du magst, nehme ich dich mit“, daher hier kein zweites Angebot, sondern Kontrolle beim Nutzer. Bewusst ohne Verfügbarkeitsversprechen, um keine Bindung an die App als Sicherheitsverhalten zu fördern (vgl. Blakey & Abramowitz 2016)."
   },
   "companion.sort": {
-    "text": "Beides ist möglich. Du kannst mit dem ersten anfangen.",
+    "text": "Beides ist möglich.\nDu kannst mit dem ersten anfangen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -30,7 +30,7 @@
     "note": "Senkt den Anspruch an die Übung. Kein Lob, keine Bewertung."
   },
   "companion.reframe": {
-    "text": "Du musst den Gedanken nicht widerlegen. Nur kurz ansehen.",
+    "text": "Du musst den Gedanken nicht widerlegen.\nNur kurz ansehen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -40,7 +40,7 @@
     "note": "Entlastet vom Anspruch, Gedanken „wegzudiskutieren“. Bitte fachlich prüfen, ob das zur Übung passt."
   },
   "companion.quickEnd": {
-    "text": "Ich bin wieder im Baum. Du findest mich hier.",
+    "text": "Ich bin wieder im Baum.\nDu findest mich hier.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -50,7 +50,7 @@
     "note": "Der Begleiter kehrt am Ende in den Baum zurück: Der ruhige Ort bleibt, auch ohne Begleiter. Bewusst kein Lob und keine Belohnung (Gamification ohne Zusatznutzen, Six et al. 2021)."
   },
   "companion.anchor.offer": {
-    "text": "Wenn du magst, nimm dir etwas für unterwegs mit. Es dauert einen Atemzug.",
+    "text": "Wenn du magst, nimm dir etwas für unterwegs mit.\nEs dauert einen Atemzug.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -81,7 +81,7 @@
     "text": [
       "Schließ kurz die Augen, oder schau auf einen ruhigen Punkt.",
       "Stell dir das Licht vor, klein und ruhig.",
-      "Atme einmal aus, etwas länger als ein. Nicht tiefer als sonst."
+      "Atme einmal aus, etwas länger als ein.\nNicht tiefer als sonst."
     ],
     "review": {
       "status": "draft",
@@ -92,7 +92,7 @@
     "note": "Alternative „auf einen Punkt schauen“, weil Augenschließen bei Unwirklichkeitsgefühl oder belastenden Bildern unangenehm sein kann. Atemregel wie in der Atemhilfe: nicht tiefer atmen."
   },
   "companion.anchor.next": {
-    "text": "Weiter",
+    "text": "Okay, weiter",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -101,7 +101,7 @@
     }
   },
   "companion.anchor.did": {
-    "text": "Erledigt",
+    "text": "Hab ich gemacht",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -110,7 +110,7 @@
     }
   },
   "companion.anchor.handover": {
-    "text": "Das Ausatmen hast du gemacht, nicht ich. Das Bild erinnert dich nur daran. Du kannst es überall so machen, auch ohne diese App.",
+    "text": "Das Ausatmen hast du gemacht, nicht ich.\nDas Bild erinnert dich nur daran.\nDu kannst es überall so machen, auch ohne diese App.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -120,7 +120,7 @@
     "note": "Übergabe an die eigene Fähigkeit: Das Licht schreibt sich die Wirkung bewusst nicht selbst zu."
   },
   "companion.anchor.later": {
-    "text": "Ist gut. Das Angebot bleibt hier.",
+    "text": "Ist gut.\nDas Angebot bleibt hier.",
     "review": {
       "status": "draft",
       "reviewer": null,

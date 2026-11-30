@@ -33,10 +33,10 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `breathing.title` | Sanfte Atemhilfe | ⬜ Entwurf |  |  |
-| `breathing.intro` | Ein freiwilliges Angebot. Du musst nichts davon tun. | ⬜ Entwurf | WHO: Entspannungsverfahren nur konditional empfohlen, niedrige Evidenzsicherheit. Daher nicht als erste Option präsentiert. | `who-mhgap-2023` |
+| `breathing.intro` | Das ist ein freiwilliges Angebot. Du musst nichts davon tun. | ⬜ Entwurf | WHO: Entspannungsverfahren nur konditional empfohlen, niedrige Evidenzsicherheit. Daher nicht als erste Option präsentiert. | `who-mhgap-2023` |
 | `breathing.rules` | 1. Atme so, wie es für dich angenehm ist – nicht tiefer als sonst.<br>2. Du musst nicht mit dem Kreis mitatmen.<br>3. Wenn dir unwohl wird: hör auf und atme normal weiter. | ⬜ Entwurf | Gestaltungsprinzipien aus Konzept 5.5: keine erzwungenen tiefen Atemzüge, keine Atempausen. |  |
-| `breathing.start` | Starten | ⬜ Entwurf |  |  |
-| `breathing.stop` | Beenden | ⬜ Entwurf |  |  |
+| `breathing.start` | Ich probier's | ⬜ Entwurf |  |  |
+| `breathing.stop` | Ich hör auf | ⬜ Entwurf |  |  |
 | `breathing.in` | Ein | ⬜ Entwurf |  |  |
 | `breathing.out` | Langsam aus | ⬜ Entwurf |  |  |
 | `breathing.timing` |  | ⬜ Entwurf | Entwurfsparameter: 4 s ein, 6 s aus, keine Pause. Bitte fachlich prüfen. |  |
@@ -66,8 +66,8 @@
 | `companion.anchor.yes` | Ja, zeig mir wie | ⬜ Entwurf |  |  |
 | `companion.anchor.no` | Nicht jetzt | ⬜ Entwurf |  |  |
 | `companion.anchor.steps` | 1. Schließ kurz die Augen, oder schau auf einen ruhigen Punkt.<br>2. Stell dir das Licht vor, klein und ruhig.<br>3. Atme einmal aus, etwas länger als ein. Nicht tiefer als sonst. | ⬜ Entwurf | Alternative „auf einen Punkt schauen“, weil Augenschließen bei Unwirklichkeitsgefühl oder belastenden Bildern unangenehm sein kann. Atemregel wie in der Atemhilfe: nicht tiefer atmen. |  |
-| `companion.anchor.next` | Weiter | ⬜ Entwurf |  |  |
-| `companion.anchor.did` | Erledigt | ⬜ Entwurf |  |  |
+| `companion.anchor.next` | Okay, weiter | ⬜ Entwurf |  |  |
+| `companion.anchor.did` | Hab ich gemacht | ⬜ Entwurf |  |  |
 | `companion.anchor.handover` | Das Ausatmen hast du gemacht, nicht ich. Das Bild erinnert dich nur daran. Du kannst es überall so machen, auch ohne diese App. | ⬜ Entwurf | Übergabe an die eigene Fähigkeit: Das Licht schreibt sich die Wirkung bewusst nicht selbst zu. |  |
 | `companion.anchor.later` | Ist gut. Das Angebot bleibt hier. | ⬜ Entwurf |  |  |
 
@@ -76,11 +76,11 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `dark.title` | Danke, dass du das sagst. | ⬜ Entwurf |  |  |
-| `dark.text` | Solche Gedanken können in sehr schweren Momenten kommen. Damit musst du nicht allein bleiben. Bei der TelefonSeelsorge hört dir jetzt jemand zu – anonym, kostenlos, rund um die Uhr. | ⬜ Entwurf | Formulierung nach Prinzipien sicherer Kommunikation: anerkennen, nicht bewerten, konkrete Hilfe anbieten. Fachlich prüfen. | `telefonseelsorge` |
+| `dark.text` | Solche Gedanken können in sehr schweren Momenten kommen. Damit musst du nicht allein bleiben. Bei der TelefonSeelsorge hört dir jetzt jemand zu: anonym, kostenlos, rund um die Uhr. | ⬜ Entwurf | Formulierung nach Prinzipien sicherer Kommunikation: anerkennen, nicht bewerten, konkrete Hilfe anbieten. Fachlich prüfen. | `telefonseelsorge` |
 | `dark.call` | TelefonSeelsorge anrufen: 0800 111 0 111 | ⬜ Entwurf |  |  |
 | `dark.danger` | Wenn du in Gefahr bist, dir jetzt etwas anzutun: ruf die 112. | ⬜ Entwurf |  |  |
 | `dark.call112` | 112 anrufen | ⬜ Entwurf |  |  |
-| `dark.write` | Lieber schreiben oder andere Wege | ⬜ Entwurf |  |  |
+| `dark.write` | Ich würde lieber schreiben oder etwas anderes nutzen | ⬜ Entwurf |  |  |
 | `dark.stay` | Du kannst auch hierbleiben und eine kleine Übung machen. | ⬜ Entwurf |  |  |
 
 ## `distract.json`
@@ -90,13 +90,13 @@
 | `distract.title` | Ablenken | ⬜ Entwurf |  |  |
 | `distract.intro` | Ablenkung kann helfen, eine starke Welle der Angst zu überstehen. Wähle etwas, das dich beschäftigt, aber nicht überfordert. Die Angst darf dabei da sein. | ⬜ Entwurf | Belege stammen aus Studien zu Ablenkung während Expositionstherapie (überwiegend spezifische Phobien), nicht aus Panikattacken. Übertragung auf die Akutsituation ist eine Annahme. Ablenkung kann als Sicherheitsverhalten Angst langfristig aufrechterhalten (Clark 1986). Laut Parrish et al. (2008) ist sie weniger problematisch, wenn sie Selbstwirksamkeit stärkt, nicht zu viel Aufmerksamkeit bindet und keine falsche Sicherheitszuschreibung fördert ('Nur weil ich gezählt habe, ist nichts passiert'). 'Die Angst darf dabei da sein' soll das abfedern. Bitte prüfen. | `podina2013`, `parrish2008`, `clark1986` |
 | `distract.choose` | Was passt gerade? | ⬜ Entwurf |  |  |
-| `distract.count.label` | Rückwärts zählen | ⬜ Entwurf |  |  |
-| `distract.count.steps` | 1. Zähl leise oder in Gedanken von 100 rückwärts, in Dreierschritten: 100, 97, 94 …<br>2. Ist das gerade zu schwer? Dann zähl einfach von 50 rückwärts, Zahl für Zahl.<br>3. Verzählt? Das macht nichts. Fang bei irgendeiner Zahl neu an.<br>4. Mach so lange weiter, wie es dir guttut. | ⬜ Entwurf | Dreier- statt der üblichen Siebenerschritte und eine leichtere Alternative: Aufgaben, die zu viel Aufmerksamkeit fordern, sind unter starker Angst schwer durchzuhalten (Parrish et al. 2008, Kriterium 'keine übermäßigen Aufmerksamkeitsressourcen'). | `parrish2008` |
-| `distract.abc.label` | ABC-Spiel | ⬜ Entwurf |  |  |
-| `distract.abc.steps` | 1. Such dir ein Thema aus: Tiere, Städte, Vornamen oder Essen.<br>2. Finde zu jedem Buchstaben etwas. A wie Affe, B wie Bär …<br>3. Fällt dir bei einem Buchstaben nichts ein, nimm einfach den nächsten.<br>4. Wie weit kommst du? Danach kannst du ein neues Thema nehmen. | ⬜ Entwurf | Verbreitete Ablenkungsübung in der Praxis [Trainingswissen]; keine spezifische Studie gefunden. |  |
-| `distract.way.label` | Ein vertrauter Weg | ⬜ Entwurf |  |  |
-| `distract.way.steps` | 1. Denk an einen Weg, den du gut kennst: zum Bäcker, zur Arbeit oder durch deine Wohnung.<br>2. Geh ihn in Gedanken langsam ab. Was siehst du als Erstes?<br>3. Was kommt danach? Türen, Kurven, Ampeln, Geschäfte, eins nach dem anderen.<br>4. Was hörst oder riechst du unterwegs?<br>5. Wo endet der Weg? Bleib dort einen Moment. | ⬜ Entwurf | Vorstellungsbasierte Ablenkung [Trainingswissen]; Fachquelle fehlt. Kann bei Menschen, deren Angst an Wege oder Orte gebunden ist (Agoraphobie), ungeeignet sein: bitte prüfen. |  |
-| `distract.colors.label` | Farben suchen | ⬜ Entwurf |  |  |
+| `distract.count.label` | Ich zähle rückwärts | ⬜ Entwurf |  |  |
+| `distract.count.steps` | 1. Zähl leise oder in Gedanken von 100 rückwärts. In Dreierschritten: 100, 97, 94 …<br>2. Ist das gerade zu schwer? Dann zähl einfach von 50 rückwärts, Zahl für Zahl.<br>3. Verzählt? Das macht nichts. Fang bei irgendeiner Zahl neu an.<br>4. Mach so lange weiter, wie es dir guttut. | ⬜ Entwurf | Dreier- statt der üblichen Siebenerschritte und eine leichtere Alternative: Aufgaben, die zu viel Aufmerksamkeit fordern, sind unter starker Angst schwer durchzuhalten (Parrish et al. 2008, Kriterium 'keine übermäßigen Aufmerksamkeitsressourcen'). | `parrish2008` |
+| `distract.abc.label` | Ich spiele das ABC-Spiel | ⬜ Entwurf |  |  |
+| `distract.abc.steps` | 1. Such dir ein Thema aus: Tiere, Städte, Vornamen oder Essen.<br>2. Finde zu jedem Buchstaben etwas. A wie Affe, B wie Bär …<br>3. Fällt dir bei einem Buchstaben nichts ein? Dann nimm einfach den nächsten.<br>4. Wie weit kommst du? Danach kannst du ein neues Thema nehmen. | ⬜ Entwurf | Verbreitete Ablenkungsübung in der Praxis [Trainingswissen]; keine spezifische Studie gefunden. |  |
+| `distract.way.label` | Ich gehe einen vertrauten Weg | ⬜ Entwurf |  |  |
+| `distract.way.steps` | 1. Denk an einen Weg, den du gut kennst. Zum Bäcker, zur Arbeit oder durch deine Wohnung.<br>2. Geh ihn in Gedanken langsam ab. Was siehst du als Erstes?<br>3. Was kommt danach? Türen, Kurven, Ampeln, Geschäfte, eins nach dem anderen.<br>4. Was hörst oder riechst du unterwegs?<br>5. Wo endet der Weg? Bleib dort einen Moment. | ⬜ Entwurf | Vorstellungsbasierte Ablenkung [Trainingswissen]; Fachquelle fehlt. Kann bei Menschen, deren Angst an Wege oder Orte gebunden ist (Agoraphobie), ungeeignet sein: bitte prüfen. |  |
+| `distract.colors.label` | Ich suche Farben | ⬜ Entwurf |  |  |
 | `distract.colors.steps` | 1. Such um dich herum etwas Rotes.<br>2. Jetzt etwas Gelbes oder Oranges.<br>3. Etwas Grünes.<br>4. Etwas Blaues.<br>5. Zum Schluss etwas Lila oder Rosa. Hast du alle Farben gefunden? | ⬜ Entwurf | Äußere Ablenkung. In einer Expositionsstudie verringerte äußere Ablenkung die Angst am stärksten (Oliver & Page 2008, n = 50, Blut-Spritzen-Phobie). Überschneidet sich mit Grounding. | `oliver2008` |
 
 ## `emergency.json`
@@ -104,7 +104,7 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `emergency.title` | Hilfe | ⬜ Entwurf |  |  |
-| `emergency.lead` | Hier findest du Menschen und Dienste, die helfen. Du musst nichts davon nutzen – aber du darfst. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. |  |
+| `emergency.lead` | Hier findest du Menschen und Dienste, die helfen. Du musst nichts davon nutzen, aber du darfst. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. |  |
 | `emergency.now.title` | Wenn es ein Notfall ist | ⬜ Entwurf |  |  |
 | `emergency.now.signs` | 1. starke Brustschmerzen oder schwere Atemnot<br>2. Beschwerden, die ganz neu sind oder sich anders anfühlen als sonst<br>3. Ohnmacht oder Bewusstlosigkeit<br>4. akute Gefahr, dir etwas anzutun | ⬜ Entwurf | Übernommen aus der früheren Sicherheitsfrage (Konzept Phase 1), jetzt nur noch hier und bei den passenden Körpersignalen. 'Gefühl, das Bewusstsein zu verlieren' ersetzt durch tatsächliche Ohnmacht, um Übertriage zu vermeiden – bitte prüfen. | `nice-cg113`, `116117-112` |
 | `emergency.now.unsure` | Wenn du unsicher bist, ist es in Ordnung, die 112 zu rufen. | ⬜ Entwurf |  |  |
@@ -127,7 +127,7 @@
 | `emergency.write.krisenchat` | krisenchat – für alle unter 25: rund um die Uhr per Chat oder WhatsApp, kostenlos. | ⬜ Entwurf |  | `krisenchat` |
 | `emergency.write.ts` | TelefonSeelsorge schriftlich: Mail oder Chat nach anonymer Anmeldung. Chats laufen über Termine, Antworten auf Mails können einige Tage dauern. | ⬜ Entwurf |  | `ts-online` |
 | `emergency.write.open` | Öffnet eine externe Seite | ⬜ Entwurf |  |  |
-| `emergency.wait.text` | Wenn du Hilfe gerufen hast oder dich etwas beruhigen möchtest, kannst du eine kurze Übung machen. | ⬜ Entwurf | Soll nach einem Anruf die Wartezeit überbrücken. Bitte prüfen, ob das Angebot hier jemanden vom Anrufen abhalten könnte; deshalb steht es ganz unten. |  |
+| `emergency.wait.text` | Wenn du Hilfe gerufen hast oder dich etwas beruhigen möchtest: Du kannst eine kurze Übung machen. | ⬜ Entwurf | Soll nach einem Anruf die Wartezeit überbrücken. Bitte prüfen, ob das Angebot hier jemanden vom Anrufen abhalten könnte; deshalb steht es ganz unten. |  |
 
 ## `grounding.json`
 
@@ -135,39 +135,39 @@
 |---|---|---|---|---|
 | `grounding.title` | Im Raum ankommen | ⬜ Entwurf |  |  |
 | `grounding.intro` | Lenk deine Aufmerksamkeit nach außen. Du musst nichts erzwingen. | ⬜ Entwurf |  |  |
-| `grounding.choose` | Was möchtest du ausprobieren? | ⬜ Entwurf |  |  |
-| `grounding.room.label` | Umgebung | ⬜ Entwurf |  |  |
+| `grounding.choose` | Womit möchtest du anfangen? | ⬜ Entwurf |  |  |
+| `grounding.room.label` | Ich schau mich um | ⬜ Entwurf |  |  |
 | `grounding.room.steps` | 1. Schau dich langsam um. Such dir einen Gegenstand aus.<br>2. Beschreib ihn leise oder in Gedanken: Farbe, Form, Material.<br>3. Such dir einen zweiten Gegenstand. Was ist anders an ihm?<br>4. Finde drei Dinge in einer bestimmten Farbe, zum Beispiel Blau. | ⬜ Entwurf |  |  |
-| `grounding.contact.label` | Kontaktpunkte | ⬜ Entwurf |  |  |
+| `grounding.contact.label` | Ich spüre, worauf ich sitze oder stehe | ⬜ Entwurf |  |  |
 | `grounding.contact.steps` | 1. Spür deine Füße auf dem Boden. Drück sie leicht hinein.<br>2. Spür, wo dein Körper aufliegt: Stuhl, Sofa, Wand.<br>3. Leg die Hände auf deine Oberschenkel oder einen Tisch. Wie fühlt sich die Oberfläche an?<br>4. Bemerk die Temperatur der Luft auf deiner Haut. | ⬜ Entwurf | Prüfen: Kontaktpunkte lenken teils auf den Körper. Für Personen mit starkem Körperfokus evtl. ungeeignet – ggf. nicht als Standard anbieten. |  |
-| `grounding.sound.label` | Geräusche | ⬜ Entwurf |  |  |
+| `grounding.sound.label` | Ich hör hin | ⬜ Entwurf |  |  |
 | `grounding.sound.steps` | 1. Hör hin: Welches Geräusch ist am lautesten?<br>2. Welches ist am leisesten?<br>3. Gibt es ein Geräusch, das du erst jetzt bemerkst? | ⬜ Entwurf |  |  |
 | `grounding.54321.label` | 5-4-3-2-1 | ⬜ Entwurf |  |  |
 | `grounding.54321.badge` | Verbreitete Übung, nicht speziell für Panikattacken geprüft | ⬜ Entwurf | Konzept 5.3: darf nicht als validierte Behandlung dargestellt werden. |  |
 | `grounding.54321.steps` | 1. Nenne 5 Dinge, die du siehst.<br>2. Nenne 4 Dinge, die du fühlen kannst.<br>3. Nenne 3 Dinge, die du hörst.<br>4. Nenne 2 Dinge, die du riechst – oder die du magst.<br>5. Nenne 1 Sache, die du schmeckst – oder bemerk einen Atemzug. | ⬜ Entwurf |  |  |
-| `grounding.done` | Du hast die Übung abgeschlossen. | ⬜ Entwurf |  |  |
-| `grounding.orient.label` | Wo bin ich? | ⬜ Entwurf |  |  |
+| `grounding.done` | Damit ist die Übung zu Ende. | ⬜ Entwurf |  |  |
+| `grounding.orient.label` | Ich frag mich: Wo bin ich? | ⬜ Entwurf |  |  |
 | `grounding.orient.steps` | 1. Sag dir leise, wo du gerade bist. Zum Beispiel: Ich sitze in meiner Küche.<br>2. Welcher Tag ist heute? Welche Tageszeit ungefähr?<br>3. Nenne drei Dinge, die dir zeigen, wo du bist: ein Möbelstück, ein Fenster, eine Tür.<br>4. Sag dir: Ich bin hier, und es ist jetzt. | ⬜ Entwurf | Konzept 5.3: Orientierung anhand konkreter Umgebungsmerkmale. Passt besonders bei Unwirklichkeitsgefühl (Derealisation); bitte prüfen. |  |
-| `grounding.object.label` | Ein Gegenstand | ⬜ Entwurf |  |  |
+| `grounding.object.label` | Ich nehme mir einen Gegenstand | ⬜ Entwurf |  |  |
 | `grounding.object.steps` | 1. Nimm einen Gegenstand in die Hand oder schau dir einen genau an.<br>2. Welche Farbe hat er? Gibt es mehrere Farbtöne?<br>3. Wie fühlt er sich an: glatt, rau, warm, kalt?<br>4. Wie schwer ist er? Hat er einen Geruch?<br>5. Beschreib ihn so, als müsstest du ihn jemandem erklären, der ihn nie gesehen hat. | ⬜ Entwurf | Konzept 5.3: Beschreibung neutraler Gegenstände. |  |
 
 ## `journey.json`
 
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
-| `journey.stations` | 1. Weit draußen schwebt eine Insel. Du musst nichts tun. Schau einfach hin.<br>2. Eine Brücke aus Glas führt hinüber. Du gehst langsam, Schritt für Schritt. Manchmal ist das Gehen wichtiger als das Ankommen.<br>3. In der Mitte liegt eine stille Stadt. Hier sammelt sich, was schwer ist. Du darfst es kurz absetzen.<br>4. Auf dem Platz steht ein Baum aus Kristall. Er leuchtet leise. Hier darfst du sein – so lange, bis du bereit bist, weiterzugehen. | ⬜ Entwurf | Geführte Vorstellung (Imagery) nach einem Text des Projektinhabers, bewusst ohne Bilder von Leere, Nichts oder Schrecken. Evidenz für Imagery speziell in akuter Panik ist schwach; bei Unwirklichkeitsgefühl (Derealisation) kann Vorstellung ungünstig sein. Deshalb jederzeit überspringbar. Bitte fachlich prüfen. |  |
+| `journey.stations` | 1. Weit draußen schwebt eine Insel. Du musst nichts tun. Schau einfach hin.<br>2. Eine Brücke aus Glas führt hinüber. Du gehst langsam, Schritt für Schritt. Manchmal ist das Gehen wichtiger als das Ankommen.<br>3. In der Mitte liegt eine stille Stadt. Hier sammelt sich, was schwer ist. Du darfst es kurz absetzen.<br>4. Auf dem Platz steht ein Baum aus Kristall. Er leuchtet leise. Hier darfst du sein, so lange, bis du bereit bist, weiterzugehen. | ⬜ Entwurf | Geführte Vorstellung (Imagery) nach einem Text des Projektinhabers, bewusst ohne Bilder von Leere, Nichts oder Schrecken. Evidenz für Imagery speziell in akuter Panik ist schwach; bei Unwirklichkeitsgefühl (Derealisation) kann Vorstellung ungünstig sein. Deshalb jederzeit überspringbar. Bitte fachlich prüfen. |  |
 | `journey.hints` | 1. Wenn du magst, lass den Atem ein wenig langsamer ausströmen. Er muss nicht tiefer werden.<br>2. Du bestimmst das Tempo. Nichts hier läuft dir weg.<br>3. Spür kurz, wo dein Körper gerade aufliegt: Boden, Stuhl, Bett.<br>4.  | ⬜ Entwurf | Hinweis 1 entspricht der Atemregel der Atemhilfe (nicht tiefer atmen). Hinweis 3 verankert im Hier und Jetzt, als Gegengewicht zur Vorstellung. |  |
 | `journey.title` | Ein ruhiger Ort | ⬜ Entwurf |  |  |
-| `journey.next` | Weitergehen | ⬜ Entwurf |  |  |
-| `journey.arrive` | Hier ankommen | ⬜ Entwurf |  |  |
-| `journey.skip` | Direkt zur Frage | ⬜ Entwurf |  |  |
+| `journey.next` | Ich geh weiter | ⬜ Entwurf |  |  |
+| `journey.arrive` | Ich bin da | ⬜ Entwurf |  |  |
+| `journey.skip` | Lieber direkt zur Frage | ⬜ Entwurf |  |  |
 
 ## `learn.json`
 
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `learn.title` | Angst verstehen | ⬜ Entwurf |  |  |
-| `learn.intro` | Kurze Erklärungen – am besten in ruhigeren Momenten lesen. | ⬜ Entwurf |  |  |
+| `learn.intro` | Hier gibt es kurze Erklärungen. Am besten liest du sie in ruhigeren Momenten. | ⬜ Entwurf |  |  |
 | `learn.function.title` | Angst ist eine Schutzreaktion | ⬜ Entwurf |  |  |
 | `learn.function.text` | Nimmt das Gehirn eine Gefahr wahr, bereitet sich der Körper auf Handeln vor: Das Herz schlägt schneller, die Atmung wird schneller, Muskeln spannen sich an. Das ist anstrengend und kann sehr unangenehm sein. | ⬜ Entwurf |  |  |
 | `learn.cycle.title` | Der Angstkreislauf | ⬜ Entwurf |  |  |
@@ -191,8 +191,8 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `quickend.title` | Kurzer Halt | ⬜ Entwurf |  |  |
-| `quickend.text` | Du hast etwas für dich getan. Die Angst muss dafür nicht ganz weg sein – manchmal ist das Gehen wichtiger als das Ankommen. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. Der Satz zum Gehen stammt aus diesem Text. |  |
-| `quickend.again` | Zurück zum Anfang | ⬜ Entwurf |  |  |
+| `quickend.text` | Du hast etwas für dich getan. Die Angst muss dafür nicht ganz weg sein. Manchmal ist das Gehen wichtiger als das Ankommen. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. Der Satz zum Gehen stammt aus diesem Text. |  |
+| `quickend.again` | Ich fang nochmal von vorn an | ⬜ Entwurf |  |  |
 | `quickend.worse` | Es ist schlimmer geworden | ⬜ Entwurf |  |  |
 | `quickend.worse.text` | Das kann passieren. Wenn du dir Sorgen machst oder es nicht nachlässt, hol dir Unterstützung. | ⬜ Entwurf | Ersatz für die Einschätzung vorher/nachher im Schnellzugang: nur eine freiwillige Rückmeldung, damit bei Verschlechterung der Weg zur Hilfe sichtbar wird (Konzept Phase 5). |  |
 | `quickend.followup` | Wenn Angstattacken öfter vorkommen, sprich mit deiner Hausarztpraxis oder einer psychotherapeutischen Praxis. | ⬜ Entwurf |  | `s3-angst-2021` |
@@ -202,10 +202,10 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `reframe.title` | Gedanken prüfen | ⬜ Entwurf |  |  |
-| `reframe.intro` | Gedanken sind keine Tatsachen. Wir schauen uns deinen Gedanken kurz genauer an. | ⬜ Entwurf |  | `clark1986` |
+| `reframe.intro` | Gedanken sind keine Tatsachen. Lass uns deinen Gedanken kurz genauer anschauen. | ⬜ Entwurf |  | `clark1986` |
 | `reframe.thought.title` | Welcher Gedanke ist gerade am lautesten? | ⬜ Entwurf |  |  |
 | `reframe.thought.options` | 1. Ich verliere gleich die Kontrolle.<br>2. Mit meinem Körper stimmt etwas Schlimmes nicht.<br>3. Ich werde ohnmächtig.<br>4. Ich drehe durch.<br>5. Das hört nie auf.<br>6. Alle merken, dass mit mir etwas nicht stimmt. | ⬜ Entwurf | Typische katastrophisierende Gedanken in Anlehnung an das Clark-Modell. Bitte Auswahl und Wortlaut prüfen. | `clark1986` |
-| `reframe.thought.own` | Ein anderer Gedanke | ⬜ Entwurf |  |  |
+| `reframe.thought.own` | Bei mir ist es ein anderer Gedanke | ⬜ Entwurf |  |  |
 | `reframe.thought.placeholder` | Mein Gedanke … | ⬜ Entwurf |  |  |
 | `reframe.emotion.title` | Welches Gefühl gehört dazu? | ⬜ Entwurf |  |  |
 | `reframe.emotion.options` | 1. Angst<br>2. Panik<br>3. Sorge<br>4. Anspannung<br>5. Scham<br>6. Hilflosigkeit | ⬜ Entwurf |  |  |
@@ -214,7 +214,7 @@
 | `reframe.questions.hint` | Du musst nichts aufschreiben. Nachdenken reicht. | ⬜ Entwurf |  |  |
 | `reframe.alt.title` | Welche Sicht passt gerade besser? | ⬜ Entwurf |  |  |
 | `reframe.alt.options` | 1. Ich nehme gerade eine starke Angstreaktion wahr. Das Gefühl ist sehr intensiv, aber es beweist nicht, dass meine Befürchtung eintritt.<br>2. Das ist ein Gedanke. Ein Gedanke ist noch kein Ereignis.<br>3. Ich muss das Gefühl nicht wegmachen. Ich kann es da sein lassen und trotzdem den nächsten Schritt tun. | ⬜ Entwurf | Ausgewogene statt positive Umformulierung (Konzept 5.4). Option 1 wörtlich aus dem Konzept. |  |
-| `reframe.alt.own` | Eigene Formulierung | ⬜ Entwurf |  |  |
+| `reframe.alt.own` | Ich sag es lieber mit eigenen Worten | ⬜ Entwurf |  |  |
 | `reframe.summary.title` | Deine Einordnung | ⬜ Entwurf |  |  |
 | `reframe.summary.thought` | Dein Gedanke | ⬜ Entwurf |  |  |
 | `reframe.summary.alt` | Eine ausgewogenere Sicht | ⬜ Entwurf |  |  |
@@ -225,7 +225,7 @@
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `settings.title` | Darstellung | ⬜ Entwurf |  |  |
-| `settings.lead` | Passe Schrift, Abstände, Bewegung und den Begleiter an. Diese Auswahl wird nur auf diesem Gerät gespeichert, damit sie beim nächsten Öffnen gleich da ist. | ⬜ Entwurf |  |  |
+| `settings.lead` | Hier passt du Schrift, Abstände, Bewegung und den Begleiter an. Die Auswahl wird nur auf diesem Gerät gespeichert, damit sie beim nächsten Öffnen gleich da ist. | ⬜ Entwurf |  |  |
 | `settings.font` | Schriftgröße | ⬜ Entwurf |  |  |
 | `settings.font.m` | Normal | ⬜ Entwurf |  |  |
 | `settings.font.l` | Groß | ⬜ Entwurf |  |  |
@@ -246,24 +246,24 @@
 
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
-| `simple.steps` | 1. Du musst gerade nichts lösen.<br>2. Stell beide Füße auf den Boden. Spür, dass er dich trägt.<br>3. Das Gefühl ist gerade sehr stark. Gefühle verändern sich mit der Zeit – auch dieses.<br>4. Wenn du magst, probier eine Übung aus. Wenn nicht, ist das auch in Ordnung. | ⬜ Entwurf | Für den Fall 'Alles ist zu viel': möglichst wenig Text, eine Aussage pro Bildschirm. Satz 3 bitte prüfen (keine Aussage über Dauer). |  |
+| `simple.steps` | 1. Du musst gerade nichts lösen.<br>2. Stell beide Füße auf den Boden. Spür, dass er dich trägt.<br>3. Das Gefühl ist gerade sehr stark. Gefühle verändern sich mit der Zeit, auch dieses.<br>4. Wenn du magst, probier eine Übung aus. Wenn nicht, ist das auch in Ordnung. | ⬜ Entwurf | Für den Fall 'Alles ist zu viel': möglichst wenig Text, eine Aussage pro Bildschirm. Satz 3 bitte prüfen (keine Aussage über Dauer). |  |
 
 ## `sort.json`
 
 | ID | Text | Status | Hinweis | Quellen |
 |---|---|---|---|---|
 | `sort.next` | Was möchtest du als Nächstes ausprobieren? | ⬜ Entwurf |  |  |
-| `sort.all` | Etwas anderes | ⬜ Entwurf |  |  |
+| `sort.all` | Lieber etwas anderes | ⬜ Entwurf |  |  |
 | `sort.all.title` | Alle Übungen | ⬜ Entwurf |  |  |
 | `sort.dark` | Ich denke daran, nicht mehr leben zu wollen | ⬜ Entwurf | Ersetzt den Suizid-Punkt der früheren Sicherheitsfrage. Bewusst als normale Auswahl, ruhig formuliert, damit niemand ihn überspringen muss, um weiterzukommen. Bitte fachlich prüfen (Safe Messaging). |  |
 | `sort.body.label` | Mein Körper macht mir Angst | ⬜ Entwurf |  |  |
-| `sort.body.ack` | Dein Körper ist gerade im Alarmmodus. Das fühlt sich bedrohlich an – und jedes dieser Signale hat eine Erklärung. | ⬜ Entwurf |  |  |
+| `sort.body.ack` | Dein Körper ist gerade im Alarmmodus. Das fühlt sich bedrohlich an. Und jedes dieser Signale hat eine Erklärung. | ⬜ Entwurf |  |  |
 | `sort.thoughts.label` | Meine Gedanken rasen | ⬜ Entwurf |  |  |
 | `sort.thoughts.ack` | Gedanken können sich in der Angst überschlagen. Du musst ihnen nicht hinterherlaufen. | ⬜ Entwurf |  |  |
 | `sort.feeling.label` | Ein Gefühl ist gerade zu groß | ⬜ Entwurf |  |  |
-| `sort.feeling.ack` | Das Gefühl ist gerade sehr stark. Es darf da sein. Gefühle verändern sich mit der Zeit – auch dieses. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. |  |
+| `sort.feeling.ack` | Das Gefühl ist gerade sehr stark. Es darf da sein. Gefühle verändern sich mit der Zeit, auch dieses. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. |  |
 | `sort.chaos.label` | Alles ist durcheinander | ⬜ Entwurf |  |  |
-| `sort.chaos.ack` | Dann fangen wir ganz klein an. Du musst gerade nichts sortiert bekommen, ein Schritt reicht. | ⬜ Entwurf |  |  |
+| `sort.chaos.ack` | Dann fangen wir ganz klein an. Du musst gerade nichts sortiert bekommen. Ein Schritt reicht. | ⬜ Entwurf |  |  |
 | `sort.unknown.label` | Ich weiß es nicht genau | ⬜ Entwurf |  |  |
 | `sort.unknown.ack` | Das ist in Ordnung. Nicht alles, was man fühlt, hat sofort einen Namen. | ⬜ Entwurf |  |  |
 
@@ -275,16 +275,16 @@
 | `start.lead` | Du musst nichts lösen und nichts beweisen. Wenn du magst, nehme ich dich mit an einen ruhigen Ort. Dort sortieren wir zusammen, was gerade da ist. | ⬜ Entwurf | Ton orientiert an einem Text des Projektinhabers: Erlaubnis statt Anweisung, nichts muss gelöst werden. |  |
 | `start.question` | Was ist gerade da? | ⬜ Entwurf |  |  |
 | `start.question.hint` | Wähl, was am ehesten passt. Es gibt kein Falsch. | ⬜ Entwurf |  |  |
-| `start.quick.title` | Oder einfach etwas tun | ⬜ Entwurf |  |  |
+| `start.quick.title` | Oder möchtest du einfach etwas tun? | ⬜ Entwurf |  |  |
 | `start.learn` | Angst verstehen | ⬜ Entwurf |  |  |
 | `start.learn.sub` | Für ruhigere Momente | ⬜ Entwurf |  |  |
 | `start.settings` | Darstellung anpassen | ⬜ Entwurf |  |  |
 | `start.about` | Über diese App und ihre Grenzen | ⬜ Entwurf |  |  |
 | `start.update` | Eine neue Version ist verfügbar. | ⬜ Entwurf |  |  |
 | `start.update.button` | Jetzt aktualisieren | ⬜ Entwurf |  |  |
-| `start.journey` | Komm mit | ⬜ Entwurf |  |  |
+| `start.journey` | Ja, ich komm mit | ⬜ Entwurf |  |  |
 | `start.journey.sub` | Eine kurze Reise, etwa eine Minute | ⬜ Entwurf |  |  |
-| `start.direct` | Gleich zur Frage: Was ist gerade da? | ⬜ Entwurf |  |  |
+| `start.direct` | Lieber gleich zur Frage, was gerade da ist | ⬜ Entwurf |  |  |
 
 ## `symptoms.json`
 
@@ -295,8 +295,8 @@
 | `symptoms.select.hint` | Wähle alles, was passt. Wir gehen es dann einzeln durch. | ⬜ Entwurf |  |  |
 | `symptoms.select.go` | Erklär es mir | ⬜ Entwurf |  |  |
 | `symptoms.intro` | Was du spürst, ist echt. Du bildest es dir nicht ein. Dein Körper ist gerade im Alarmmodus, und jedes dieser Signale hat eine Erklärung. | ⬜ Entwurf | Kernbotschaft: Symptome validieren (echt, nicht eingebildet) und gleichzeitig entkatastrophisieren. Keine Aussage 'harmlos' (Konzept 2.2). | `clark1986`, `tunnell2024` |
-| `symptoms.more` | Genauer erklärt | ⬜ Entwurf |  |  |
-| `symptoms.less` | Weniger anzeigen | ⬜ Entwurf |  |  |
+| `symptoms.more` | Erklär mir mehr | ⬜ Entwurf |  |  |
+| `symptoms.less` | Das reicht mir | ⬜ Entwurf |  |  |
 | `symptoms.what` | Was im Körper passiert | ⬜ Entwurf |  |  |
 | `symptoms.why` | Warum es sich so bedrohlich anfühlt | ⬜ Entwurf |  |  |
 | `symptoms.check` | Wann du Hilfe holen solltest | ⬜ Entwurf |  |  |
@@ -307,13 +307,13 @@
 | `symptoms.ask.more` | Stärker | ⬜ Entwurf |  |  |
 | `symptoms.ask.more.title` | Das kann passieren | ⬜ Entwurf |  |  |
 | `symptoms.ask.more.text` | Wenn man genau auf den Körper achtet, wird die Angst manchmal erst einmal stärker. Du kannst weitermachen, deine Aufmerksamkeit nach außen lenken oder dir Hilfe holen. | ⬜ Entwurf | Bei 'stärker' wird kein Weiterbohren erzwungen; Ausweg über Grounding (Aufmerksamkeit nach außen) oder Hilfe. |  |
-| `symptoms.ask.more.continue` | Weiter mit dem nächsten Signal | ⬜ Entwurf |  |  |
-| `symptoms.ask.more.finish` | Weiter | ⬜ Entwurf |  |  |
-| `symptoms.ask.more.ground` | Aufmerksamkeit nach außen lenken | ⬜ Entwurf |  |  |
+| `symptoms.ask.more.continue` | Ich mach mit dem nächsten Signal weiter | ⬜ Entwurf |  |  |
+| `symptoms.ask.more.finish` | Okay, weiter | ⬜ Entwurf |  |  |
+| `symptoms.ask.more.ground` | Ich lenk meine Aufmerksamkeit nach außen | ⬜ Entwurf |  |  |
 | `symptoms.done.title` | Du hast deine Körpersignale eingeordnet | ⬜ Entwurf |  |  |
 | `symptoms.done.text` | Sie sind echt, und sie haben eine Erklärung. Sie können eine Weile bleiben, auch wenn du sie verstehst. | ⬜ Entwurf |  |  |
-| `symptoms.done.next` | Weiter | ⬜ Entwurf |  |  |
-| `symptoms.done.ground` | Noch eine Übung: Im Raum ankommen | ⬜ Entwurf |  |  |
+| `symptoms.done.next` | Okay, weiter | ⬜ Entwurf |  |  |
+| `symptoms.done.ground` | Ich mach noch eine Übung: Im Raum ankommen | ⬜ Entwurf |  |  |
 | `symptoms.learn.lead` | Was bei Angst im Körper passiert – Signal für Signal. | ⬜ Entwurf |  |  |
 | `symptoms.alarm.title` | Das Alarmsystem | ⬜ Entwurf |  |  |
 | `symptoms.alarm.text` | Nimmt das Gehirn eine Gefahr wahr, schütten Nerven und Nebennieren Adrenalin und Noradrenalin aus. Das Herz schlägt schneller, die Muskeln werden stärker durchblutet und spannen sich an, die Haut wird schlechter durchblutet, Schweißdrüsen werden aktiv, die Atmung beschleunigt sich. Der Körper macht sich bereit für Flucht oder Kampf – auch dann, wenn es nichts gibt, wovor man fliehen müsste. | ⬜ Entwurf |  | `davis2008`, `schlereth2009` |
@@ -389,9 +389,9 @@
 | `draft.sub` | Kein Ersatz für ärztliche oder psychotherapeutische Hilfe. | ⬜ Entwurf |  |  |
 | `nav.back` | Zurück | ⬜ Entwurf |  |  |
 | `nav.exit` | Beenden | ⬜ Entwurf |  |  |
-| `nav.next` | Weiter | ⬜ Entwurf |  |  |
-| `nav.skip` | Überspringen | ⬜ Entwurf |  |  |
-| `nav.done` | Fertig | ⬜ Entwurf |  |  |
+| `nav.next` | Okay, weiter | ⬜ Entwurf |  |  |
+| `nav.skip` | Lieber überspringen | ⬜ Entwurf |  |  |
+| `nav.done` | Okay, fertig | ⬜ Entwurf |  |  |
 | `input.private` | Wird nicht gespeichert. | ⬜ Entwurf |  |  |
 | `a11y.step` | Schritt {n} von {total} | ⬜ Entwurf |  |  |
 | `nav.help` | Hilfe | ⬜ Entwurf |  |  |

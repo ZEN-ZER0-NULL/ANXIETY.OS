@@ -9,7 +9,7 @@
     }
   },
   "sort.all": {
-    "text": "Etwas anderes",
+    "text": "Lieber etwas anderes",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -46,7 +46,7 @@
     }
   },
   "sort.body.ack": {
-    "text": "Dein Körper ist gerade im Alarmmodus. Das fühlt sich bedrohlich an – und jedes dieser Signale hat eine Erklärung.",
+    "text": "Dein Körper ist gerade im Alarmmodus.\nDas fühlt sich bedrohlich an.\nUnd jedes dieser Signale hat eine Erklärung.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -64,7 +64,7 @@
     }
   },
   "sort.thoughts.ack": {
-    "text": "Gedanken können sich in der Angst überschlagen. Du musst ihnen nicht hinterherlaufen.",
+    "text": "Gedanken können sich in der Angst überschlagen.\nDu musst ihnen nicht hinterherlaufen.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -82,7 +82,7 @@
     }
   },
   "sort.feeling.ack": {
-    "text": "Das Gefühl ist gerade sehr stark. Es darf da sein. Gefühle verändern sich mit der Zeit – auch dieses.",
+    "text": "Das Gefühl ist gerade sehr stark.\nEs darf da sein.\nGefühle verändern sich mit der Zeit, auch dieses.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -101,7 +101,7 @@
     }
   },
   "sort.chaos.ack": {
-    "text": "Dann fangen wir ganz klein an. Du musst gerade nichts sortiert bekommen, ein Schritt reicht.",
+    "text": "Dann fangen wir ganz klein an.\nDu musst gerade nichts sortiert bekommen.\nEin Schritt reicht.",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -119,7 +119,7 @@
     }
   },
   "sort.unknown.ack": {
-    "text": "Das ist in Ordnung. Nicht alles, was man fühlt, hat sofort einen Namen.",
+    "text": "Das ist in Ordnung.\nNicht alles, was man fühlt, hat sofort einen Namen.",
     "review": {
       "status": "draft",
       "reviewer": null,

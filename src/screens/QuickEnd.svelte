@@ -1,7 +1,7 @@
 <script lang="ts">
   import Screen from '../components/Screen.svelte';
   import { nav } from '../lib/nav.svelte';
-  import { t } from '../lib/content';
+  import { lines, t } from '../lib/content';
   import { settings } from '../lib/settings.svelte';
   import AnchorDialog from '../components/AnchorDialog.svelte';
 
@@ -9,10 +9,10 @@
 </script>
 
 <Screen title={t('quickend.title')}>
-  <p class="bubble">{t('quickend.text')}</p>
+  {#each lines(t('quickend.text')) as l, k}<p class="bubble" style="--i:{k + 1}">{l}</p>{/each}
   {#if worse}
     <div class="card warn" role="status">
-      <p>{t('quickend.worse.text')}</p>
+      {#each lines(t('quickend.worse.text')) as l}<p>{l}</p>{/each}
       <button class="secondary strong" onclick={() => nav.go('emergency')}>{t('nav.help.page')}</button>
     </div>
   {/if}

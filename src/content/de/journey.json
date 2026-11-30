@@ -1,10 +1,10 @@
 {
   "journey.stations": {
     "text": [
-      "Weit draußen schwebt eine Insel. Du musst nichts tun. Schau einfach hin.",
-      "Eine Brücke aus Glas führt hinüber. Du gehst langsam, Schritt für Schritt. Manchmal ist das Gehen wichtiger als das Ankommen.",
-      "In der Mitte liegt eine stille Stadt. Hier sammelt sich, was schwer ist. Du darfst es kurz absetzen.",
-      "Auf dem Platz steht ein Baum aus Kristall. Er leuchtet leise. Hier darfst du sein – so lange, bis du bereit bist, weiterzugehen."
+      "Weit draußen schwebt eine Insel.\nDu musst nichts tun.\nSchau einfach hin.",
+      "Eine Brücke aus Glas führt hinüber.\nDu gehst langsam, Schritt für Schritt.\nManchmal ist das Gehen wichtiger als das Ankommen.",
+      "In der Mitte liegt eine stille Stadt.\nHier sammelt sich, was schwer ist.\nDu darfst es kurz absetzen.",
+      "Auf dem Platz steht ein Baum aus Kristall.\nEr leuchtet leise.\nHier darfst du sein, so lange, bis du bereit bist, weiterzugehen."
     ],
     "review": {
       "status": "draft",
@@ -16,8 +16,8 @@
   },
   "journey.hints": {
     "text": [
-      "Wenn du magst, lass den Atem ein wenig langsamer ausströmen. Er muss nicht tiefer werden.",
-      "Du bestimmst das Tempo. Nichts hier läuft dir weg.",
+      "Wenn du magst, lass den Atem ein wenig langsamer ausströmen.\nEr muss nicht tiefer werden.",
+      "Du bestimmst das Tempo.\nNichts hier läuft dir weg.",
       "Spür kurz, wo dein Körper gerade aufliegt: Boden, Stuhl, Bett.",
       ""
     ],
@@ -39,7 +39,7 @@
     }
   },
   "journey.next": {
-    "text": "Weitergehen",
+    "text": "Ich geh weiter",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -48,7 +48,7 @@
     }
   },
   "journey.arrive": {
-    "text": "Hier ankommen",
+    "text": "Ich bin da",
     "review": {
       "status": "draft",
       "reviewer": null,
@@ -57,7 +57,7 @@
     }
   },
   "journey.skip": {
-    "text": "Direkt zur Frage",
+    "text": "Lieber direkt zur Frage",
     "review": {
       "status": "draft",
       "reviewer": null,

@@ -4,7 +4,7 @@
   import { onDestroy } from 'svelte';
   import Screen from '../components/Screen.svelte';
   import { nav, session } from '../lib/nav.svelte';
-  import { t, list } from '../lib/content';
+  import { t, list, lines } from '../lib/content';
   import { JOURNEY_STATIONS } from '../lib/routes';
 
   const stations = list('journey.stations');
@@ -29,8 +29,8 @@
 <Screen title={t('journey.title')} hero onback={back}>
   {#key step}
     <div class="station">
-      <p class="line bubble">{stations[step]}</p>
-      {#if hints[step]}<p class="hint muted bubble">{hints[step]}</p>{/if}
+      {#each lines(stations[step]) as l, k}<p class="line bubble" style="--i:{k + 1}">{l}</p>{/each}
+      {#each lines(hints[step]) as l, k}<p class="hint muted bubble" style="--i:{k + 4}">{l}</p>{/each}
     </div>
   {/key}
   <div class="dots" role="img" aria-label={t('a11y.step', { n: step + 1, total: JOURNEY_STATIONS })}>
