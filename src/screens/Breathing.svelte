@@ -3,6 +3,7 @@
   import Screen from '../components/Screen.svelte';
   import { finishExercise } from '../lib/start-exercise';
   import { settings } from '../lib/settings.svelte';
+  import TreeLight from '../components/TreeLight.svelte';
   import { block, t, list } from '../lib/content';
 
   // Sanfte, nicht forcierte Atemführung (Konzept 5.5): keine Pausen, kein Zeitlimit, jederzeit abbrechbar.
@@ -50,7 +51,9 @@
         class:static={reducedMotion}
         style:transition-duration={duration}
         aria-hidden="true"
-      ></div>
+      >
+        {#if settings.value.companion === 'on'}<TreeLight size="2.5rem" breathe />{/if}
+      </div>
       <p class="cue">{t(phase === 'in' ? 'breathing.in' : 'breathing.out')}</p>
     </div>
     {#snippet actions()}
@@ -80,7 +83,10 @@
     gap: var(--s4);
     padding: var(--s5) 0;
   }
+  /* Das Baumlicht liegt in der Mitte und wächst mit dem Kreis mit (gleiche transform-Animation). */
   .circle {
+    display: grid;
+    place-items: center;
     width: 200px;
     height: 200px;
     border-radius: 50%;
