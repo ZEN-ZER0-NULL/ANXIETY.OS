@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="ANXIETY.OS – Ein ruhiger Ort, wenn die Angst laut wird" width="100%">
+  <img src="docs/banner.webp" alt="ANXIETY.OS – Ein ruhiger Ort, wenn die Angst laut wird" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://zen-zer0-null.github.io/ANXIETY.OS/"><img src="https://img.shields.io/badge/Zur_App-öffnen-94e2d5?style=for-the-badge&labelColor=1a1a1a" alt="Zur App"></a>
+  <a href="https://zen-zer0-null.github.io/ANXIETY.OS/"><img src="https://img.shields.io/badge/Zur_App-öffnen-cba6f7?style=for-the-badge&labelColor=1e1e2e" alt="Zur App"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/pages.yml"><img src="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/pages.yml/badge.svg" alt="Veröffentlichung"></a>
   <a href="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/ci.yml"><img src="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/Status-Entwurf,_nicht_fachlich_geprüft-f9e2af?labelColor=2a2a2a" alt="Status: Entwurf, nicht fachlich geprüft">
-  <img src="https://img.shields.io/badge/kostenlos-ohne_Anmeldung-94e2d5?labelColor=2a2a2a" alt="Kostenlos, ohne Anmeldung">
-  <img src="https://img.shields.io/badge/funktioniert-offline-94e2d5?labelColor=2a2a2a" alt="Funktioniert offline">
-  <img src="https://img.shields.io/badge/Code-MIT-a0a0a0?labelColor=2a2a2a" alt="Code: MIT">
-  <img src="https://img.shields.io/badge/Inhalte-CC_BY_4.0-a0a0a0?labelColor=2a2a2a" alt="Inhalte: CC BY 4.0">
+  <img src="https://img.shields.io/badge/Status-Entwurf,_nicht_fachlich_geprüft-f9e2af?labelColor=1e1e2e" alt="Status: Entwurf, nicht fachlich geprüft">
+  <img src="https://img.shields.io/badge/kostenlos-ohne_Anmeldung-cba6f7?labelColor=1e1e2e" alt="Kostenlos, ohne Anmeldung">
+  <img src="https://img.shields.io/badge/funktioniert-offline-cba6f7?labelColor=1e1e2e" alt="Funktioniert offline">
+  <img src="https://img.shields.io/badge/Code-MIT-6c7086?labelColor=1e1e2e" alt="Code: MIT">
+  <img src="https://img.shields.io/badge/Inhalte-CC_BY_4.0-6c7086?labelColor=1e1e2e" alt="Inhalte: CC BY 4.0">
 </p>
 
 <p align="center">
@@ -30,6 +30,12 @@
 **ANXIETY.OS** ist ein ruhiger Ort im Browser für Momente, in denen die Angst überhand nimmt. Hier darfst du sein: Du musst nichts lösen, nichts beweisen und nichts aufschreiben. Die App hilft dir, zu sortieren, was gerade da ist, und bietet dir dann einen kleinen nächsten Schritt an.
 
 Die Übungen beruhen auf Prinzipien der kognitiven Verhaltenstherapie, der am besten untersuchten Behandlung bei Angststörungen.
+
+<p align="center">
+  <img src="docs/screenshot-start.webp" alt="Startseite: „Hier darfst du sein.“ vor der schwebenden Insel mit dem Kristallbaum" width="270">
+  &nbsp;&nbsp;
+  <img src="docs/screenshot-reise.webp" alt="Die Reise, letzte Station: „Ein ruhiger Ort“ mit dem Kristallbaum" width="270">
+</p>
 
 ## So funktioniert die App
 
