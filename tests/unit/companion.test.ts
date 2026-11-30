@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { COMPANION_NEVER, companionFor } from '../../src/lib/companion';
+import { COMPANION_NEVER, COMPANION_QUIET, companionFor, talks } from '../../src/lib/companion';
 import { blocks } from '../../src/lib/content';
 import type { Screen } from '../../src/lib/routes';
 
@@ -19,6 +19,15 @@ describe('Begleiter (Baumlicht)', () => {
   });
   it('schweigt dort, wo der Bildschirm schon führt oder selbst ablenken soll', () => {
     for (const s of ['ask', 'journey', 'distract', 'symptoms', 'simple'] as Screen[]) expect(companionFor(s, true), s).toBeNull();
+  });
+  it('Gespräch: überall außer Hilfe, Dunkel und Nachschlage-Seiten; aus = nirgends', () => {
+    for (const s of ALL) {
+      expect(talks(s, false), s).toBe(false);
+      expect(talks(s, true), s).toBe(!COMPANION_NEVER.has(s) && !COMPANION_QUIET.has(s));
+    }
+    expect(talks('emergency', true)).toBe(false);
+    expect(talks('dark', true)).toBe(false);
+    expect(talks('ask', true)).toBe(true);
   });
   it('kehrt im Kurzen Halt in den Baum zurück', () => {
     expect(companionFor('quickEnd', true)?.mode).toBe('home');

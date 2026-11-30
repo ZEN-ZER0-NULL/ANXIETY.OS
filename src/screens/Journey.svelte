@@ -29,8 +29,8 @@
 <Screen title={t('journey.title')} hero onback={back}>
   {#key step}
     <div class="station">
-      <p class="line">{stations[step]}</p>
-      {#if hints[step]}<p class="hint muted">{hints[step]}</p>{/if}
+      <p class="line bubble">{stations[step]}</p>
+      {#if hints[step]}<p class="hint muted bubble">{hints[step]}</p>{/if}
     </div>
   {/key}
   <div class="dots" role="img" aria-label={t('a11y.step', { n: step + 1, total: JOURNEY_STATIONS })}>
