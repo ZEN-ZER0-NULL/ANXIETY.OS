@@ -4,6 +4,9 @@ Alle Inhalte sind weiterhin **Entwurf – nicht fachlich geprüft**. Versionsnum
 
 ## [Unveröffentlicht]
 
+### Geändert
+- **Baumlicht als Gespräch:** Mit eingeschaltetem Begleiter wird jeder geführte Bildschirm zu einem kurzen Gespräch. Das Licht ist größer, spricht Überschrift und Einleitung als Sprechblasen links, die Knöpfe stehen als Antworten zum Antippen rechts. Nach „Was ist gerade da?“ erscheint die eigene Antwort als Sprechblase, das Licht erkennt an und fragt nach dem nächsten Schritt. Keine freie Eingabe, keine KI, alle Sätze vorgegeben. Hilfe, Dunkel, Angst verstehen, Über und Darstellung bleiben ruhige Seiten ohne Gespräch. Mit „Begleiter: Aus“ gilt der bisherige Aufbau.
+
 ### Neu
 - **Begleiter „Baumlicht“:** ein kleines Licht ohne Gesicht, das sich vom Kristallbaum löst. Auf Start, Sortieren, Im Raum ankommen und Gedanken prüfen zeigt es höchstens einen kurzen Satz, in der Atemhilfe liegt es in der Mitte des Kreises und wächst mit, im kurzen Halt kehrt es in den Baum zurück. Kein Lob, keine Punkte. Auf Hilfe- und Dunkel-Bildschirm erscheint es nie. Standardmäßig an, abschaltbar unter „Darstellung › Begleiter“; bei reduzierter Bewegung steht es still. Vor dem Ausrollen ist ein kleiner Nutzertest geplant.
 

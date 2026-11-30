@@ -43,7 +43,7 @@
     {/snippet}
   </Screen>
 {:else if mode === 'running'}
-  <Screen title={t('breathing.title')} onback={stop}>
+  <Screen title={t('breathing.title')} onback={stop} talk={false}>
     <div class="stage" aria-live="polite">
       <div
         class="circle"

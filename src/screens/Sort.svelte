@@ -4,16 +4,18 @@
   import { startExercise } from '../lib/start-exercise';
   import { EXERCISE_ORDER, NEXT_STEPS } from '../lib/routes';
   import { t } from '../lib/content';
+  import { settings } from '../lib/settings.svelte';
+  import { talks } from '../lib/companion';
 
   // Anerkennen, was da ist – dann zwei kleine nächste Schritte zur Auswahl.
   const f = session.feeling ?? 'unknown';
   const steps = NEXT_STEPS[f];
   let showAll = $state(false);
+  // Im Gespräch: eigene Antwort rechts, das Licht erkennt an und fragt nach dem nächsten Schritt.
+  const talking = talks('sort', settings.value.companion === 'on');
 </script>
 
-<Screen title={t(`sort.${f}.label`)}>
-  <p class="ack">{t(`sort.${f}.ack`)}</p>
-  <h2>{t('sort.next')}</h2>
+{#snippet next()}
   <div class="options">
     {#each steps as ex}
       <button class="option" onclick={() => startExercise(ex)}>{t(`choose.ex.${ex}`)}</button>
@@ -30,7 +32,19 @@
       {/each}
     </div>
   {/if}
-</Screen>
+{/snippet}
+
+{#if talking}
+  <Screen title={t('sort.next')} echo={t(`sort.${f}.label`)} intro={t(`sort.${f}.ack`)}>
+    {@render next()}
+  </Screen>
+{:else}
+  <Screen title={t(`sort.${f}.label`)}>
+    <p class="ack">{t(`sort.${f}.ack`)}</p>
+    <h2>{t('sort.next')}</h2>
+    {@render next()}
+  </Screen>
+{/if}
 
 <style>
   .ack {
