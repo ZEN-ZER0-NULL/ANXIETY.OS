@@ -12,7 +12,7 @@ jobs:
     # Kein apt-get mehr nötig, das bei Paketspiegel-Ausfällen die CI blockiert hat.
     # Version muss zu @playwright/test in package-lock.json passen (beide bei Updates zusammen anheben).
     container:
-      image: mcr.microsoft.com/playwright:v1.65.1-noble
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
       # --init: beendete Prozesse werden abgeräumt. Ohne init bleibt der Vite-Preview-Server
       # des ersten E2E-Laufs als Zombie stehen, und Vite ab 8.4 verweigert den zweiten Start.
       options: --user 1001 --init
