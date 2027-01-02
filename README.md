@@ -1,19 +1,27 @@
 <p align="center">
-  <img src="docs/banner.webp" alt="ANXIETY.OS – Ein ruhiger Ort, wenn die Angst laut wird" width="100%">
+  <img src="docs/banner.svg" alt="ANXIETY.OS – Ein ruhiger Ort, wenn die Angst laut wird" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://zen-zer0-null.github.io/ANXIETY.OS/"><img src="https://img.shields.io/badge/Zur_App-öffnen-cba6f7?style=for-the-badge&labelColor=1e1e2e" alt="Zur App"></a>
+  <a href="https://zen-zer0-null.github.io/ANXIETY.OS/"><img src="https://img.shields.io/badge/Zur_App-öffnen-a070d0?style=for-the-badge&labelColor=0e0e0e" alt="Zur App"></a>
+</p>
+
+<p align="center">
+  <a href="#so-funktioniert-die-app"><b>So funktioniert die App</b></a> ·
+  <a href="#module"><b>Module</b></a> ·
+  <a href="#fachliche-prüfung"><b>Fachliche Prüfung</b></a> ·
+  <a href="#datenschutz"><b>Datenschutz</b></a> ·
+  <a href="#lizenz"><b>Lizenz</b></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/pages.yml"><img src="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/pages.yml/badge.svg" alt="Veröffentlichung"></a>
   <a href="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/ci.yml"><img src="https://github.com/ZEN-ZER0-NULL/ANXIETY.OS/actions/workflows/ci.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/Status-Entwurf,_nicht_fachlich_geprüft-f9e2af?labelColor=1e1e2e" alt="Status: Entwurf, nicht fachlich geprüft">
-  <img src="https://img.shields.io/badge/kostenlos-ohne_Anmeldung-cba6f7?labelColor=1e1e2e" alt="Kostenlos, ohne Anmeldung">
-  <img src="https://img.shields.io/badge/funktioniert-offline-cba6f7?labelColor=1e1e2e" alt="Funktioniert offline">
-  <img src="https://img.shields.io/badge/Code-MIT-6c7086?labelColor=1e1e2e" alt="Code: MIT">
-  <img src="https://img.shields.io/badge/Inhalte-CC_BY_4.0-6c7086?labelColor=1e1e2e" alt="Inhalte: CC BY 4.0">
+  <img src="https://img.shields.io/badge/Status-Entwurf,_nicht_fachlich_geprüft-e8b86b?labelColor=0e0e0e" alt="Status: Entwurf, nicht fachlich geprüft">
+  <img src="https://img.shields.io/badge/kostenlos-ohne_Anmeldung-a070d0?labelColor=0e0e0e" alt="Kostenlos, ohne Anmeldung">
+  <img src="https://img.shields.io/badge/funktioniert-offline-a070d0?labelColor=0e0e0e" alt="Funktioniert offline">
+  <img src="https://img.shields.io/badge/Code-MIT-6a5d82?labelColor=0e0e0e" alt="Code: MIT">
+  <img src="https://img.shields.io/badge/Inhalte-CC_BY_4.0-6a5d82?labelColor=0e0e0e" alt="Inhalte: CC BY 4.0">
 </p>
 
 <p align="center">
@@ -205,3 +213,9 @@ Repository forken, unter **Settings → Pages** als Quelle **GitHub Actions** w�
 
 > [!IMPORTANT]
 > Die Inhalte sind ein Entwurf und nicht fachlich geprüft. Wer sie weiterverwendet, macht Änderungen bitte kenntlich und erweckt nicht den Eindruck, eine veränderte Fassung sei geprüft. Versionen bis 0.2.0 waren unter CC0 1.0 veröffentlicht und bleiben es.
+
+---
+
+<p align="center">
+  <sub>Ein Projekt von <a href="https://github.com/ZEN-ZER0-NULL"><b>ZEN-ZER0-NULL</b></a> · Wissen sollte kein Privileg sein.</sub>
+</p>
